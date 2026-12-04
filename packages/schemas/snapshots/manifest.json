@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "snapshots": [
+    {
+      "chain": "cosmoshub",
+      "chainId": "cosmoshub-4",
+      "appName": "GaiaApp",
+      "appVersion": "v29.2.0",
+      "file": "cosmoshub-v29.2.0.binpb",
+      "sha256": "d7d18c941c74f09b752b0d03d8a4925ef0c180fbd4ddcb6ab3ca60218c204de3",
+      "fileCount": 486,
+      "bytes": 837691,
+      "source": "abci_query:cosmos.reflection.v1",
+      "height": "34177092",
+      "createdAt": "2026-12-04T19:53:22.913Z"
+    },
+    {
+      "chain": "devnet",
+      "chainId": "interchain-devnet-1",
+      "appName": "SimApp",
+      "appVersion": "0.0.0-",
+      "file": "devnet-0.0.0-.binpb",
+      "sha256": "9b8602e62380f7661a1fc449a6a509742c72245afc9ad55cd5f7a60421b18c73",
+      "fileCount": 406,
+      "bytes": 681931,
+      "source": "abci_query:cosmos.reflection.v1",
+      "height": "70",
+      "createdAt": "2026-12-04T20:00:39.332Z"
+    },
+    {
+      "chain": "neutron",
+      "chainId": "neutron-1",
+      "appName": "neutrond",
+      "appVersion": "11.4.0",
+      "file": "neutron-11.4.0.binpb",
+      "sha256": "1c9cd563a79b3bf6d1f8edfc8243d0a163422cd260f116c2088964158fdb9959",
+      "fileCount": 190,
+      "bytes": 325149,
+      "source": "grpc:server-reflection",
+      "height": "62502289",
+      "createdAt": "2026-12-04T19:55:49.883Z"
+    },
+    {
+      "chain": "osmosis",
+      "chainId": "osmosis-1",
+      "appName": "OsmosisApp",
+      "appVersion": "32.0.2",
+      "file": "osmosis-32.0.2.binpb",
+      "sha256": "641eec8555443beb9501acc7604a4a9ce0c847f2d48f314e40eab41e401b7406",
+      "fileCount": 576,
+      "bytes": 992093,
+      "source": "abci_query:cosmos.reflection.v1",
+      "height": "76977090",
+      "createdAt": "2026-12-04T19:53:24.642Z"
+    }
+  ]
+}
