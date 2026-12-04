@@ -1,0 +1,47 @@
+{
+  "path": "/cosmos.gov.v1.Query/Proposals",
+  "typeName": "cosmos.gov.v1.QueryProposalsResponse",
+  "json": {
+    "proposals": [
+      {
+        "id": "1",
+        "messages": [
+          {
+            "@type": "/cosmos.bank.v1beta1.MsgSend",
+            "from_address": "cosmos10d07y265gmmuvt4z0w9aw880jnsr700j6zn9kn",
+            "to_address": "cosmos1nu9034m0q5nqwhsz8t83qvahzlwcm8dg6rc7ll",
+            "amount": [
+              {
+                "denom": "stake",
+                "amount": "1"
+              }
+            ]
+          }
+        ],
+        "status": "PROPOSAL_STATUS_FAILED",
+        "final_tally_result": {
+          "yes_count": "100028800199",
+          "abstain_count": "19200133",
+          "no_count": "0",
+          "no_with_veto_count": "0"
+        },
+        "submit_time": "2026-12-04T19:59:59.526890334Z",
+        "deposit_end_time": "2026-12-04T20:00:59.526890334Z",
+        "total_deposit": [
+          {
+            "denom": "stake",
+            "amount": "11000000"
+          }
+        ],
+        "voting_start_time": "2026-12-04T20:00:01.550036210Z",
+        "voting_end_time": "2026-12-04T20:00:21.550036210Z",
+        "metadata": "ipfs://CID",
+        "title": "Devnet test proposal",
+        "summary": "Send 1stake from the gov module to alice (decoder fixture).",
+        "proposer": "cosmos1nu9034m0q5nqwhsz8t83qvahzlwcm8dg6rc7ll",
+        "failed_reason": "spendable balance 0stake is smaller than 1stake: insufficient funds"
+      }
+    ],
+    "pagination": {}
+  }
+}

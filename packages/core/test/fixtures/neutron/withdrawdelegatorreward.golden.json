@@ -1,0 +1,45 @@
+{
+  "hash": "BCC67FA692F3C9C480B1157334EFAC6022F4842BF053FDB69251127545F60E6C",
+  "messageTypes": [
+    "/cosmos.distribution.v1beta1.MsgWithdrawDelegatorReward"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.distribution.v1beta1.MsgWithdrawDelegatorReward",
+          "delegator_address": "neutron1ht6grq6u33t9fh0njgrmxyez4uy8k8zuj79csf",
+          "validator_address": "neutronvaloper1pggzzg4wzsyxpcg9g57h5hkwumf3507yvcf4u6"
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "A5hH74zfs+PrgkdDAq0z9ukDW82KRrKPisHvV7x0uG9f"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_LEGACY_AMINO_JSON"
+            }
+          },
+          "sequence": "648"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "untrn",
+            "amount": "4778"
+          }
+        ],
+        "gas_limit": "751236"
+      }
+    },
+    "signatures": [
+      "srErtl87WSorTIsZR6zBFG0l3t0sjIfT5FQIKa56MCNCP/POQn+H5VIRobm8yxXAaIjBONlRtPtGuyfgmBbWYQ=="
+    ]
+  }
+}

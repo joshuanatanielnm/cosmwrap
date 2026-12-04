@@ -1,0 +1,303 @@
+{
+  "hash": "7F884B3F419DA84B7E47C6B3D34F6C02F939FCF1D0BE28580B0228EE5BFB3688",
+  "messageTypes": [
+    "/cosmos.gov.v1.MsgSubmitProposal"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.gov.v1.MsgSubmitProposal",
+          "messages": [
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1ru4ncmqln6xyt6rs63y0l4spdc7zm5x5hqma9ew2g6kx8z3seu4qk5da2l",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1fe75mvghgtz4ly0qdtegt4m3wqs2kszqqup60g67nfyuw8tt9zhq654fxc",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1em4u6ryfp6axd7dkdj3gezj7sc6fqd6rs6jqm85rg0tse2ddxg3q3hkjcx",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo169qt0zcxcxa0xr5qqanyt2zhd6j9laj2k52n2uc3ljgcd3qm80nq0mad9z",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo10y67eepyunrnm8g5ujtd9csg03ue2mdvexxzfeu9lzlewszqzz5sz4zc7w",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1wefhqc0yywyc36kxas6mjyj3fn540hmzcs2aa30z7rwu095se03s64rs3a",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1k49dzwmaq3r99v5gam23vn62akl67n8aye4f34lmw799tlm3l9yqctyf9p",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1kfw8err6zl8mcf77t5lkgrh2yk0u6nkhaeegyalx4a6xr5f4vv8sk85884",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1frf5wzs8fl2vj3p39vn4walkzkwkara440qfk64jf4ckrzuweg4s2u6sgn",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1t5ulc4wz63sq3fmcfuk92czvd9q0pypsp6232m929aptx7t8kwys04ha3r",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo18tcy9q5mdp05khs0sgyldtjthrlpsdecsxr9w2aqppsuvyaggkxsxawh04",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo19rjdcr48qrx4megltm6d2w4wv5xqmdlyjypl7m23u5n7h0yx9csqvu3vlq",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1x99p42xnv78utnkg7sxsnfxfzgfu089gvglprnug8wljkquqzkgqz0d5n7",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1sj5z3zd3s28nfh8y06ctag8a5h6sn8na7dpl7cqvauyyv6xpg26qyrjp89",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1apslth04ntm77ywzfzg990ustchweqtjdnnfrcafx4zrjke75d8sd9xuy0",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo183v2x64xksqt9szpzkrqwedjt3tl0a9ufaqh9kj9k56nehemdcqq008a5c",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo175cxam9qmqk9qc8rtefmpmcyydle8hfhu2w7rgcec53u3f3xw5cqsnqsda",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1zhpuj7cc9vxdjwp8wy3d4pugp35hnkysf2l0feudhkv5chr8qehs36ar38",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo14h0emmfz7rpfxfd5dj86f24x2fllevmwg57wel8xs0h27cqxfgcshs740n",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1zlrlj9ejwe9eqsy6rsuwk489vt2trfr3p0486f3y7064wg3d0zrsaughew",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1xwj3ru737vcp2rrsy8yc39z8ayu8m8mdy9wc0q39l4nwzc8w4l2qayd38c",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1lvndmypu0npfvygnsktuegtke6z80x4r7z0xj5v908p8mpg4js9qzwefqe",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1frx7zjyutdpd0sdzzuz2xhlfg5ywd7e5rcpvjw72unr2ldql3u2q6u4nnu",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1clll7pq9syppk6dm9a96r72rnnchvhgpylvkpr5zuca8t64nlexsw9xdxv",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo15kjrvxz9h59hdv08tpy0u5cgaq3jdc9kd63sqr7eplm83y9h86nq3q4q9t",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1224vqh0h99cuu32xm2w88zd2lha06y6dukfyngsu9w32zja0ykxqqtuehk",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo14aedxwpxefa0vw4uc35nzc58hrjgq94xpvzwlghkunch9asmmfcs7rrswc",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo19u4re0amqzz9guukgwf48vkq08tjf0ws0lfk3mqlazhydrq3278qe020cl",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1mg7wgzux33lxgwn5c6hkn95c7s3qs8373hg54chg7erdmlafvknsrq7uqj",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1f8ca03ah9yfmsxhj3waxsh8qs7cdj4nnh4lqa0hrk223srmtlheqd938ef",
+              "msg": {
+                "claim_admin": {}
+              }
+            },
+            {
+              "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "sender": "osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp",
+              "contract": "osmo1tjrrh046kdrk8s6zqfap7wa4tvczw44d7pdf7wcgfrqh6ujxperqpww8ca",
+              "msg": {
+                "claim_admin": {}
+              }
+            }
+          ],
+          "initial_deposit": [
+            {
+              "denom": "uosmo",
+              "amount": "30000000000"
+            }
+          ],
+          "proposer": "osmo19w2t4ue7qpdh6022m3yxmxvv3w7jla7u3hfq0r",
+          "metadata": "Not Used",
+          "title": "Transfer Stride Wind-Down Transmuter Pools to Osmosis Governance",
+          "summary": "This proposal has the Osmosis governance module accept admin rights over the 31 transmuter pools created for the Stride wind-down.\n\n## Background\n\nStride proposed an orderly wind-down of its chain in September 2026. Redemptions on Stride paused on 12 October while the backing assets unbonded, and the chain stopped producing blocks on 13 November at height 42,866,824.\n\nBefore the halt, Stride created 31 transmuter pools on Osmosis (code 996, transmuter 3.2.0) and funded each with the underlying native asset. Holders redeem by swapping their stToken for the native asset in the matching pool, at Stride's final redemption rate. Each native asset is marked as corrupted in its pool, so the pools only swap one way: stTokens in, native assets out.\n\nThe pools cover the canonical stToken for each asset, plus variants that reached Osmosis through an intermediate chain (for example stATOM sent through Neutron), which are separate IBC denoms on Osmosis.\n\n## Admin rights\n\nEach transmuter has an admin role, separate from the moderator. The admin can add assets, rescale normalisation factors, register and update limiters, set the alloyed denom's metadata, assign the moderator, and transfer the admin role itself.\n\nToday the admin of every pool is the Stride vault multisig, `osmo1k8c2m5cn322akk5wy8lpt87dd2f4yh9afcd7af`. With the Stride chain stopped, these pools are now long-lived Osmosis infrastructure, and their configuration should be controlled by Osmosis governance rather than by a team that is winding down.\n\nThe transmuter transfers admin rights in two steps: the current admin nominates a candidate, and the candidate accepts. On 13 November the Stride vault nominated the governance module (`osmo10d07y265gmmuvt4z0w9aw880jnsr700jjeq4qp`) as admin candidate on all 31 pools, in transactions [B42053C3…](<https://www.mintscan.io/osmosis/tx/B42053C38794242736E3C5D03D5C44E466F157F8BA93FBE06DEAB77C97A929FC>) and [369387E0…](<https://www.mintscan.io/osmosis/tx/369387E0A75F670C6827A49B5BCE3B5EEA50008DB9F7F3F08200CBF7024E8E28>).\n\n## Proposed change\n\nThis proposal executes `claim_admin` on each of the 31 pools from the governance module. Once it executes, the governance module is the admin of every pool, and further changes to them require a governance proposal.\n\n| Pool | stToken | Route to Osmosis |\n| -- | -- | -- |\n| 3628 | stTIA | Direct from Stride |\n| 3629 | stTIA | Via Cosmos Hub |\n| 3630 | stTIA | Via Neutron |\n| 3631 | stTIA | Via Agoric |\n| 3632 | stTIA | Via Celestia |\n| 3633 | stTIA | Via Dymension |\n| 3634 | stATOM | Direct from Stride |\n| 3635 | stATOM | Via Cosmos Hub |\n| 3636 | stATOM | Via Terra |\n| 3637 | stATOM | Via Neutron |\n| 3638 | stATOM | Via Agoric |\n| 3654 | stATOM | Via Secret |\n| 3695 | stATOM | Via Injective |\n| 3639 | stDYDX | Direct from Stride |\n| 3640 | stDYDX | Via Cosmos Hub |\n| 3641 | stISLM | Direct from Stride |\n| 3655 | stISLM | Via Haqq |\n| 3642 | stINJ | Direct from Stride |\n| 3643 | stINJ | Via Cosmos Hub |\n| 3656 | stINJ | Via Secret |\n| 3696 | stINJ | Via Injective |\n| 3644 | stJUNO | Direct from Stride |\n| 3645 | stBAND | Direct from Stride |\n| 3646 | stBAND | Via Cosmos Hub |\n| 3647 | stOSMO | Direct from Stride |\n| 3648 | stOSMO | Via Cosmos Hub |\n| 3649 | stOSMO | Via Secret |\n| 3650 | stLUNA | Direct from Stride |\n| 3651 | stLUNA | Via Terra |\n| 3652 | stSOMM | Direct from Stride |\n| 3653 | stSAGA | Direct from Stride |\n\nThe moderator of every pool is unchanged. The proposal involves no contract migration or code change, and it doesn't change any pool's assets, rates, limiters or fees.\n\n## Benefits\n\n* Configuration of the redemption pools sits with Osmosis governance.\n* If a pool needs maintenance later, such as updating denom metadata or adjusting an asset after the backing is exhausted, governance can do it directly without depending on a multisig whose signers may no longer be active.\n\n## Concerns\n\n* This proposal transfers the admin role only. The native assets backing redemptions were deposited by the Stride vault, which holds the pool shares. Those shares, and the ability to withdraw the remaining backing, stay with the vault. The admin role can't move another account's shares.\n* Until this proposal executes, the Stride vault can still cancel or replace the nomination. If it did, the matching message, and the whole proposal, would fail at execution.\n\n## References\n\n* Transmuter source (v3.2.0): [osmosis-labs/transmuter](<https://github.com/osmosis-labs/transmuter/tree/v3.2.0/contracts/transmuter>)\n* Stride vault multisig: [osmo1k8c2m5cn322akk5wy8lpt87dd2f4yh9afcd7af](<https://www.mintscan.io/osmosis/address/osmo1k8c2m5cn322akk5wy8lpt87dd2f4yh9afcd7af>)\n\n**Forum Post:** [https://forum.osmosis.zone/t/transfer-stride-wind-down-transmuter-pools-to-osmosis-governance/4287](https://forum.osmosis.zone/t/transfer-stride-wind-down-transmuter-pools-to-osmosis-governance/4287)"
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "A8QuPsdLd/p3zQ+6WfgABVIi9DJ2xZ5ll1n+hNXfKD7Z"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "5167"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uosmo",
+            "amount": "143350"
+          }
+        ],
+        "gas_limit": "3583732"
+      }
+    },
+    "signatures": [
+      "VvxwOfiOe4NL28T+/qp6CmQ2Ox0hh0Pvvi54IgsTd/FiZKJUpe8JcNPlPizwm3T9NHowIl/Jl3SX3cKmw1M1LQ=="
+    ]
+  }
+}

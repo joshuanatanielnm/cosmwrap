@@ -1,0 +1,16 @@
+{
+  "chain": "devnet",
+  "chainId": "interchain-devnet-1",
+  "hash": "47D9B0253D84F372699333212A4A2557827B9459405E0DEF116D8806951403C9",
+  "height": "28",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "200000",
+  "gasUsed": "51818",
+  "messageTypes": [
+    "/cosmos.authz.v1beta1.MsgRevoke"
+  ],
+  "appVersion": "0.0.0-",
+  "endpoint": "http://localhost:26657",
+  "recordedAt": "2026-12-04T20:00:39.619Z"
+}

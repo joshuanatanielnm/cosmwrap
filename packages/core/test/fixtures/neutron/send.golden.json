@@ -1,0 +1,51 @@
+{
+  "hash": "1CE3722E5A574C33B0A61F0756D86CB3CE477910B99BBA73D4F4F9AF67CAB94B",
+  "messageTypes": [
+    "/cosmos.bank.v1beta1.MsgSend"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.bank.v1beta1.MsgSend",
+          "from_address": "neutron1z2t4v0z6s6fz273tc0eqzz0n8lglz336yldeqf",
+          "to_address": "neutron1hp5r3zeklamjghqrf7scn4zmm9ragz8ldmlhle",
+          "amount": [
+            {
+              "denom": "untrn",
+              "amount": "1294213"
+            }
+          ]
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "A6OfDyXv0wiOqb+7u/j/ahG7bWlwgHSF5851i/iEIAt2"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "11"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "untrn",
+            "amount": "5000"
+          }
+        ],
+        "gas_limit": "200000"
+      }
+    },
+    "signatures": [
+      "USNRmx5p800WM9r4x4TDtszpQqNZ7J0B4FtPN+pRA+8QZzpYvC7UWn+v5vGL3dTbkURyFRalXvhr3oJEEP/eAA=="
+    ]
+  }
+}

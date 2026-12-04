@@ -1,0 +1,46 @@
+{
+  "hash": "2DCB20A6755307171D2023A24686BA1209B74065E5365E7DE0D70304F6D41990",
+  "messageTypes": [
+    "/cosmos.gov.v1.MsgVote"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.gov.v1.MsgVote",
+          "proposal_id": "1",
+          "voter": "cosmos1733gtfwmql7j4wxzz7clf482kn9v3dhkv476sk",
+          "option": "VOTE_OPTION_YES"
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AmqD1j9M+9cBqW6xVU61HjTDvPaCw5fHvToyJA3CL7KQ"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "2"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "stake",
+            "amount": "5000"
+          }
+        ],
+        "gas_limit": "300000"
+      }
+    },
+    "signatures": [
+      "CwhZVdsopk2J9laWxWVDvue4TXDGwaILn26Uay/mRzNc1VXa/vegX7LTEWcxwZYVfKLQ0X7SOTlnLqWzK2mj4Q=="
+    ]
+  }
+}

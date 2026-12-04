@@ -1,0 +1,59 @@
+{
+  "hash": "3098C61A93B623B337969025C9A2538C004641668AF4BFD6EE59690374DD39F7",
+  "messageTypes": [
+    "/osmosis.concentratedliquidity.v1beta1.MsgCreatePosition"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/osmosis.concentratedliquidity.v1beta1.MsgCreatePosition",
+          "pool_id": "2639",
+          "sender": "osmo12eg3pah3vy2whxnr9hn9qkjm0p0l2lcss8rwx4",
+          "lower_tick": "-13502300",
+          "upper_tick": "-13500600",
+          "tokens_provided": [
+            {
+              "denom": "ibc/27394FB092D2ECCD56123C74F36E4C1F926001CEADA9CA97EA622B25F41E5EB2",
+              "amount": "79052"
+            },
+            {
+              "denom": "ibc/BC26A7A805ECD6822719472BCB7842A48EF09DF206182F8F259B2593EB5D23FB",
+              "amount": "512142564"
+            }
+          ],
+          "token_min_amount0": "460928308",
+          "token_min_amount1": "71147"
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AnEXxiWslydPDIZzSFRgTm64dkTr8BjrVsKaZRT3+Opr"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "117822"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uosmo",
+            "amount": "14541"
+          }
+        ],
+        "gas_limit": "484700"
+      }
+    },
+    "signatures": [
+      "YSn9wdW131y+a60C356mGImKEGFAI9EoA1uEzK+o+d9YWkWMm7s+KTBP4UQDICusMC82vRGVIi+B2iTws2rHwg=="
+    ]
+  }
+}

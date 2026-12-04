@@ -1,0 +1,17 @@
+{
+  "chain": "neutron",
+  "chainId": "neutron-1",
+  "hash": "CC51205FABE4D1FEFFADEEAA4A5CBB82C3D65E7D786A4CD565D2CCFCE8815D6A",
+  "height": "62502297",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "2275146",
+  "gasUsed": "2020863",
+  "messageTypes": [
+    "/cosmwasm.wasm.v1.MsgExecuteContract",
+    "/cosmwasm.wasm.v1.MsgExecuteContract"
+  ],
+  "appVersion": "11.4.0",
+  "endpoint": "https://rpc.cosmos.directory/neutron",
+  "recordedAt": "2026-12-04T20:01:21.537Z"
+}

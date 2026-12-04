@@ -1,0 +1,8 @@
+{
+  "chain": "osmosis",
+  "path": "/cosmos.bank.v1beta1.Query/TotalSupply",
+  "requestHex": "0a021803",
+  "responseBase64": "CiEKDGNsL3Bvb2wvMTA2NhIRMjY0NTEzNzQ2MzUxMTU2NjMKGQoMY2wvcG9vbC8xMDc3EgkyNTQ0NDQ2MTMKGQoMY2wvcG9vbC8xMDg4EgkyNjM5NDkxOTQSDgoMY2wvcG9vbC8xMDkw",
+  "height": "76977531",
+  "appVersion": "32.0.2"
+}

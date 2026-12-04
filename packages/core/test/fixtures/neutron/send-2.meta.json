@@ -1,0 +1,16 @@
+{
+  "chain": "neutron",
+  "chainId": "neutron-1",
+  "hash": "527799FA97D81FF303B74C3A5D99DD469CAF7FF9058337E1EAC8ACBD10FB9F3D",
+  "height": "62494843",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "200000",
+  "gasUsed": "146361",
+  "messageTypes": [
+    "/cosmos.bank.v1beta1.MsgSend"
+  ],
+  "appVersion": "11.4.0",
+  "endpoint": "https://rpc.cosmos.directory/neutron",
+  "recordedAt": "2026-12-04T20:05:34.759Z"
+}

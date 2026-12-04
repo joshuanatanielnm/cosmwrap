@@ -1,0 +1,79 @@
+{
+  "hash": "0F35CFCAC78587E01B7D5F99F6375DECC86EF57CC17D31B6D74CCC45467F7E17",
+  "messageTypes": [
+    "/cosmos.feegrant.v1beta1.MsgGrantAllowance"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.feegrant.v1beta1.MsgGrantAllowance",
+          "granter": "neutron1g8sesvshpzcaymul2z63ph2sranyp5e2se9dt3",
+          "grantee": "neutron14sgh5cnf7rpegn5qepkefx67u4hwr5e78z79jj",
+          "allowance": {
+            "@type": "/cosmos.feegrant.v1beta1.AllowedMsgAllowance",
+            "allowance": {
+              "@type": "/cosmos.feegrant.v1beta1.PeriodicAllowance",
+              "basic": {
+                "spend_limit": [
+                  {
+                    "denom": "untrn",
+                    "amount": "20000000"
+                  }
+                ]
+              },
+              "period": "86400s",
+              "period_spend_limit": [
+                {
+                  "denom": "untrn",
+                  "amount": "2000000"
+                }
+              ],
+              "period_can_spend": [
+                {
+                  "denom": "untrn",
+                  "amount": "2000000"
+                }
+              ],
+              "period_reset": "2026-11-30T09:21:01.188065200Z"
+            },
+            "allowed_messages": [
+              "/cosmos.bank.v1beta1.MsgSend",
+              "/cosmwasm.wasm.v1.MsgExecuteContract",
+              "/cosmwasm.wasm.v1.MsgInstantiateContract",
+              "/ibc.applications.transfer.v1.MsgTransfer"
+            ]
+          }
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "Asv2/eNlFFtiAfZeWiaJyAczcBDkkx1XLgtwln5Dw9lp"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "13377"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "untrn",
+            "amount": "968"
+          }
+        ],
+        "gas_limit": "182613"
+      }
+    },
+    "signatures": [
+      "yFXATmN5kxDSpGXRMo73JS+FOWdLj8s3SFuOKHIB9RMWiZTE8avh6gIO80UCDU7ZdUpTLL1pK8A6uYV/ZxDOfg=="
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "path": "/cosmos.bank.v1beta1.Query/TotalSupply",
+  "typeName": "cosmos.bank.v1beta1.QueryTotalSupplyResponse",
+  "json": {
+    "supply": [
+      {
+        "denom": "stake",
+        "amount": "4000006767234"
+      }
+    ],
+    "pagination": {}
+  }
+}

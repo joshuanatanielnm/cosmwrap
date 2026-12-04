@@ -1,0 +1,37 @@
+{
+  "path": "/osmosis.poolmanager.v1beta1.Query/Pool",
+  "typeName": "osmosis.poolmanager.v1beta1.PoolResponse",
+  "json": {
+    "pool": {
+      "@type": "/osmosis.gamm.v1beta1.Pool",
+      "address": "osmo1mw0ac6rwlp5r8wapwk3zs6g29h8fcscxqakdzw9emkne6c8wjp9q0t3v8t",
+      "id": "1",
+      "pool_params": {
+        "swap_fee": "2000000000000000",
+        "exit_fee": "0"
+      },
+      "future_pool_governor": "24h",
+      "total_shares": {
+        "denom": "gamm/pool/1",
+        "amount": "34976881796550839131811586"
+      },
+      "pool_assets": [
+        {
+          "token": {
+            "denom": "ibc/27394FB092D2ECCD56123C74F36E4C1F926001CEADA9CA97EA622B25F41E5EB2",
+            "amount": "236659066375"
+          },
+          "weight": "536870912000000"
+        },
+        {
+          "token": {
+            "denom": "uosmo",
+            "amount": "10255266071916"
+          },
+          "weight": "536870912000000"
+        }
+      ],
+      "total_weight": "1073741824000000"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "hash": "117BF903AED0B8EF33A962143138A358C77A55F23AED693CE0015FDC7AD73425",
+  "messageTypes": [
+    "/osmosis.gamm.v1beta1.MsgSwapExactAmountIn"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/osmosis.gamm.v1beta1.MsgSwapExactAmountIn",
+          "sender": "osmo1ze3f954mtj30st8dw2qhylfvvtdv5q6x8zxxrj",
+          "routes": [
+            {
+              "pool_id": "3505",
+              "token_out_denom": "factory/osmo147h5x9pcj7lm0cttlaefx6sqq5vdfnmwfcqxkmjd7exqm9gc7grqhr75m0/alloyed/allUSDC"
+            }
+          ],
+          "token_in": {
+            "denom": "ibc/27394FB092D2ECCD56123C74F36E4C1F926001CEADA9CA97EA622B25F41E5EB2",
+            "amount": "56550000"
+          },
+          "token_out_min_amount": "58870437"
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AxJRPonfxMugkbBHYqASxIA/26Qptc5G2XE2oLlg6K1l"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "5774946"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uosmo",
+            "amount": "36000"
+          }
+        ],
+        "gas_limit": "800000",
+        "payer": "osmo1ze3f954mtj30st8dw2qhylfvvtdv5q6x8zxxrj"
+      }
+    },
+    "signatures": [
+      "2Ejx6WJLPHHGGrwKngMWoQkXwEdWjzQm0H3Lb5Igr0R5e4QTywOuA2mTX1pp3OY1ZKVMCQRS//qSFcz5ghm3oA=="
+    ]
+  }
+}

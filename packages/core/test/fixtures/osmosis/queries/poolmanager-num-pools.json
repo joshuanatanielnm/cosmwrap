@@ -1,0 +1,8 @@
+{
+  "chain": "osmosis",
+  "path": "/osmosis.poolmanager.v1beta1.Query/NumPools",
+  "requestHex": "",
+  "responseBase64": "CJUd",
+  "height": "76977531",
+  "appVersion": "32.0.2"
+}

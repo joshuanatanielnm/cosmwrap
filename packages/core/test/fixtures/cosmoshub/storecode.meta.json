@@ -1,0 +1,16 @@
+{
+  "chain": "cosmoshub",
+  "chainId": "cosmoshub-4",
+  "hash": "68FCE81158C2D5D9C47BE3B34CFA4BE40DD3CD74F19098DBD79407F8F6E5FB72",
+  "height": "34177138",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "1371310",
+  "gasUsed": "1263920",
+  "messageTypes": [
+    "/cosmwasm.wasm.v1.MsgStoreCode"
+  ],
+  "appVersion": "v29.2.0",
+  "endpoint": "https://rpc.cosmos.directory/cosmoshub",
+  "recordedAt": "2026-12-04T20:01:48.012Z"
+}

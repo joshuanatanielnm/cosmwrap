@@ -1,0 +1,55 @@
+{
+  "hash": "7245E4CE2AF7807976A74524717ABE0066F0A98CAD3BE7F253B0A88B9E2B799B",
+  "messageTypes": [
+    "/cosmos.gov.v1.MsgVoteWeighted"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.gov.v1.MsgVoteWeighted",
+          "proposal_id": "1",
+          "voter": "cosmos1nu9034m0q5nqwhsz8t83qvahzlwcm8dg6rc7ll",
+          "options": [
+            {
+              "option": "VOTE_OPTION_YES",
+              "weight": "0.600000000000000000"
+            },
+            {
+              "option": "VOTE_OPTION_ABSTAIN",
+              "weight": "0.400000000000000000"
+            }
+          ]
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "Ajuyj9z7qfDU1w464fK3f+GPWeVgwgHrhXaSA+Htne5E"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "14"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "stake",
+            "amount": "5000"
+          }
+        ],
+        "gas_limit": "300000"
+      }
+    },
+    "signatures": [
+      "vyd7c0zlm5ll9Xgzsp980UWSht9Y/j8x0mHX4JLJh/tMGVbNKPCi/BUQr4c+8eLHMxBaHrlKFp4fFypgTU2VhA=="
+    ]
+  }
+}

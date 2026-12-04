@@ -1,0 +1,52 @@
+{
+  "hash": "321F9262F58D4377736606B8378C6F1994898CE3E1A67048E2DC7C771DEAB5A7",
+  "messageTypes": [
+    "/cosmos.bank.v1beta1.MsgSend"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.bank.v1beta1.MsgSend",
+          "from_address": "cosmos1nu9034m0q5nqwhsz8t83qvahzlwcm8dg6rc7ll",
+          "to_address": "cosmos1mpuvjzuzp5h9z3he68u0n3knnlks5p623myv9p",
+          "amount": [
+            {
+              "denom": "stake",
+              "amount": "2500"
+            }
+          ]
+        }
+      ],
+      "memo": "interchain-studio devnet: hello from alice"
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "Ajuyj9z7qfDU1w464fK3f+GPWeVgwgHrhXaSA+Htne5E"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "1"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "stake",
+            "amount": "5000"
+          }
+        ],
+        "gas_limit": "200000"
+      }
+    },
+    "signatures": [
+      "0XGor9quC2x3dQg7CEBm0fkAIZw2i5H8HmF0XnsRQrosu4xzK89dTWhrht1W12X2JEoR5AerpONHom7yeDRLmg=="
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "hash": "79A76F5CE884A6AAB25BFB8B66764DE7A104F7BF3B974D21204E588FEA60FCE1",
+  "messageTypes": [
+    "/cosmos.bank.v1beta1.MsgSend",
+    "/cosmos.bank.v1beta1.MsgSend",
+    "/cosmos.staking.v1beta1.MsgDelegate"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.bank.v1beta1.MsgSend",
+          "from_address": "cosmos1nu9034m0q5nqwhsz8t83qvahzlwcm8dg6rc7ll",
+          "to_address": "cosmos13rfre5amdz6fssj9fn2f25ew2uamk8eeyx8scn",
+          "amount": [
+            {
+              "denom": "stake",
+              "amount": "111"
+            }
+          ]
+        },
+        {
+          "@type": "/cosmos.bank.v1beta1.MsgSend",
+          "from_address": "cosmos1nu9034m0q5nqwhsz8t83qvahzlwcm8dg6rc7ll",
+          "to_address": "cosmos1mpuvjzuzp5h9z3he68u0n3knnlks5p623myv9p",
+          "amount": [
+            {
+              "denom": "stake",
+              "amount": "222"
+            }
+          ]
+        },
+        {
+          "@type": "/cosmos.staking.v1beta1.MsgDelegate",
+          "delegator_address": "cosmos1nu9034m0q5nqwhsz8t83qvahzlwcm8dg6rc7ll",
+          "validator_address": "cosmosvaloper1733gtfwmql7j4wxzz7clf482kn9v3dhkfp20u9",
+          "amount": {
+            "denom": "stake",
+            "amount": "333"
+          }
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "Ajuyj9z7qfDU1w464fK3f+GPWeVgwgHrhXaSA+Htne5E"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "3"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "stake",
+            "amount": "5000"
+          }
+        ],
+        "gas_limit": "400000"
+      }
+    },
+    "signatures": [
+      "8B93SzVrjk/a5eRoLD5X7/sNxhjz2mkRRIlnJherw+k1L4XHK4mxfqD1qgefnD+akW1k6j3+tgbI4ZyQdrBdbw=="
+    ]
+  }
+}

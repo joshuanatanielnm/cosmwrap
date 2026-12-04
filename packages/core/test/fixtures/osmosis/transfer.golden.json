@@ -1,0 +1,53 @@
+{
+  "hash": "563850C8E0933784DCA9FEB2218B7E6B66164EC2D59BAA44C791F8E725DC0AA6",
+  "messageTypes": [
+    "/ibc.applications.transfer.v1.MsgTransfer"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/ibc.applications.transfer.v1.MsgTransfer",
+          "source_port": "transfer",
+          "source_channel": "channel-750",
+          "token": {
+            "denom": "ibc/498A0751C798A0D9A389AA3691123DADA57DAA4FE165D5C75894505B876BA6E4",
+            "amount": "19676691"
+          },
+          "sender": "osmo1nra90utxlzgtdwft5w2d7pczlhl5gljdkx0a3d",
+          "receiver": "noble1nra90utxlzgtdwft5w2d7pczlhl5gljdk7f9l3",
+          "timeout_height": {},
+          "timeout_timestamp": "1796414194345000000"
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "Axn1TAHlPDXsFDwW/+GiZK1v34R//qH17DCHfLvZME9H"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "116770"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uosmo",
+            "amount": "11427"
+          }
+        ],
+        "gas_limit": "346250"
+      }
+    },
+    "signatures": [
+      "H+yTo8k+NRlfs0f73CPah/C1hixL0lWuYOIukbV/rvJw8N2Y4Q0nzoNHQiOFLFgdxO3wIZk6bkVLpycFFKqZaA=="
+    ]
+  }
+}

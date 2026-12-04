@@ -1,0 +1,17 @@
+{
+  "chain": "neutron",
+  "chainId": "neutron-1",
+  "hash": "13D2915D6C044A47FBABA195BB18A169112418A22640E6ED2074E4006BECB2D9",
+  "height": "62502301",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "424682",
+  "gasUsed": "397931",
+  "messageTypes": [
+    "/ibc.core.client.v1.MsgUpdateClient",
+    "/ibc.core.channel.v1.MsgAcknowledgement"
+  ],
+  "appVersion": "11.4.0",
+  "endpoint": "https://rpc.cosmos.directory/neutron",
+  "recordedAt": "2026-12-04T20:01:19.390Z"
+}

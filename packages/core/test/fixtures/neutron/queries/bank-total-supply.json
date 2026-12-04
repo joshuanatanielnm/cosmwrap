@@ -1,0 +1,8 @@
+{
+  "chain": "neutron",
+  "path": "/cosmos.bank.v1beta1.Query/TotalSupply",
+  "requestHex": "0a021803",
+  "responseBase64": "CmQKVmNvaW5mYWN0b3J5Lm5ldXRyb24xNGdhNG1heDB2Mmg5OTZodW44bDJuZDdxcm56ajJuNndjbTZzdXltMGdhNHBoZ3o3dzJyc3l5eXNxcy53bWF4YnRjEgoxNzAzOTk1NDA3Ck4KPGZhY3RvcnkvbmV1dHJvbjEwMHQyY2w5Zjg4ODBmZmE1a2hnbjc0MmY3ZnVsMDh5ZWZueW52Ni91bGVuYRIOMTAwMDAwMDAwMDAwMDAKYQpPZmFjdG9yeS9uZXV0cm9uMTA0NW5tZ2hlNTIwbWZ1Z2puOGg4bmZ0cjIzMDJ0a3BmOGd3c3E2a3ltdnhnNGhuNWZwdHNuN3U0cTAvdGVzdBIOMTAwMDAwMDAwMDAwMDASVApSZmFjdG9yeS9uZXV0cm9uMTA0OGVuZ3JoN3Uwc3NwaGdmZDhsZ3MwNXB5cTdlNG45dWg2dThnMjRmNHV1MjNheTRzNnFjMGNtOWcvQlRDLUJUQw==",
+  "height": "62502339",
+  "appVersion": "11.4.0"
+}

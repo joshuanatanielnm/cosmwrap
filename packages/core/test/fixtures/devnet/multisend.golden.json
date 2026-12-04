@@ -1,0 +1,83 @@
+{
+  "hash": "940C942FF855D8F599DC7CAE871ECE70F3C4802301E98C9ADD069543E135E5A9",
+  "messageTypes": [
+    "/cosmos.bank.v1beta1.MsgMultiSend"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.bank.v1beta1.MsgMultiSend",
+          "inputs": [
+            {
+              "address": "cosmos1nu9034m0q5nqwhsz8t83qvahzlwcm8dg6rc7ll",
+              "coins": [
+                {
+                  "denom": "stake",
+                  "amount": "2331"
+                }
+              ]
+            }
+          ],
+          "outputs": [
+            {
+              "address": "cosmos13rfre5amdz6fssj9fn2f25ew2uamk8eeyx8scn",
+              "coins": [
+                {
+                  "denom": "stake",
+                  "amount": "777"
+                }
+              ]
+            },
+            {
+              "address": "cosmos1mpuvjzuzp5h9z3he68u0n3knnlks5p623myv9p",
+              "coins": [
+                {
+                  "denom": "stake",
+                  "amount": "777"
+                }
+              ]
+            },
+            {
+              "address": "cosmos10n8wguj84hdt9q6tzvhvmlkaludphskjuwpxd2",
+              "coins": [
+                {
+                  "denom": "stake",
+                  "amount": "777"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "Ajuyj9z7qfDU1w464fK3f+GPWeVgwgHrhXaSA+Htne5E"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "2"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "stake",
+            "amount": "5000"
+          }
+        ],
+        "gas_limit": "200000"
+      }
+    },
+    "signatures": [
+      "y8LqhYqLKWBMXRi0VByYm3ErRfdgqvVkxxm9soLe3c8XPvn/avXPzmd1LiKM2dHX+SbhRuLxdx/ROf/zKIXqFg=="
+    ]
+  }
+}

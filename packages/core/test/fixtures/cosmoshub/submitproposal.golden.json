@@ -1,0 +1,67 @@
+{
+  "hash": "6E6F2723808FEFD328DD46B7235D6E359E947815D5B2070CF1B229AF307EE80F",
+  "messageTypes": [
+    "/cosmos.gov.v1.MsgSubmitProposal"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.gov.v1.MsgSubmitProposal",
+          "messages": [
+            {
+              "@type": "/cosmos.mint.v1beta1.MsgUpdateParams",
+              "authority": "cosmos10d07y265gmmuvt4z0w9aw880jnsr700j6zn9kn",
+              "params": {
+                "mint_denom": "uatom",
+                "inflation_rate_change": "1000000000000000000",
+                "inflation_max": "100000000000000000",
+                "inflation_min": "70000000000000000",
+                "goal_bonded": "670000000000000000",
+                "blocks_per_year": "5600000"
+              }
+            }
+          ],
+          "initial_deposit": [
+            {
+              "denom": "uatom",
+              "amount": "500000000"
+            }
+          ],
+          "proposer": "cosmos1velf3gmdsdxe68tvfgj2t3c4570dpfu04ke0fn",
+          "metadata": "Update the blocks_per_year Parameter (Tokenomics proposal 1 of 4)",
+          "title": "Update the blocks_per_year Parameter (Tokenomics proposal 1 of 4)",
+          "summary": "## Summary\n\nThis is Tokenomics Proposal 1 of 4, the first in the sequence set out in [The Hub's Governance Roadmap: Tokenomics and Product Direction](https://forum.cosmos.network/t/the-hubs-governance-roadmap-tokenomics-and-product-direction/17617). It corrects an existing parameter and does not change policy. The other proposals follow on the schedule described there. The draft and community discussion for this proposal are on the [Cosmos Hub forum](https://forum.cosmos.network/t/proposal-draft-update-the-blocks-per-year-parameter-tokenomics-workstream-1-of-4/17664).\n\nThis proposal updates the Cosmos Hub's blocks_per_year parameter from 4,360,000 to 5,600,000 to align ATOM issuance with the network's actual block production rate. It returns inflation from the roughly 12.8% the chain creates today to the 10% maximum governance approved in Proposal 848 (November 2023).\n\nThe parameter was last updated through [Governance Proposal 30](https://www.mintscan.io/cosmos/proposals/30) in November 2020. Since then, the Cosmos Hub's average block time has decreased, meaning the network produces significantly more blocks annually than the minting module assumes. Because ATOM is minted on a per-block basis, this discrepancy causes annualized issuance to exceed the rate implied by the protocol's configured inflation parameters.\n\nBased on block-time measurements from November 29, 2026, the network produces approximately **28% more blocks annually** than the current parameter assumes. At a nominal inflation rate of 10%, this corresponds to approximately 12.8% annualized issuance, holding other inputs constant.\n\n**This proposal corrects that discrepancy without changing the Cosmos Hub's existing inflation policy or requiring a software upgrade.**\n\nBecause this parameter is at risk of slipping again without ongoing monitoring and a recurring adjustment cadence, this proposal also establishes a standard practice that this parameter be revisited and adjusted at least once per year by governance until a more permanent solution can be implemented. Cosmos Labs has also set up monitoring that checks the parameter on a block by block basis and is alerted when it deviates by more than 5% of expectation. In such cases, the parameter will be adjusted by governance immediately.\n\n---\n\n## Background\n\nThe discrepancy was identified during tokenomics research commissioned by Cosmos Labs from Gauntlet. The Cosmos Hub's x/mint module uses blocks_per_year to convert its annual inflation rate into per-block ATOM issuance. However, blocks_per_year is a governance-controlled parameter, not a value automatically adjusted based on observed block times.\n\nWhen the network's block production rate changes, the parameter can become inaccurate.\nThis issue has been addressed previously:\n\n* **[Governance Proposal 1 (2019)](https://www.mintscan.io/cosmos/proposals/1):** Adjusted blocks_per_year to reflect observed block times. See the [original forum discussion](https://forum.cosmos.network/t/proposal-1-accepted-adjustment-of-blocks-per-year-to-come-aligned-with-actual-block-time/1682).\n* **[Governance Proposal 30 (2020)](https://www.mintscan.io/cosmos/proposals/30):** Reduced the parameter from 4,855,015 to 4,360,000 after average block times increased. See the [original forum discussion](https://forum.cosmos.network/t/proposal-30-accepted-governance-proposal-update-blocks-per-year-inflation-param/4076).\n\nThe current proposal follows the same precedent. However, the discrepancy now operates in the opposite direction: blocks are being produced faster than the parameter assumes, resulting in excess annualized issuance. The gap opened in steps as block times fell: about 6% over by mid-May 2022, 12% by November 2022, 18% by July 2023, 23% by November 2024, 27% by late July 2026, and 28% by late November 2026.\n\n---\n\n## Why the Chain Is Minting More ATOM Than Intended\n\nThe Cosmos Hub calculates how much ATOM to mint at each block using its annual inflation rate and the expected number of blocks per year.\n\n### A: How much ATOM is minted per block?\n\nThe Cosmos Hub does not mint an entire year's worth of ATOM at once. Instead, the x/mint module calculates issuance as blocks are produced. To determine the amount minted per block, the module takes the annual issuance implied by the configured inflation rate and divides it by the expected number of blocks per year.\n\nATOM minted per block = Annual ATOM issuance ÷ Expected blocks per year\n\n### B: How much ATOM is actually minted over a year?\n\nBecause ATOM is minted with each block, total annual issuance depends on how many blocks the network actually produces.\n\n**Annual issuance = ATOM minted per block × Actual number of blocks produced**\n\nIf the network produces more blocks than the blocks_per_year parameter assumes, ATOM is minted more frequently, causing annualized issuance to exceed the configured inflation rate.\n\nFor example, the Cosmos Hub's current parameter assumes approximately **4.36 million blocks per year**, while recent observations indicate approximately **5.60 million blocks per year**.\nThis means the network produces roughly **28% more blocks** than expected, resulting in approximately **28% more annualized ATOM issuance** than the configured inflation rate implies, holding other inputs constant.\n\n## What the data shows\n\nA trailing 100,000-block observation window ending at block height 34,106,647 on November 29, 2026 produced the following results:\n\n| Metric | Value |\n|:---|:---|\n| Current blocks_per_year | 4,360,000 |\n| Average observed block time | \\~5.63 seconds |\n| Estimated actual blocks per year | \\~5,602,000 |\n| Difference | \\~28.5% |\n\nAt a nominal inflation rate of 10%, the observed block cadence implies an annualized issuance rate of approximately **12.8%**, rather than 10%, assuming other inputs remain constant.\nThis is an annualized estimate. Actual supply growth over a full year depends on changes in supply, inflation, and block production during that period.\n\n## Proposed Parameter Change\n\nThis proposal updates one parameter in the x/mint module:\n\n| Parameter | Current Value | Proposed Value |\n|:---|:---|:---|\n| blocks_per_year | 4360000 | 5600000 |\n\nThe change will be executed through the MsgUpdateParams governance message.\nBecause the message requires the full parameter set, all other parameters will be included at their existing on-chain values:\n\n```json\n{\n  \"mint_denom\": \"uatom\",\n  \"inflation_rate_change\": \"1.000000000000000000\",\n  \"inflation_max\": \"0.100000000000000000\",\n  \"inflation_min\": \"0.070000000000000000\",\n  \"goal_bonded\": \"0.670000000000000000\",\n  \"blocks_per_year\": \"5600000\"\n}\n```\n\nThe complete parameter set and message schema were verified against the live chain before submission.\n\n**No other parameters will change.** In particular, this proposal does not modify the inflation bounds, target bonded ratio, inflation adjustment rate, staking mechanics, or reward distribution rules.\nNo software upgrade is required.\n\n## Ongoing Monitoring\n\nblocks_per_year is a fixed setting, while block times keep changing. No monitoring was in place after Proposal 30, so the gap opened without any proposal approving it, and it gets worse if left alone: every further speedup in block production widens it.\n\nIf this proposal passes, block cadence will be monitored on an ongoing basis, using the method in the Verification section, and a correcting parameter change will be brought to governance at least once per year. If block times change significantly in between, for example after performance improvements or Cosmos SDK changes on the Cosmos Hub, a correction will be proposed sooner. To track this, Cosmos Labs has set up an alerting suite that monitors block by block and fires an alert when the parameter deviates by more than 5% of baseline. If this occurs, a correction will be proposed to update the parameter.\n\nThe aim is to keep the rate of inflation at the level which governance intended it to be. This practice continues until a permanent solution removes the need for a governance-set value.\n\n## Expected Impact\n\n**ATOM issuance:** At the same nominal inflation rate, per-block issuance would decrease by approximately 22.1% relative to the current configuration. Assuming block cadence remains near the measured level, annualized issuance would align more closely with the configured inflation rate.\n\n**Stakers and validators:** Existing balances and staking mechanics are unaffected. However, newly minted ATOM available for staking rewards would decrease relative to the current configuration, all else equal. At today's staking level, gross staking rewards would move from about 20.2% to about 15.7% a year before validator commission, and about 15.5 million fewer ATOM would be created each year. Dilution falls at the same time: the Hub creates about 12.8 new ATOM per 100 in existence today and about 10 after the correction, so the real change for a staker is smaller than the change in the headline rate.\n\n**Inflation adjustment mechanism:** The correction also aligns the calendar-time response of the bonded-ratio inflation adjustment mechanism with its configured annual rate of change.\n\n**Monetary policy:** The proposal does not change the Hub's inflation bounds, bonded-ratio target, or inflation policy. It corrects the parameter used to execute that policy. It returns issuance to the 10% maximum governance approved in Proposal 848.\n\n---\n\n## Acknowledgement\n\nThank you to the team at [Gauntlet](https://www.gauntlet.xyz/) for discovering this inflation parameter was stale and for proposing a fix! Without their assistance as part of the ongoing tokenomics research workstream, this may have continued to go unnoticed for a substantial period of time.\n\n## Verification\n\nThe proposed value can be independently reproduced using public blockchain data.\nTo verify:\n\n1. Retrieve the timestamps of two blocks 100,000 heights apart.\n2. Calculate average block time by dividing the elapsed time between the blocks by the difference in block heights.\n3. Calculate the estimated annual block count by dividing 31,536,000 (seconds in a 365-day year) by the observed average block time.\n4. Compare the result with the on-chain blocks_per_year parameter, available through: GET /cosmos/mint/v1beta1/params\n\nThis measurement was repeated before submission, and the proposed value was updated from the 5,542,000 in the forum draft to 5,600,000.\n\n---\n\n## Voting Options\n\n**YES**: Supports the proposed parameter change.\n\n**NO**: Opposes the proposed parameter change.\n\n**ABSTAIN**: Participates without expressing support or opposition.\n\n**NO WITH VETO**: Strongly opposes the proposal on the grounds that it is irrelevant, malicious, unjustly harms minority interests, or violates Cosmos Hub governance rules or norms."
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AgEdgpJbBl6p4SN8FP8HCfZH5m5SnzLhE8oz2KwIKW+K"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "20"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uatom",
+            "amount": "27434"
+          }
+        ],
+        "gas_limit": "4572224"
+      }
+    },
+    "signatures": [
+      "8tX3YcLFVEQbKjySEi9j+gAunwLt+5fwXCM55zelMg9boEa5LuATfJdO61dCgUXaerLT7tR8fdHcP62nqTr6lA=="
+    ]
+  }
+}

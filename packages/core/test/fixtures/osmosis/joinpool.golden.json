@@ -1,0 +1,58 @@
+{
+  "hash": "C7885AA8B1A106E27C4197C9F11AB03682AF2A95BE63A51194B150F1FD290153",
+  "messageTypes": [
+    "/osmosis.gamm.v1beta1.MsgJoinPool"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/osmosis.gamm.v1beta1.MsgJoinPool",
+          "sender": "osmo1etm8a4xq33rxlmwvqemr5m335q705q4u8dycru",
+          "pool_id": "2333",
+          "share_out_amount": "1366379871459381088",
+          "token_in_maxs": [
+            {
+              "denom": "ibc/FBBC35295AA037DC0A77796B08DC3003EC918E18E75D61D675A0EEAC0643F36C",
+              "amount": "15519964837"
+            },
+            {
+              "denom": "uosmo",
+              "amount": "143499998"
+            }
+          ]
+        }
+      ],
+      "memo": "OsmosisFE",
+      "timeout_height": "76973865"
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AiuBfqKfqZ7LBmvx0Rvnc1lRut2oMrgxtovR3EfZurxd"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_LEGACY_AMINO_JSON"
+            }
+          },
+          "sequence": "560"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uosmo",
+            "amount": "8750"
+          }
+        ],
+        "gas_limit": "243029"
+      }
+    },
+    "signatures": [
+      "rd0AVzzOIyv9yCaom0B9NyIYhHrGQ8xxl7ELpqWYbrZmZPN/ztRaq82NlOfLyFoSUFWqCKow35Uln66GCx95jA=="
+    ]
+  }
+}

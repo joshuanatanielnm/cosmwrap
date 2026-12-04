@@ -1,0 +1,56 @@
+{
+  "hash": "B73DDBC67AE6C85364AA229FA4CF21FE72E6BA23FE9D1455F3CD5CAF221DCE90",
+  "messageTypes": [
+    "/osmosis.poolmanager.v1beta1.MsgSwapExactAmountIn"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/osmosis.poolmanager.v1beta1.MsgSwapExactAmountIn",
+          "sender": "osmo1zkcrjxxfwn35newp3arf472n2m0m32ehjtcc6d",
+          "routes": [
+            {
+              "pool_id": "3502",
+              "token_out_denom": "factory/osmo1z6r6qdknhgsc0zeracktgpcxf43j6sekq07nw8sxduc9lg0qjjlqfu25e3/alloyed/allBTC"
+            }
+          ],
+          "token_in": {
+            "denom": "factory/osmo147h5x9pcj7lm0cttlaefx6sqq5vdfnmwfcqxkmjd7exqm9gc7grqhr75m0/alloyed/allUSDC",
+            "amount": "30000000"
+          },
+          "token_out_min_amount": "1"
+        }
+      ],
+      "memo": "allbtc_USDC Swap"
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AwYJdVxjMzhWMCYNcZSKSnLNRgPxDhv8kDW7L5nDD1wf"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "2409"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uosmo",
+            "amount": "100000"
+          }
+        ],
+        "gas_limit": "1200000"
+      }
+    },
+    "signatures": [
+      "STkkqGGFgyqkHRa0XGmZmebM0i4ZXgXp/cwVI51ywvgXYLxQ++4ebSVVN8XnBc79+GaXrJdnDf0V2OxOaALpMQ=="
+    ]
+  }
+}

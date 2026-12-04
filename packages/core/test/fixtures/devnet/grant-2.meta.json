@@ -1,0 +1,16 @@
+{
+  "chain": "devnet",
+  "chainId": "interchain-devnet-1",
+  "hash": "9A34C7E8F07DA0B69148BA2B9A9F617E69E3111EDF4AB3EA54F3A5531E503287",
+  "height": "25",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "200000",
+  "gasUsed": "59483",
+  "messageTypes": [
+    "/cosmos.authz.v1beta1.MsgGrant"
+  ],
+  "appVersion": "0.0.0-",
+  "endpoint": "http://localhost:26657",
+  "recordedAt": "2026-12-04T20:00:39.615Z"
+}

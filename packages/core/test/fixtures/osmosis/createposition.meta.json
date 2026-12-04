@@ -1,0 +1,16 @@
+{
+  "chain": "osmosis",
+  "chainId": "osmosis-1",
+  "hash": "3098C61A93B623B337969025C9A2538C004641668AF4BFD6EE59690374DD39F7",
+  "height": "76977433",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "484700",
+  "gasUsed": "411568",
+  "messageTypes": [
+    "/osmosis.concentratedliquidity.v1beta1.MsgCreatePosition"
+  ],
+  "appVersion": "32.0.2",
+  "endpoint": "https://rpc.cosmos.directory/osmosis",
+  "recordedAt": "2026-12-04T19:59:28.279Z"
+}

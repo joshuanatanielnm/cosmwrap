@@ -1,0 +1,66 @@
+{
+  "hash": "5D8D4673369EBE93D1B0CAE90E902E4F56FF278524FF49A8AF3DCF1664E9E42F",
+  "messageTypes": [
+    "/cosmos.gov.v1.MsgSubmitProposal"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.gov.v1.MsgSubmitProposal",
+          "messages": [
+            {
+              "@type": "/cosmos.bank.v1beta1.MsgSend",
+              "from_address": "cosmos10d07y265gmmuvt4z0w9aw880jnsr700j6zn9kn",
+              "to_address": "cosmos1nu9034m0q5nqwhsz8t83qvahzlwcm8dg6rc7ll",
+              "amount": [
+                {
+                  "denom": "stake",
+                  "amount": "1"
+                }
+              ]
+            }
+          ],
+          "initial_deposit": [
+            {
+              "denom": "stake",
+              "amount": "1000000"
+            }
+          ],
+          "proposer": "cosmos1nu9034m0q5nqwhsz8t83qvahzlwcm8dg6rc7ll",
+          "metadata": "ipfs://CID",
+          "title": "Devnet test proposal",
+          "summary": "Send 1stake from the gov module to alice (decoder fixture)."
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "Ajuyj9z7qfDU1w464fK3f+GPWeVgwgHrhXaSA+Htne5E"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "13"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "stake",
+            "amount": "5000"
+          }
+        ],
+        "gas_limit": "400000"
+      }
+    },
+    "signatures": [
+      "KmijbhtAi76doEZXfQDeYthFOHPysNRozqhUN3xHYbU+lnzQISEhKilckzX/lNxzm5vzdJjyUxrgzeOpenTxug=="
+    ]
+  }
+}

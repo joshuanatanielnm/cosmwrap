@@ -1,0 +1,56 @@
+{
+  "hash": "F983CB78783E4BAD6AAFDD7302E5138983A874B95138154FE3C8494CD9087F24",
+  "messageTypes": [
+    "/cosmos.authz.v1beta1.MsgGrant"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.authz.v1beta1.MsgGrant",
+          "granter": "cosmos1nu9034m0q5nqwhsz8t83qvahzlwcm8dg6rc7ll",
+          "grantee": "cosmos13rfre5amdz6fssj9fn2f25ew2uamk8eeyx8scn",
+          "grant": {
+            "authorization": {
+              "@type": "/cosmos.bank.v1beta1.SendAuthorization",
+              "spend_limit": [
+                {
+                  "denom": "stake",
+                  "amount": "5000000"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "Ajuyj9z7qfDU1w464fK3f+GPWeVgwgHrhXaSA+Htne5E"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "9"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "stake",
+            "amount": "5000"
+          }
+        ],
+        "gas_limit": "200000"
+      }
+    },
+    "signatures": [
+      "IqDkEoWg3tZmd23Kx37lcOAay2spme+lR5sRx/GoiB9d01GQHize+DcUHtwJCp5QiLKmZjuG3bE8JcmfKPO1aQ=="
+    ]
+  }
+}

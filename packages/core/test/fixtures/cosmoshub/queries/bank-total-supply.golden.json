@@ -1,0 +1,23 @@
+{
+  "path": "/cosmos.bank.v1beta1.Query/TotalSupply",
+  "typeName": "cosmos.bank.v1beta1.QueryTotalSupplyResponse",
+  "json": {
+    "supply": [
+      {
+        "denom": "cosmosvaloper1000ya26q2cmh399q4c5aaacd9lmmdqp90kw2jn/127105",
+        "amount": "25499998"
+      },
+      {
+        "denom": "cosmosvaloper1000ya26q2cmh399q4c5aaacd9lmmdqp90kw2jn/134484",
+        "amount": "15594733"
+      },
+      {
+        "denom": "cosmosvaloper1000ya26q2cmh399q4c5aaacd9lmmdqp90kw2jn/134896",
+        "amount": "14499998"
+      }
+    ],
+    "pagination": {
+      "next_key": "Y29zbW9zdmFsb3BlcjEwMDB5YTI2cTJjbWgzOTlxNGM1YWFhY2Q5bG1tZHFwOTBrdzJqbi8xNDE1MDg="
+    }
+  }
+}

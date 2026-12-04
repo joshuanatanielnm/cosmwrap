@@ -1,0 +1,76 @@
+{
+  "hash": "0CA81E7E9A20C29EF2E9B35878682A33F70A6ABB2EFCE11FE798B76A82551701",
+  "messageTypes": [
+    "/osmosis.poolmanager.v1beta1.MsgSplitRouteSwapExactAmountIn"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/osmosis.poolmanager.v1beta1.MsgSplitRouteSwapExactAmountIn",
+          "sender": "osmo1ujm8z2zxe253tvfvc74zf8v3lett3e0atvrxkj",
+          "routes": [
+            {
+              "pools": [
+                {
+                  "pool_id": "1652",
+                  "token_out_denom": "ibc/498A0751C798A0D9A389AA3691123DADA57DAA4FE165D5C75894505B876BA6E4"
+                },
+                {
+                  "pool_id": "3497",
+                  "token_out_denom": "factory/osmo147h5x9pcj7lm0cttlaefx6sqq5vdfnmwfcqxkmjd7exqm9gc7grqhr75m0/alloyed/allUSDC"
+                }
+              ],
+              "token_in_amount": "4598744917"
+            },
+            {
+              "pools": [
+                {
+                  "pool_id": "1075",
+                  "token_out_denom": "uosmo"
+                },
+                {
+                  "pool_id": "3499",
+                  "token_out_denom": "factory/osmo147h5x9pcj7lm0cttlaefx6sqq5vdfnmwfcqxkmjd7exqm9gc7grqhr75m0/alloyed/allUSDC"
+                }
+              ],
+              "token_in_amount": "1970890679"
+            }
+          ],
+          "token_in_denom": "ibc/613BF0BF2F2146AE9941E923725745E931676B2C14E9768CD609FA0849B2AE13",
+          "token_out_min_amount": "11004412"
+        }
+      ],
+      "memo": "OsmosisFE",
+      "timeout_height": "76977578"
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "A7I/Yr9TJK4klrr94a4tPMLt0/3gyf1HgbOQxQGNYKyy"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_LEGACY_AMINO_JSON"
+            }
+          },
+          "sequence": "972"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uosmo",
+            "amount": "73975"
+          }
+        ],
+        "gas_limit": "1494432"
+      }
+    },
+    "signatures": [
+      "Smx+pDxelKoyI6EsjuI927FLUsKn+U4bUUnosFF1Vds9OYym/LPtNqRu8+FNvQKifY7z9cMgreHqfRc2OdKN9Q=="
+    ]
+  }
+}

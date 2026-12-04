@@ -1,0 +1,57 @@
+{
+  "path": "/cosmos.staking.v1beta1.Query/Validators",
+  "typeName": "cosmos.staking.v1beta1.QueryValidatorsResponse",
+  "json": {
+    "validators": [
+      {
+        "operator_address": "cosmosvaloper13rfre5amdz6fssj9fn2f25ew2uamk8eepjn95q",
+        "consensus_pubkey": {
+          "@type": "/cosmos.crypto.ed25519.PubKey",
+          "key": "TLxREhccEm1C2PGolmeLP60OVazb6f46RvO7ELvHZtw="
+        },
+        "status": "BOND_STATUS_BONDED",
+        "tokens": "9000000",
+        "delegator_shares": "9000000000000000000000000",
+        "description": {
+          "moniker": "devnet-validator-2",
+          "website": "https://example.com",
+          "details": "edited by seed.sh"
+        },
+        "unbonding_time": "1970-01-01T00:00:00Z",
+        "commission": {
+          "commission_rates": {
+            "rate": "50000000000000000",
+            "max_rate": "200000000000000000",
+            "max_change_rate": "10000000000000000"
+          },
+          "update_time": "2026-12-04T19:59:38.258690838Z"
+        },
+        "min_self_delegation": "1"
+      },
+      {
+        "operator_address": "cosmosvaloper1733gtfwmql7j4wxzz7clf482kn9v3dhkfp20u9",
+        "consensus_pubkey": {
+          "@type": "/cosmos.crypto.ed25519.PubKey",
+          "key": "Ft2l/ANm0LHJVBQKiRcSlm75yrDSlrs2T5V9bqKVgGw="
+        },
+        "status": "BOND_STATUS_BONDED",
+        "tokens": "100047000333",
+        "delegator_shares": "100047000333000000000000000000",
+        "description": {
+          "moniker": "devnet"
+        },
+        "unbonding_time": "1970-01-01T00:00:00Z",
+        "commission": {
+          "commission_rates": {
+            "rate": "100000000000000000",
+            "max_rate": "200000000000000000",
+            "max_change_rate": "10000000000000000"
+          },
+          "update_time": "2026-12-04T19:59:26.535085889Z"
+        },
+        "min_self_delegation": "1"
+      }
+    ],
+    "pagination": {}
+  }
+}

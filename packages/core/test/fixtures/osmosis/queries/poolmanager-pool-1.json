@@ -1,0 +1,8 @@
+{
+  "chain": "osmosis",
+  "path": "/osmosis.poolmanager.v1beta1.Query/Pool",
+  "requestHex": "0801",
+  "responseBase64": "CtACChovb3Ntb3Npcy5nYW1tLnYxYmV0YTEuUG9vbBKxAgo/b3NtbzFtdzBhYzZyd2xwNXI4d2Fwd2szenM2ZzI5aDhmY3NjeHFha2R6dzllbWtuZTZjOHdqcDlxMHQzdjh0EAEaFQoQMjAwMDAwMDAwMDAwMDAwMBIBMCIDMjRoKikKC2dhbW0vcG9vbC8xEhozNDk3Njg4MTc5NjU1MDgzOTEzMTgxMTU4NjJnClQKRGliYy8yNzM5NEZCMDkyRDJFQ0NENTYxMjNDNzRGMzZFNEMxRjkyNjAwMUNFQURBOUNBOTdFQTYyMkIyNUY0MUU1RUIyEgwyMzY2NTkwNjYzNzUSDzUzNjg3MDkxMjAwMDAwMDIqChcKBXVvc21vEg4xMDI1NTI2NjA3MTkxNhIPNTM2ODcwOTEyMDAwMDAwOhAxMDczNzQxODI0MDAwMDAw",
+  "height": "76977531",
+  "appVersion": "32.0.2"
+}

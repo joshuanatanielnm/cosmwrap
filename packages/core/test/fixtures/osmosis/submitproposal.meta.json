@@ -1,0 +1,16 @@
+{
+  "chain": "osmosis",
+  "chainId": "osmosis-1",
+  "hash": "7F884B3F419DA84B7E47C6B3D34F6C02F939FCF1D0BE28580B0228EE5BFB3688",
+  "height": "75538937",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "3583732",
+  "gasUsed": "2392826",
+  "messageTypes": [
+    "/cosmos.gov.v1.MsgSubmitProposal"
+  ],
+  "appVersion": "32.0.2",
+  "endpoint": "https://rpc.cosmos.directory/osmosis",
+  "recordedAt": "2026-12-04T19:59:15.378Z"
+}

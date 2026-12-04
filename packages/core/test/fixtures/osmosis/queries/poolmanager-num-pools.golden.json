@@ -1,0 +1,7 @@
+{
+  "path": "/osmosis.poolmanager.v1beta1.Query/NumPools",
+  "typeName": "osmosis.poolmanager.v1beta1.NumPoolsResponse",
+  "json": {
+    "num_pools": "3733"
+  }
+}

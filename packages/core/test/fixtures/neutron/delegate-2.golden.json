@@ -1,0 +1,49 @@
+{
+  "hash": "65AB262544EC5E957839A8022F765DD3B7A897D45C53DE2D951E65298D7C1645",
+  "messageTypes": [
+    "/cosmos.staking.v1beta1.MsgDelegate"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.staking.v1beta1.MsgDelegate",
+          "delegator_address": "neutron1aa4nkgka87uu2pzxz2z0gtd90t8ydwy7dgsxeg",
+          "validator_address": "neutronvaloper1pggzzg4wzsyxpcg9g57h5hkwumf3507yvcf4u6",
+          "amount": {
+            "denom": "untrn",
+            "amount": "11675062"
+          }
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AsZOjl6hel3Fi5O4vVF4NKDdlGEw9lKeVHa7Va4crQ/g"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_LEGACY_AMINO_JSON"
+            }
+          },
+          "sequence": "759"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "untrn",
+            "amount": "5502"
+          }
+        ],
+        "gas_limit": "865064"
+      }
+    },
+    "signatures": [
+      "+HzGBFYu/X/TKJ45YWalw9ZtxD/RIM/ROGcxmMNhGUAlIswO7BW7rYTWA4WnjFLN+EnUb40mzP0bFKLDwf/EqQ=="
+    ]
+  }
+}
