@@ -8,6 +8,7 @@ Read-only Cosmos developer tooling on one runtime Protobuf engine: the **Decoder
 
 ```
 apps/web            Next.js 16 Decoder (still the starter page)
+apps/mcp            read-only Cosmos MCP server, stdio + Streamable HTTP (see apps/mcp/README.md)
 packages/chains     launch chains, chain-registry lookup, endpoint health and failover
 packages/transport  CometBFT JSON-RPC: abci_query, tx by hash (REST + block fallback), tx_search, blocks
 packages/schemas    descriptor snapshots + live cosmos.reflection.v1, registry building, caching
@@ -32,6 +33,8 @@ pnpm snapshot [cosmoshub osmosis neutron devnet]   # refresh descriptor snapshot
 pnpm record-fixtures <chain> --auto --target 20    # record real txs as golden fixtures
 UPDATE_GOLDEN=1 pnpm --filter @interchain/core test   # rewrite goldens, then review the diff
 pnpm test:live     # opt-in tests against real chains
+pnpm --filter @interchain/mcp dev     # MCP server over stdio, from source
+pnpm --filter @interchain/mcp build && node apps/mcp/dist/cli.js --http --port 3333   # Streamable HTTP
 ```
 
 Local devnet: see [tools/devnet/README.md](tools/devnet/README.md).

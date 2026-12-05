@@ -1,0 +1,15 @@
+{
+ "recordedAt": "2026-12-05T05:55:48.086Z",
+ "exchanges": [
+  {
+   "url": "https://rpc.cosmos.directory/osmosis/abci_info",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"data\":\"OsmosisApp\",\"version\":\"32.0.2\",\"last_block_height\":\"77018602\",\"last_block_app_hash\":\"e6uzrvg4F6zf7L8oZhONxqp1LF+fX02N9DYUnNE8fUs=\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/osmosis/abci_query?path=%22%2Fcosmos.bank.v1beta1.Query%2FSupplyOf%22&data=0x0a05756f736d6f&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"ChgKBXVvc21vEg83OTM2ODA5NjU3NjM2MzQ=\",\"proofOps\":null,\"height\":\"77018605\",\"codespace\":\"\"}}}"
+  }
+ ]
+}
