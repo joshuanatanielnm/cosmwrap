@@ -1,0 +1,70 @@
+{
+ "recordedAt": "2026-12-05T05:55:56.053Z",
+ "exchanges": [
+  {
+   "url": "https://rpc.cosmos.directory/cosmoshub/abci_info",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"data\":\"GaiaApp\",\"version\":\"v29.2.0\",\"last_block_height\":\"34183524\",\"last_block_app_hash\":\"idIntNvXe6ZPgTYQ0PAjXAZhkyGyNxoO/SZPRd4ZH34=\"}}}"
+  },
+  {
+   "url": "https://chains.cosmos.directory/cosmoshub",
+   "status": 200,
+   "body": "{\"chain\":{\"chain_name\":\"cosmoshub\",\"chain_id\":\"cosmoshub-4\",\"pretty_name\":\"Cosmos Hub\",\"bech32_prefix\":\"cosmos\",\"codebase\":{\"git_repo\":\"https://github.com/cosmos/gaia\",\"recommended_version\":\"v28.0.0\",\"compatible_versions\":[\"v28.0.0\"],\"consensus\":{\"type\":\"cometbft\",\"version\":\"v0.38.23\"},\"binaries\":{\"darwin/amd64\":\"https://github.com/cosmos/gaia/releases/download/v28.0.0/gaiad-v28.0.0-darwin-amd64\",\"linux/amd64\":\"https://github.com/cosmos/gaia/releases/download/v28.0.0/gaiad-v28.0.0-linux-amd64\"},\"genesis\":{\"genesis_url\":\"https://github.com/cosmos/mainnet/raw/master/genesis/genesis.cosmoshub-4.json.gz\"},\"sdk\":{\"type\":\"cosmos\",\"version\":\"v0.53.4\",\"tag\":\"v0.53.4\"},\"ibc\":{\"type\":\"go\",\"version\":\"v10.7.0\"},\"cosmwasm\":{\"version\":\"v0.60.8\",\"repo\":\"https://github.com/CosmWasm/wasmd\",\"tag\":\"v0.60.8\"},\"tag\":\"v28.0.0\"},\"staking\":{\"staking_tokens\":[{\"denom\":\"uatom\"}]},\"apis\":{\"rpc\":[{\"address\":\"https://cosmos.rpc.uquad.org:443\",\"provider\":\"QUAD\"},{\"address\":\"https://rpc.cosmoshub-main.ccvalidators.com:443\",\"provider\":\"CryptoCrew\",\"archive\":true},{\"address\":\"https://cosmoshub.tendermintrpc.lava.build:443\",\"provider\":\"Lava\"},{\"address\":\"https://cosmos-rpc.quickapi.com:443\",\"provider\":\"Chainlayer\"},{\"address\":\"https://rpc.lavenderfive.com:443/cosmoshub\",\"provider\":\"Lavender.Five Nodes 🐝\"}],\"rest\":[{\"address\":\"https://cosmos.rpc.uquad.org:443\",\"provider\":\"QUAD\"},{\"address\":\"https://rest.cosmoshub-main.ccvalidators.com:443\",\"provider\":\"CryptoCrew\",\"archive\":true},{\"address\":\"https://cosmoshub.lava.build:443\",\"provider\":\"Lava\"},{\"address\":\"https://cosmos-lcd.quickapi.com:443\",\"provider\":\"Chainlayer\"},{\"address\":\"https://rest.cosmoshub.goldenratiostaking.net\",\"provider\":\"Golden Ratio Staking\"}],\"grpc\":[{\"address\":\"grpc.cosmoshub-main.ccvalidators.com:443\",\"provider\":\"CryptoCrew\",\"archive\":true},{\"address\":\"https://cosmoshub.grpc.lava.build\",\"provider\":\"Lava\"},{\"address\":\"cosmoshub.lavenderfive.com:443\",\"provider\":\"Lavender.Five Nodes 🐝\"},{\"address\":\"cosmos-grpc.polkachu.com:14990\",\"provider\":\"Polkachu\"},{\"address\":\"grpc.cosmos.interbloc.org:443\",\"provider\":\"Interbloc\"}],\"wss\":[{\"address\":\"wss://rpc.cosmos.cumulo.com.es/websocket\",\"provider\":\"Cumulo\"}]},\"status\":\"live\",\"network_type\":\"mainnet\",\"assets\":[{\"denom\":\"uatom\",\"symbol\":\"ATOM\",\"decimals\":6,\"name\":\"Cosmos Hub Atom\"},{\"denom\":\"factory/cosmos1wdja2gcsesyl07raq9jm3rcvu0sse5zkev0h8m/Nether\",\"symbol\":\"NTHR\",\"decimals\":6,\"name\":\"Nether\"},{\"denom\":\"factory/cosmos1s8qx0zvz8yd6e4x0mqmqf7fr9vvfn6226hkvrq/ustars\",\"symbol\":\"STARS\",\"decimals\":6,\"name\":\"Stargaze\"},{\"denom\":\"factory/cosmos146s5j3t7gh2g37ywm47dp8avhesu2htvjjaxq7z55e7xj0rq0k8q5qnjjy/PHMN\",\"symbol\":\"PHMN\",\"decimals\":6,\"name\":\"POSTHUMAN\"},{\"denom\":\"factory/cosmos1nxxz937qd6zqxllwplydy6hts97c4amaqj8jxa57nsme3dmckk4s3mqujr/RESP\",\"symbol\":\"RESP\",\"decimals\":6,\"name\":\"POSTHUMAN Reputation\"},{\"denom\":\"factory/cosmos1w9ee57gnduzm4l9h6xwn9tee9pyh8wlr4r9r35/art\",\"symbol\":\"ART\",\"decimals\":6,\"name\":\"pARTy\"},{\"denom\":\"factory/cosmos1czdq25vuxw64gcj3lwvl3z93l76d92y7nys9u2/cinn\",\"symbol\":\"CINN\",\"decimals\":6,\"name\":\"Mr. Cinnamon\"}]}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/cosmoshub/abci_query?path=%22%2Fcosmos.bank.v1beta1.Query%2FAllBalances%22&data=0x0a2d636f736d6f7331706d3476643536706b7a61797667397163396570307767736876747a7167797968716868676a120318f403&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"Ck8KRGliYy8wODcyQUYwRDFCMEY2RjIzQkE2NzYzMUY5QTRBRkY2MzNGMjg5RUU3QjM5MDQ3OEQ3QkE0RjA2NEE1MTM1MTYyEgcxODkyOTIyCk8KRGliYy8xNTQyRjhEQzcwRTc5OTk2OTFFOTkxRTFFREVCMUI0N0U2NUUzQTIxN0IxNjQ5RDM0NzA5OEVFNDhBQ0I1ODBGEgczMzg1NzU4CkwKRGliYy8yN0JDQkMwOThBM0FFMzFDODBFMThBM0VBN0E1MTZGMjUzMEI3MzYyRjgzRDc5OTJBNEQ3ODg4REJCNTg2RDMzEgQ0MTUxClQKRGliYy8zRUY3NEMxQjlGNUM2NUYyRjk2MTlCMEM1QTM1MTM1NjI0QkQxNTc1OUQwMTY2NzhGODY0ODVERDFDNUFBMjRBEgwxMjAwMDAwMDAwMDAKUgpEaWJjLzg4QzhEOThFNTQ0QjIwMzE5RjY5RjNBN0UwRjlFMEZCM0Q0MTYzREYyRkZDQUY3QjYwM0I0MkRFOUUwRUMzMzMSCjYyMzQ3ODA4OTkKUwpEaWJjLzkxNTk5MkM4NDg2RDI5OTk0MTI5MkE5MTM2NDAxNjdGMEJBMDJEQzJGNTk5QkZGRUQwNzMyQ0U5MzJDMkZDQzQSCzYwMDAwMDAwMDAwCksKRGliYy9CMDU1MzlCNjZCNzJFMjczOUI5ODZCODYzOTFFNUQwOEYxMkI4RDVEMkMyQTdGOEY4Q0Y5QURGNjc0REZBMjMxEgM2MjMKUwpEaWJjL0IwODQ1QjQ4RDNDQTlGNjZCNEUyREQ2MTBCMzlFMzZBN0E3Q0ZBQ0EyNjI5RDlCQTg4MDI0MUFFNTY4OEI2MUQSCzU5NDA3NjY2NjEzClAKRGliYy9EM0ZCNjM3ODU5OUUzMUE0QkQ1OTY1MTczQkY2Q0U4NzNERDJGRDUyNzBGOEFCRDg3Njk3NjVCRUYyRTBFQTVEEggyNDQyNDI0MApSCkRpYmMvRTg4NzQxMDU0ODk0NTUxNTg0NDc0NUY1MzMxQTcyMUJENTg2RURBNEJCMzAzNDNFQTAwQkU0M0JFM0JCNjcwOBIKNTAwMDAwMDAwMAoPCgV1YXRvbRIGMTMxMzY0EgA=\",\"proofOps\":null,\"height\":\"34183524\",\"codespace\":\"\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/cosmoshub/abci_query?path=%22%2Fibc.applications.transfer.v1.Query%2FDenom%22&data=0x0a4030383732414630443142304636463233424136373633314639413441464636333346323839454537423339303437384437424134463036344135313335313632&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"CiEKBXVlbHlzGhgKCHRyYW5zZmVyEgxjaGFubmVsLTEyNjY=\",\"proofOps\":null,\"height\":\"34183524\",\"codespace\":\"\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/cosmoshub/abci_query?path=%22%2Fibc.applications.transfer.v1.Query%2FDenom%22&data=0x0a4031353432463844433730453739393936393145393931453145444542314234374536354533413231374231363439443334373039384545343841434235383046&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"CiAKBXVzY3J0GhcKCHRyYW5zZmVyEgtjaGFubmVsLTIzNQ==\",\"proofOps\":null,\"height\":\"34183524\",\"codespace\":\"\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/cosmoshub/abci_query?path=%22%2Fibc.applications.transfer.v1.Query%2FDenom%22&data=0x0a4032374243424330393841334145333143383045313841334541374135313646323533304237333632463833443739393241344437383838444242353836443333&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"CjgKBXV1c2RjGhgKCHRyYW5zZmVyEgxjaGFubmVsLTEyNjYaFQoIdHJhbnNmZXISCWNoYW5uZWwtMg==\",\"proofOps\":null,\"height\":\"34183524\",\"codespace\":\"\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/cosmoshub/abci_query?path=%22%2Fibc.applications.transfer.v1.Query%2FDenom%22&data=0x0a4038384338443938453534344232303331394636394633413745304639453046423344343136334446324646434146374236303342343244453945304543333333&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"CmMKR2N3MjA6bmV1dHJvbjE1ZXJ4OHhybGhlbnRyemt1ZDJ6ajZkeXdwMjN2a2RmbWVkMnp0eWwzZjVoam0zOW15bjNzaHJxYXNxGhgKCHRyYW5zZmVyEgxjaGFubmVsLTE0MzQ=\",\"proofOps\":null,\"height\":\"34183524\",\"codespace\":\"\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/cosmoshub/abci_query?path=%22%2Fibc.applications.transfer.v1.Query%2FDenom%22&data=0x0a4033454637344331423946354336354632463936313942304335413335313335363234424431353735394430313636373846383634383544443143354141323441&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"CmMKR2N3MjA6bmV1dHJvbjF0Y2w2ZDh2bmhkZWxqZ3ZtNnlsZ2dmN3NuODlwNnlqOTJxcjI0amNwY3Fqejh2a3lnZXJzZTVrOXR4GhgKCHRyYW5zZmVyEgxjaGFubmVsLTE3MTg=\",\"proofOps\":null,\"height\":\"34183524\",\"codespace\":\"\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/cosmoshub/abci_query?path=%22%2Fibc.applications.transfer.v1.Query%2FDenom%22&data=0x0a4039313539393243383438364432393939343132393241393133363430313637463042413032444332463539394246464544303733324345393332433246434334&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"CmMKR2N3MjA6bmV1dHJvbjEwcWNld2F5ZXQyc3Y1NGF6YWM3NXkyM3J1eG5zanF6bDdlYXVsNTBhcDl0ejJ0bHYyM3Bxbnpka2w1GhgKCHRyYW5zZmVyEgxjaGFubmVsLTE3MTg=\",\"proofOps\":null,\"height\":\"34183524\",\"codespace\":\"\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/cosmoshub/abci_query?path=%22%2Fibc.applications.transfer.v1.Query%2FDenom%22&data=0x0a4042303535333942363642373245323733394239383642383633393145354430384631324238443544324332413746384638434639414446363734444641323331&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"CiIKB3N0dWF0b20aFwoIdHJhbnNmZXISC2NoYW5uZWwtMzkx\",\"proofOps\":null,\"height\":\"34183524\",\"codespace\":\"\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/cosmoshub/abci_query?path=%22%2Fibc.applications.transfer.v1.Query%2FDenom%22&data=0x0a4042303834354234384433434139463636423445324444363130423339453336413741374346414341323632394439424138383032343141453536383842363144&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"CmMKR2N3MjA6bmV1dHJvbjFsOGV6dGYya2trNG12aGdhdHh3bDBmZ3QydTI1ODN5YzRobjhuZmZzcnh0c3c3MzdscnpzZ2VmcGRyGhgKCHRyYW5zZmVyEgxjaGFubmVsLTE3MTg=\",\"proofOps\":null,\"height\":\"34183524\",\"codespace\":\"\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/cosmoshub/abci_query?path=%22%2Fibc.applications.transfer.v1.Query%2FDenom%22&data=0x0a4044334642363337383539394533314134424435393635313733424636434538373344443246443532373046384142443837363937363542454632453045413544&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"CiAKBXVjbWR4GhcKCHRyYW5zZmVyEgtjaGFubmVsLTQwMA==\",\"proofOps\":null,\"height\":\"34183524\",\"codespace\":\"\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/cosmoshub/abci_query?path=%22%2Fibc.applications.transfer.v1.Query%2FDenom%22&data=0x0a4045383837343130353438393435353135383434373435463533333141373231424435383645444134424233303334334541303042453433424533424236373038&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"CnEKPmZhY3RvcnkvanVubzF0bTc0OHh0bDR3bXhmbjVocW42cjY2dHp2MGNzYzNxc2V5MDRzdC91YXRvbWRyb3BzGhcKCHRyYW5zZmVyEgtjaGFubmVsLTE0MRoWCgh0cmFuc2ZlchIKY2hhbm5lbC00Mg==\",\"proofOps\":null,\"height\":\"34183524\",\"codespace\":\"\"}}}"
+  }
+ ]
+}
