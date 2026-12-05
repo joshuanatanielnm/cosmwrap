@@ -1,8 +1,8 @@
-# Interchain Studio
+# Cosmwrap
 
 Read-only Cosmos developer tooling on one runtime Protobuf engine: the **Decoder** web page and a **Cosmos MCP server** (weeks 2 and 3). Launch chains: Cosmos Hub, Osmosis, Neutron and a local devnet.
 
-> Names are placeholders: the `@interchain/*` npm scope, the domain and the license are open (JOS-5). Renaming the scope is a find-and-replace of `@interchain/` across `package.json` files, imports and the `@interchain/source` export condition.
+> The product name is **Cosmwrap**. The `@interchain/*` npm scope, the domain and the license are still placeholders (JOS-5). Renaming the scope is a find-and-replace of `@interchain/` across `package.json` files, imports and the `@interchain/source` export condition.
 
 ## Layout
 

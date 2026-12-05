@@ -46,7 +46,7 @@ function Frame({ children, chain }: { children: React.ReactNode; chain?: string 
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 30 }}>
           <Mark />
-          <span>Interchain Studio</span>
+          <span>Cosmwrap</span>
         </div>
         {chain ? (
           <div
@@ -64,7 +64,7 @@ function Frame({ children, chain }: { children: React.ReactNode; chain?: string 
         ) : null}
       </div>
       {children}
-      <div style={{ display: "flex", fontSize: 24, color: C.muted }}>Decoded with Interchain Studio</div>
+      <div style={{ display: "flex", fontSize: 24, color: C.muted }}>Decoded with Cosmwrap</div>
     </div>
   );
 }

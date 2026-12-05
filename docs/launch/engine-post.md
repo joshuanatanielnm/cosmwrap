@@ -2,7 +2,7 @@
 
 **One runtime engine, every chain's types.**
 
-Most Cosmos tooling decodes with generated TypeScript for one SDK version. That breaks the moment a chain adds a module. Interchain Studio does it the other way round:
+Most Cosmos tooling decodes with generated TypeScript for one SDK version. That breaks the moment a chain adds a module. Cosmwrap does it the other way round:
 
 1. **Ask the chain for its schema.** `cosmos.reflection.v1` over `abci_query` returns every `.proto` file descriptor the app was built with. Neutron doesn't route it, so there we fall back to gRPC server reflection.
 2. **Snapshot it per app version.** A `FileDescriptorSet` per chain and version (190 to 576 files, 50 to 170 KB compressed) is committed and loaded lazily.

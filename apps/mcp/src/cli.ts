@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// interchain-mcp: stdio by default (for `npx @interchain/mcp`), --http for Streamable HTTP.
+// cosmwrap-mcp: stdio by default (for `npx @interchain/mcp`), --http for Streamable HTTP.
 // stdout carries only MCP protocol messages; every log line goes to stderr.
 import { parseArgs } from "node:util";
 import { serveStdio } from "@modelcontextprotocol/server/stdio";
@@ -7,11 +7,11 @@ import { startHttpServer } from "./http.js";
 import { createMcpServer, SERVER_VERSION } from "./server.js";
 import { Services } from "./services.js";
 
-const USAGE = `interchain-mcp ${SERVER_VERSION}: read-only Cosmos MCP server
+const USAGE = `cosmwrap-mcp ${SERVER_VERSION}: read-only Cosmos MCP server
 
 Usage:
-  interchain-mcp                      stdio transport (default; what MCP clients launch)
-  interchain-mcp --http [--port 3333] [--host 127.0.0.1]
+  cosmwrap-mcp                        stdio transport (default; what MCP clients launch)
+  cosmwrap-mcp --http [--port 3333] [--host 127.0.0.1]
                                       Streamable HTTP transport (stateless) at /mcp
 
 Options:
@@ -23,9 +23,9 @@ Options:
   -v, --version      print the version
 
 Environment:
-  INTERCHAIN_DECODER_URL          base URL for Decoder share links
-  INTERCHAIN_MAX_RESPONSE_BYTES   response size cap (default 100000)
-  INTERCHAIN_SNAPSHOT_DIR         descriptor snapshot directory override
+  COSMWRAP_DECODER_URL          base URL for Decoder share links
+  COSMWRAP_MAX_RESPONSE_BYTES   response size cap (default 100000)
+  COSMWRAP_SNAPSHOT_DIR         descriptor snapshot directory override
 `;
 
 const { values } = parseArgs({
@@ -49,7 +49,7 @@ if (values.version) {
   process.exit(0);
 }
 
-const maxBytes = Number(process.env["INTERCHAIN_MAX_RESPONSE_BYTES"]);
+const maxBytes = Number(process.env["COSMWRAP_MAX_RESPONSE_BYTES"]);
 const base = Number.isFinite(maxBytes) && maxBytes > 0 ? { maxResponseBytes: maxBytes } : {};
 
 if (values.http) {

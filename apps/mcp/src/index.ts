@@ -1,5 +1,5 @@
 // Library entry, for embedding the server (e.g. a hosted function). The CLI
-// (`interchain-mcp`) is the main way to run it. Types here are self-contained:
+// (`cosmwrap-mcp`) is the main way to run it. Types here are self-contained:
 // the @interchain/* workspace packages are bundled, not dependencies.
 import type { Server } from "node:http";
 import type { McpServer } from "@modelcontextprotocol/server";
@@ -14,7 +14,7 @@ export type { HttpOptions };
 
 export interface InterchainMcpOptions {
   fetch?: (input: string, init?: RequestInit) => Promise<Response>;
-  /** Base URL for Decoder share links (default: env INTERCHAIN_DECODER_URL, else the public Decoder). */
+  /** Base URL for Decoder share links (default: env COSMWRAP_DECODER_URL, else the public Decoder). */
   decoderUrl?: string;
   /** Response size cap in bytes (default 100 000). */
   maxResponseBytes?: number;

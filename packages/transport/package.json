@@ -1,7 +1,7 @@
 {
   "name": "@interchain/transport",
   "version": "0.0.0",
-  "description": "Interchain Studio transport package (scope @interchain is a placeholder)",
+  "description": "Cosmwrap transport package (scope @interchain is a placeholder)",
   "license": "UNLICENSED",
   "type": "module",
   "sideEffects": false,

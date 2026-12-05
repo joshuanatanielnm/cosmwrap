@@ -6,11 +6,11 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { MCP_PACKAGE } from "@/lib/site";
 
 const SNIPPETS = [
-  { id: "claude", label: "Claude Code", code: `claude mcp add interchain -- npx -y ${MCP_PACKAGE}` },
+  { id: "claude", label: "Claude Code", code: `claude mcp add cosmwrap -- npx -y ${MCP_PACKAGE}` },
   {
     id: "json",
     label: "Cursor / Claude Desktop",
-    code: JSON.stringify({ mcpServers: { interchain: { command: "npx", args: ["-y", MCP_PACKAGE] } } }, null, 2),
+    code: JSON.stringify({ mcpServers: { cosmwrap: { command: "npx", args: ["-y", MCP_PACKAGE] } } }, null, 2),
   },
 ];
 

@@ -1,4 +1,4 @@
-# Interchain Studio — agent guide
+# Cosmwrap — agent guide
 
 Cosmos developer tooling built on one runtime Protobuf engine. Launch scope: the **Decoder** web page (paste tx bytes / Any / query response / tx hash, get readable JSON, share a link that re-decodes on open) and a **read-only Cosmos MCP server**. Launch chains: Cosmos Hub, Osmosis, Neutron, local devnet.
 

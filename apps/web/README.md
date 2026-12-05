@@ -1,6 +1,6 @@
 # Decoder web app
 
-Next.js 16 app for the Interchain Studio Decoder. Decoding runs in the browser with `@interchain/core`; the server only renders share-link metadata and OG images.
+Next.js 16 app for the Cosmwrap Decoder. Decoding runs in the browser with `@interchain/core`; the server only renders share-link metadata and OG images.
 
 ```bash
 pnpm --filter web dev     # http://localhost:3000 (copies descriptor snapshots into public/snapshots first)

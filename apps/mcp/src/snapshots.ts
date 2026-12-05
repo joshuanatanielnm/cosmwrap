@@ -7,13 +7,13 @@ import { fileURLToPath } from "node:url";
 import type { SnapshotManifest, SnapshotStore } from "@interchain/schemas";
 
 /**
- * Where the snapshot files live: `INTERCHAIN_SNAPSHOT_DIR`, then `snapshots/`
+ * Where the snapshot files live: `COSMWRAP_SNAPSHOT_DIR`, then `snapshots/`
  * next to the built bundle (the published package copies them into dist/),
  * then the @interchain/schemas workspace package (running from source).
  */
 export function findSnapshotDir(env: Record<string, string | undefined> = process.env): string | undefined {
   const candidates: string[] = [];
-  if (env["INTERCHAIN_SNAPSHOT_DIR"]) candidates.push(env["INTERCHAIN_SNAPSHOT_DIR"]);
+  if (env["COSMWRAP_SNAPSHOT_DIR"]) candidates.push(env["COSMWRAP_SNAPSHOT_DIR"]);
   candidates.push(fileURLToPath(new URL("./snapshots/", import.meta.url)));
   try {
     const require = createRequire(import.meta.url);

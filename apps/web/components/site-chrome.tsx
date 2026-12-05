@@ -25,11 +25,11 @@ export function SiteHeader() {
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Link
           href="/"
-          aria-label="Interchain Studio Decoder, home"
+          aria-label="Cosmwrap Decoder, home"
           className="-mx-1 flex items-center gap-2 rounded-md px-1 py-1 font-medium tracking-tight focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
         >
           <Mark />
-          <span>Interchain Studio</span>
+          <span>Cosmwrap</span>
           <span className="hidden rounded border px-1.5 py-0.5 font-mono text-[11px] text-muted-foreground sm:inline">
             decoder
           </span>
@@ -58,7 +58,7 @@ export function SiteFooter() {
         <div className="space-y-3">
           <Link href="/" className="inline-flex items-center gap-2 font-medium tracking-tight">
             <Mark className="size-4" />
-            Interchain Studio
+            Cosmwrap
           </Link>
           <p className="max-w-xs text-muted-foreground">
             Decoding runs in your browser. Pasted bytes are never stored or sent to analytics.

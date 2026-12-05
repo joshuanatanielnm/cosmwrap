@@ -5,7 +5,7 @@
   "license": "UNLICENSED",
   "type": "module",
   "bin": {
-    "interchain-mcp": "./dist/cli.js"
+    "cosmwrap-mcp": "./dist/cli.js"
   },
   "exports": {
     ".": {
