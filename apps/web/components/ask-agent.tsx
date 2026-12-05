@@ -25,9 +25,8 @@ export function AskAgent() {
     <section id="agent" aria-labelledby="agent-title" className="scroll-mt-20 rounded-lg border bg-card">
       <div className="grid gap-6 p-5 sm:p-6 lg:grid-cols-[1fr_1.2fr]">
         <div className="space-y-3">
-          <p className="font-mono text-xs text-primary">MCP server</p>
           <h2 id="agent-title" className="text-xl font-semibold tracking-tight">
-            Ask your agent instead
+            Ask your coding agent instead
           </h2>
           <p className="text-sm text-muted-foreground">
             The same engine runs as a read-only MCP server. Your coding agent can decode bytes, look up txs, query chain

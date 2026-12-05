@@ -2,7 +2,7 @@
 
 import { payloadLink, sniffInput, txLink, TX_RAW } from "@interchain/core";
 import { LoaderCircleIcon } from "lucide-react";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { toast } from "sonner";
 import { ChainPicker } from "@/components/chain-picker";
 import { Examples } from "@/components/examples";
@@ -121,6 +121,7 @@ export function Decoder({ initial = {} }: { initial?: DecoderInitial }) {
     setText(ex.text);
   }
 
+  const modKey = useModKey();
   const badge = sniffed.kind === "empty" ? undefined : FORMAT_LABEL[sniffed.kind];
 
   return (
@@ -164,23 +165,26 @@ export function Decoder({ initial = {} }: { initial?: DecoderInitial }) {
           autoComplete="off"
           placeholder={`Paste a ${chainLabel(chain)} tx hash, raw tx bytes, an Any or a query response (base64 or hex)`}
           rows={4}
-          className="block max-h-64 min-h-24 w-full resize-y bg-transparent px-3 py-3 font-mono text-[13px] leading-relaxed break-all outline-none placeholder:text-muted-foreground/70"
+          className="block max-h-64 min-h-24 w-full resize-y bg-transparent px-3 py-3 font-mono text-[13px] leading-relaxed [overflow-wrap:anywhere] outline-none placeholder:text-muted-foreground/70"
         />
-        {text ? (
-          <div className="flex justify-end border-t px-3 py-1.5">
-            <button
-              type="button"
-              onClick={() => {
-                setText("");
-                setPin(undefined);
-                boxRef.current?.focus();
-              }}
-              className="rounded px-1 text-xs text-muted-foreground hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
-            >
-              Clear
-            </button>
-          </div>
-        ) : null}
+        <div className="flex min-h-9 items-center justify-between gap-3 border-t px-3 py-1.5 text-xs text-muted-foreground">
+          <p className="hidden sm:block">
+            Paste anywhere on the page with <Kbd>{modKey}</Kbd> <Kbd>V</Kbd>
+          </p>
+          <p className="sm:hidden">Base64, hex or a tx hash</p>
+          <button
+            type="button"
+            disabled={!text}
+            onClick={() => {
+              setText("");
+              setPin(undefined);
+              boxRef.current?.focus();
+            }}
+            className="rounded px-1.5 py-0.5 hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none disabled:invisible"
+          >
+            Clear
+          </button>
+        </div>
       </div>
 
       <div aria-live="polite" className={cn("min-h-40 transition-opacity duration-150", loading && outcome && "opacity-60")}>
@@ -211,5 +215,23 @@ function ResultSkeleton() {
       <div className="h-3 w-72 rounded bg-muted" />
       <div className="h-24 rounded bg-muted/70" />
     </div>
+  );
+}
+
+function Kbd({ children }: { children: React.ReactNode }) {
+  return (
+    <kbd className="inline-flex h-5 min-w-5 items-center justify-center rounded border bg-muted px-1 font-sans text-[11px] font-medium text-foreground/80">
+      {children}
+    </kbd>
+  );
+}
+
+/** "⌘" on Apple platforms, "Ctrl" elsewhere. Resolved after mount so server and client markup match. */
+const noopSubscribe = () => () => {};
+function useModKey(): string {
+  return useSyncExternalStore(
+    noopSubscribe,
+    () => (/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent) ? "⌘" : "Ctrl"),
+    () => "Ctrl",
   );
 }

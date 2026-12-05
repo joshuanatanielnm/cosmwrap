@@ -1,4 +1,5 @@
-import { CircleAlertIcon } from "lucide-react";
+import { ChevronLeftIcon, CircleAlertIcon } from "lucide-react";
+import Link from "next/link";
 
 export function LinkNotice({ children }: { children: React.ReactNode }) {
   return (
@@ -12,7 +13,16 @@ export function LinkNotice({ children }: { children: React.ReactNode }) {
 export function PageShell({ title, children }: { title: React.ReactNode; children: React.ReactNode }) {
   return (
     <div className="mx-auto max-w-6xl space-y-6 px-4 py-8 sm:px-6 sm:py-10">
-      <h1 className="text-lg font-semibold tracking-tight">{title}</h1>
+      <div className="space-y-2">
+        <Link
+          href="/"
+          className="-ml-1 inline-flex items-center gap-0.5 rounded-sm pr-1 text-sm text-muted-foreground hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
+        >
+          <ChevronLeftIcon className="size-4" aria-hidden />
+          New decode
+        </Link>
+        <h1 className="text-xl font-semibold tracking-tight sm:text-2xl">{title}</h1>
+      </div>
       {children}
     </div>
   );

@@ -23,5 +23,7 @@ Link formats are a public contract shared with the MCP server (`packages/core/sr
 
 - Snapshots (`public/snapshots`) are copied from `@interchain/schemas` by `scripts/copy-snapshots.mjs` and are git-ignored. Each chain's file (50 to 170 KB compressed) loads the first time that chain is used.
 - Analytics is Vercel Web Analytics (cookie-free). Events: `decode`, `decode_error`, `share_click`, `link_open`, `example_click`, with coarse labels only. Page URLs are scrubbed of payload bytes and tx hashes in `beforeSend`.
-- `NEXT_PUBLIC_SITE_URL` sets the absolute origin for metadata. It falls back to the Vercel production URL, then localhost. The domain is a placeholder until JOS-5 is settled.
+- `NEXT_PUBLIC_SITE_URL` sets the absolute origin for metadata, canonical links, `sitemap.xml`, `robots.txt` and JSON-LD (no trailing slash needed). It falls back to the Vercel production URL, then localhost. The domain is a placeholder until JOS-5 is settled.
+- Only production is indexed: Vercel preview deployments (`VERCEL_ENV=preview`) and any build with `NEXT_PUBLIC_NOINDEX=1` serve `noindex` and a disallow-all `robots.txt`.
+- SEO files live in `app/`: `robots.ts`, `sitemap.ts` (home + example tx pages), `manifest.ts`, `icon.svg`, `apple-icon.png`, `favicon.ico`, `opengraph-image.tsx`, `twitter-image.tsx`. PNG app icons for the manifest are in `public/`. The home page publishes WebSite, WebApplication and FAQPage JSON-LD (`components/json-ld.tsx`, FAQ copy in `lib/faq.ts`).
 - The MCP install snippet uses the placeholder package name `@interchain/mcp` (`lib/site.ts`).
