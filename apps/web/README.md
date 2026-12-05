@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Decoder web app
 
-## Getting Started
-
-First, run the development server:
+Next.js 16 app for the Interchain Studio Decoder. Decoding runs in the browser with `@interchain/core`; the server only renders share-link metadata and OG images.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm --filter web dev     # http://localhost:3000 (copies descriptor snapshots into public/snapshots first)
+pnpm --filter web build
+pnpm --filter web test    # offline unit tests for the decode pipeline, params and analytics scrubbing
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Routes
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Route | What it does |
+|---|---|
+| `/` | Paste box, chain picker, examples, "Ask your agent" MCP panel |
+| `/<chain>/tx/<HASH>` | Tx share link. Server decodes the tx for title, description and OG image (cached for days) |
+| `/d?c=<chain>&b=<base64url>[&t=<type>][&q=<query path>]` | Payload share link, re-decodes on open; OG image via `/api/og` |
+| `/d?c=<chain>#b=<base64url>` | Same for payloads over 6 KB; the bytes stay in the fragment and never reach the server |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Link formats are a public contract shared with the MCP server (`packages/core/src/links.ts`). Change them only with redirects.
 
-## Learn More
+## Notes
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Snapshots (`public/snapshots`) are copied from `@interchain/schemas` by `scripts/copy-snapshots.mjs` and are git-ignored. Each chain's file (50 to 170 KB compressed) loads the first time that chain is used.
+- Analytics is Vercel Web Analytics (cookie-free). Events: `decode`, `decode_error`, `share_click`, `link_open`, `example_click`, with coarse labels only. Page URLs are scrubbed of payload bytes and tx hashes in `beforeSend`.
+- `NEXT_PUBLIC_SITE_URL` sets the absolute origin for metadata. It falls back to the Vercel production URL, then localhost. The domain is a placeholder until JOS-5 is settled.
+- The MCP install snippet uses the placeholder package name `@interchain/mcp` (`lib/site.ts`).

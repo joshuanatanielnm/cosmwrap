@@ -43,3 +43,6 @@ next-env.d.ts
 # monorepo
 dist/
 .turbo/
+
+# web: copied from @interchain/schemas at dev/build time
+apps/web/public/snapshots/
