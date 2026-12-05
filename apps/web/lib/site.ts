@@ -47,6 +47,7 @@ export const SITE_KEYWORDS = [
   "CosmWasm",
   "MCP server",
 ];
+export const AUTHOR = { name: "Joshua Nataniel Manuputty", url: "https://joshuanatanielm.com/" } as const;
 export const MCP_PACKAGE = "@interchain/mcp";
 
 export function absoluteUrl(path = "/"): string {

@@ -1,6 +1,6 @@
 import { FAQ } from "@/lib/faq";
 import { CHAINS } from "@/lib/chains";
-import { absoluteUrl, SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
+import { absoluteUrl, AUTHOR, SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
 
 /** Renders schema.org data as a script tag; `<` is escaped so content cannot close the tag. */
 export function JsonLd({ data }: { data: Record<string, unknown> }) {
@@ -11,6 +11,7 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
 
 export function homeJsonLd(): Record<string, unknown> {
   const site = `${SITE_URL}/#website`;
+  const author = { "@type": "Person", "@id": `${AUTHOR.url}#person`, name: AUTHOR.name, url: AUTHOR.url };
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -21,6 +22,7 @@ export function homeJsonLd(): Record<string, unknown> {
         name: SITE_NAME,
         description: SITE_DESCRIPTION,
         inLanguage: "en",
+        publisher: author,
       },
       {
         "@type": "WebApplication",
@@ -44,6 +46,8 @@ export function homeJsonLd(): Record<string, unknown> {
         ],
         about: CHAINS.filter((c) => c.name !== "devnet").map((c) => ({ "@type": "Thing", name: c.prettyName })),
         isPartOf: { "@id": site },
+        author,
+        creator: author,
       },
       {
         "@type": "FAQPage",
