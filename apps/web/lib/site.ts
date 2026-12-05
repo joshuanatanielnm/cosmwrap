@@ -1,12 +1,19 @@
+/** The production origin. */
+export const PRODUCTION_URL = "https://cosmwrap.joshuanatanielm.com";
+
 /**
  * Public origin for absolute links in metadata, sitemap and structured data.
- * The domain is not chosen yet (JOS-5): set NEXT_PUBLIC_SITE_URL once it is.
- * Falls back to the Vercel production URL, then localhost.
+ * NEXT_PUBLIC_SITE_URL wins; Vercel production uses PRODUCTION_URL, Vercel
+ * previews their own deployment URL, and anything else localhost.
  */
 function resolveSiteUrl(): string {
   const raw =
     process.env.NEXT_PUBLIC_SITE_URL ??
-    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
+    (process.env.VERCEL_ENV === "production"
+      ? PRODUCTION_URL
+      : process.env.VERCEL_URL
+        ? `https://${process.env.VERCEL_URL}`
+        : "http://localhost:3000");
   return raw.replace(/\/+$/, "");
 }
 

@@ -8,7 +8,7 @@ import { fromBase64, toBase64Url } from "./encoding.js";
  *   /d?c=<chain>&b=<base64url>[&t=]   payload link (re-decodes on open)
  *   /d?c=<chain>#b=<base64url>        fragment link for large payloads (never reaches the server)
  */
-export const DEFAULT_DECODER_URL = "https://decode.interchain.studio";
+export const DEFAULT_DECODER_URL = "https://cosmwrap.joshuanatanielm.com";
 
 /** Payloads whose base64url is longer than this use a fragment link. */
 export const MAX_QUERY_PAYLOAD = 6000;

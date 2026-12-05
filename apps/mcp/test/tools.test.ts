@@ -218,7 +218,7 @@ describe("get_tx", () => {
       success: true,
       message_types: ["/cosmos.bank.v1beta1.MsgSend"],
       unknown_field_count: 0,
-      decoder_link: `https://decode.interchain.studio/osmosis/tx/${OSMO_TX}`,
+      decoder_link: `https://cosmwrap.joshuanatanielm.com/osmosis/tx/${OSMO_TX}`,
     });
     expect(r.data["time"]).toMatch(/^2026-12-04T/);
     expect((r.data["messages"] as { from_address: string }[])[0]?.from_address).toBe(OSMO_ADDR);
@@ -312,7 +312,7 @@ describe("decode", () => {
     const r = await call(servicesFor(), "decode", { chain: "osmosis", data: b64 });
     expect(r.data).toMatchObject({ kind: "tx", type_name: "cosmos.tx.v1beta1.TxRaw", hash: OSMO_TX, message_types: ["/cosmos.bank.v1beta1.MsgSend"], unknown_field_count: 0 });
     expect(r.data["detection"]).toMatchObject({ label: "high" });
-    expect(r.data["decoder_link"]).toMatch(/^https:\/\/decode\.interchain\.studio\/d\?c=osmosis&b=/);
+    expect(r.data["decoder_link"]).toMatch(/^https:\/\/cosmwrap\.joshuanatanielm\.com\/d\?c=osmosis&b=/);
     expect(r.data["height"]).toBeNull();
     // Same JSON as the Decoder (core golden file).
     expect(r.data["json"]).toEqual((JSON.parse(coreFixture("osmosis/send.golden.json")) as { tx: unknown }).tx);

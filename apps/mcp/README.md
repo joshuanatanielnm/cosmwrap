@@ -1,6 +1,6 @@
 # @interchain/mcp
 
-A read-only Cosmos MCP server. It lets Claude, Cursor or any MCP client look up and decode Cosmos transactions, query chain state, check balances and decode raw protobuf bytes. Everything runs on the Cosmwrap protobuf engine, the same one the [Decoder](https://decode.interchain.studio) uses, so answers come with a Decoder link a human can open.
+A read-only Cosmos MCP server. It lets Claude, Cursor or any MCP client look up and decode Cosmos transactions, query chain state, check balances and decode raw protobuf bytes. Everything runs on the Cosmwrap protobuf engine, the same one the [Decoder](https://cosmwrap.joshuanatanielm.com) uses, so answers come with a Decoder link a human can open.
 
 Launch chains: **Cosmos Hub, Osmosis, Neutron** and a local devnet, with bundled descriptors and curated endpoints. Any other mainnet in the [Cosmos chain registry](https://github.com/cosmos/chain-registry) works best-effort: its descriptors are loaded live over `cosmos.reflection.v1`.
 
@@ -98,7 +98,7 @@ Every tool takes `chain` as a chain-registry name or chain ID (`osmosis` or `osm
 
 | Variable / flag | Default | |
 |---|---|---|
-| `COSMWRAP_DECODER_URL` | `https://decode.interchain.studio` | Base URL of Decoder links |
+| `COSMWRAP_DECODER_URL` | `https://cosmwrap.joshuanatanielm.com` | Base URL of Decoder links |
 | `COSMWRAP_MAX_RESPONSE_BYTES` | `100000` | Response size cap |
 | `COSMWRAP_SNAPSHOT_DIR` | bundled | Directory with descriptor snapshots (`manifest.json` + `.binpb`) |
 | `--http`, `--port`, `--host` | stdio; `$PORT` or 3333; 127.0.0.1 | Transport |

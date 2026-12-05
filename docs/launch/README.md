@@ -1,6 +1,6 @@
 # Launch kit (drafts)
 
-Drafts for the Decoder and MCP launches. Nothing here is posted anywhere: Joshua posts, after the domain (JOS-5) and the Vercel deploy are settled. Replace `decode.interchain.studio` and `@interchain/mcp` once names are final.
+Drafts for the Decoder and MCP launches. Nothing here is posted anywhere: Joshua posts, after the Vercel deploy is live at cosmwrap.joshuanatanielm.com. Replace `@interchain/mcp` once the npm scope is final.
 
 - [decoder-launch.md](decoder-launch.md): X thread, forum post, channel post
 - [engine-post.md](engine-post.md): build-in-public post on the engine

@@ -3,7 +3,7 @@
 ## X thread
 
 1/ I built a Cosmos decoder that reads any bytes you throw at it: tx hashes, raw tx bytes, an Any, an ABCI query response. Paste, read, share a link. Cosmos Hub, Osmosis and Neutron today.
-decode.interchain.studio
+cosmwrap.joshuanatanielm.com
 [30s recording]
 
 2/ It decodes against each chain's own Protobuf schema, pulled from the chain via reflection. No codegen, so chain-specific types (Osmosis CL positions, Neutron dex, CosmWasm messages) come out readable, Any inside Any.
@@ -21,7 +21,7 @@ Next week: the same engine as an MCP server, so your coding agent can read chain
 
 I kept hitting the same wall: a base64 blob in a log, a hex response from abci_query, or a tx hash someone pasted in Discord, and no quick way to read it without codegen for that chain.
 
-The Decoder at decode.interchain.studio takes any of those and shows a tree and JSON:
+The Decoder at cosmwrap.joshuanatanielm.com takes any of those and shows a tree and JSON:
 
 - tx hash: fetched from public RPC, with fee, status and gas
 - raw tx bytes, `google.protobuf.Any`, query responses (auto-detected, or pin a query path)
@@ -35,4 +35,4 @@ Feedback I'd love: bytes it fails on, chains you want next, and whether a link f
 
 ## Channel post (Osmosis / Neutron / Hub dev channels, where allowed)
 
-Made a small decoder for Cosmos bytes: paste a tx hash, raw tx, Any or query response and get readable JSON, with a link you can drop in a thread. Works with {chain}'s own types (e.g. {example}). decode.interchain.studio/{chain}/tx/{HASH}
+Made a small decoder for Cosmos bytes: paste a tx hash, raw tx, Any or query response and get readable JSON, with a link you can drop in a thread. Works with {chain}'s own types (e.g. {example}). cosmwrap.joshuanatanielm.com/{chain}/tx/{HASH}
