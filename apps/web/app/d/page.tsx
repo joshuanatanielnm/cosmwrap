@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { DecoderSkeleton, PageShell } from "@/components/link-notice";
 import { PayloadDecoder } from "@/components/payload-decoder";
 import { chainLabel } from "@/lib/chains";
+import { OPEN_GRAPH_BASE } from "@/lib/site";
 import { first, payloadParams } from "@/lib/params";
 import { payloadSummary } from "@/lib/server-summary";
 import { typesLabel } from "@/lib/summary";
@@ -20,7 +21,7 @@ export async function generateMetadata({ searchParams }: PageProps<"/d">): Promi
   const s = b ? await payloadSummary(c, b, { ...(t ? { typeName: t } : {}), ...(q ? { queryPath: q } : {}) }) : null;
   const title = s ? `${s.kind === "tx" ? typesLabel(s.types) : (s.types[0] ?? "Raw protobuf")} on ${chainLabel(c)}` : `Payload on ${chainLabel(c)}`;
   const description = "Cosmos bytes decoded in the browser. The link re-decodes when it is opened.";
-  const meta: Metadata = { title, description, robots: { index: false }, openGraph: { title, description }, twitter: { title, description } };
+  const meta: Metadata = { title, description, robots: { index: false }, openGraph: { ...OPEN_GRAPH_BASE, title, description }, twitter: { title, description } };
   if (b) {
     const og = new URLSearchParams({ c, b });
     if (t) og.set("t", t);

@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { Decoder } from "@/components/decoder";
 import { DecoderSkeleton, LinkNotice, PageShell } from "@/components/link-notice";
 import { chainLabel } from "@/lib/chains";
+import { OPEN_GRAPH_BASE } from "@/lib/site";
 import { shortHash } from "@/lib/format";
 import { txParams } from "@/lib/params";
 import { txSummary } from "@/lib/server-summary";
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: PageProps<"/[chain]/tx/[hash]
     title,
     description,
     alternates: { canonical: `/${chain}/tx/${hash}` },
-    openGraph: { title, description },
+    openGraph: { ...OPEN_GRAPH_BASE, title, description },
     twitter: { title, description },
   };
 }
