@@ -1,0 +1,16 @@
+{
+  "chain": "cosmoshub",
+  "chainId": "cosmoshub-4",
+  "hash": "AF6CBBA85C0802E8862D80BFCDD7527DF296F9150FEF69A04B618BBEF8B91210",
+  "height": "34177176",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "235929",
+  "gasUsed": "172473",
+  "messageTypes": [
+    "/ibc.core.client.v1.MsgUpdateClient"
+  ],
+  "appVersion": "v29.2.0",
+  "endpoint": "https://rpc.cosmos.directory/cosmoshub",
+  "recordedAt": "2026-12-04T20:01:15.729Z"
+}

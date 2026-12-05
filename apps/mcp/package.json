@@ -1,0 +1,59 @@
+{
+  "name": "@interchain/mcp",
+  "version": "0.0.0",
+  "description": "Read-only Cosmos MCP server: decode txs and payloads, query chains, look up balances (scope @interchain is a placeholder)",
+  "license": "UNLICENSED",
+  "type": "module",
+  "bin": {
+    "interchain-mcp": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "@interchain/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cosmos",
+    "cosmos-sdk",
+    "protobuf",
+    "osmosis",
+    "neutron"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "node --conditions=@interchain/source --import tsx src/cli.ts",
+    "ts": "node --conditions=@interchain/source --import tsx",
+    "smoke": "node --import tsx scripts/smoke.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:live": "vitest run --config vitest.live.config.ts"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "2.17.0",
+    "@modelcontextprotocol/node": "2.1.2",
+    "@modelcontextprotocol/server": "2.4.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@interchain/chains": "workspace:*",
+    "@interchain/core": "workspace:*",
+    "@interchain/schemas": "workspace:*",
+    "@interchain/transport": "workspace:*",
+    "@modelcontextprotocol/client": "2.4.0",
+    "@types/node": "^24",
+    "tsup": "9.0.0",
+    "tsx": "4.23.15"
+  }
+}

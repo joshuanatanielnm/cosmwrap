@@ -1,0 +1,62 @@
+{
+  "hash": "14B54F3BB3036B34DB3BD7A21F4F96F921F4C7D22D8322C1B95C038AB59CC2CE",
+  "messageTypes": [
+    "/cosmos.staking.v1beta1.MsgCreateValidator"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+          "description": {
+            "moniker": "devnet-validator-2",
+            "website": "https://example.com",
+            "details": "second (offline) validator for redelegation fixtures"
+          },
+          "commission": {
+            "rate": "50000000000000000",
+            "max_rate": "200000000000000000",
+            "max_change_rate": "10000000000000000"
+          },
+          "min_self_delegation": "1",
+          "validator_address": "cosmosvaloper13rfre5amdz6fssj9fn2f25ew2uamk8eepjn95q",
+          "pubkey": {
+            "@type": "/cosmos.crypto.ed25519.PubKey",
+            "key": "TLxREhccEm1C2PGolmeLP60OVazb6f46RvO7ELvHZtw="
+          },
+          "value": {
+            "denom": "stake",
+            "amount": "5000000"
+          }
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "A/yR+5NM01iPnb5ASjd4RHc+KsiJ6vAYAXKWjMHql0i6"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          }
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "stake",
+            "amount": "5000"
+          }
+        ],
+        "gas_limit": "300000"
+      }
+    },
+    "signatures": [
+      "EAVsqtiqHgQ6C0MC6OnlxUpT8kUyJAe7ZfsdB0olpEY4ibgT5VXc7WtiOmov0dMAXhTRvX/TU2APAVWJYxQwAA=="
+    ]
+  }
+}

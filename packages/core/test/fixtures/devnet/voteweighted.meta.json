@@ -1,0 +1,16 @@
+{
+  "chain": "devnet",
+  "chainId": "interchain-devnet-1",
+  "hash": "7245E4CE2AF7807976A74524717ABE0066F0A98CAD3BE7F253B0A88B9E2B799B",
+  "height": "36",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "300000",
+  "gasUsed": "55939",
+  "messageTypes": [
+    "/cosmos.gov.v1.MsgVoteWeighted"
+  ],
+  "appVersion": "0.0.0-",
+  "endpoint": "http://localhost:26657",
+  "recordedAt": "2026-12-04T20:00:39.631Z"
+}

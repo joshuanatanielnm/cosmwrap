@@ -1,0 +1,78 @@
+{
+  "hash": "C9E2C2A638F607C75585915E63E78C46EEA0E494348A61F46818F5FBBE9B3FD6",
+  "messageTypes": [
+    "/cosmos.authz.v1beta1.MsgExec"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.authz.v1beta1.MsgExec",
+          "grantee": "osmo1u4eg9q2t560352y2ar3tq0gszuxvh9mpc0ut88",
+          "msgs": [
+            {
+              "@type": "/osmosis.poolmanager.v1beta1.MsgSplitRouteSwapExactAmountIn",
+              "sender": "osmo172hmzpf0c59tz5sfvmwu9gwsyh8vqdpemnur5c",
+              "routes": [
+                {
+                  "pools": [
+                    {
+                      "pool_id": "10",
+                      "token_out_denom": "ibc/27394FB092D2ECCD56123C74F36E4C1F926001CEADA9CA97EA622B25F41E5EB2"
+                    },
+                    {
+                      "pool_id": "3505",
+                      "token_out_denom": "factory/osmo147h5x9pcj7lm0cttlaefx6sqq5vdfnmwfcqxkmjd7exqm9gc7grqhr75m0/alloyed/allUSDC"
+                    }
+                  ],
+                  "token_in_amount": "98114400000"
+                },
+                {
+                  "pools": [
+                    {
+                      "pool_id": "3706",
+                      "token_out_denom": "factory/osmo147h5x9pcj7lm0cttlaefx6sqq5vdfnmwfcqxkmjd7exqm9gc7grqhr75m0/alloyed/allUSDC"
+                    }
+                  ],
+                  "token_in_amount": "10901600000"
+                }
+              ],
+              "token_in_denom": "ibc/E6931F78057F7CC5DA0FD6CEF82FF39373A6E0452BF1FD76910B93292CF356C1",
+              "token_out_min_amount": "37403264"
+            }
+          ]
+        }
+      ],
+      "memo": "SQS Swap CRO",
+      "timeout_height": "76977444"
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "A8nuEpvU3gbnLsAYI+RLEo6CUZQz41shOEmpU2bZWVaA"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "814"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uosmo",
+            "amount": "100000"
+          }
+        ],
+        "gas_limit": "3000000"
+      }
+    },
+    "signatures": [
+      "7iGx5lVPoeobyn38tyF1TcqpMu4TWURqKZWHqj9dQHBRI7CFics1uvqG7TnWasqBtnivQTRoJ40bgQH1fpw56Q=="
+    ]
+  }
+}

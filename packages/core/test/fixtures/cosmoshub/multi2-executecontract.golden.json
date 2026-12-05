@@ -1,0 +1,73 @@
+{
+  "hash": "FD795E06C715EDB813FD13D0B698AE3738240412F64B806C613550B55559D7FE",
+  "messageTypes": [
+    "/cosmwasm.wasm.v1.MsgExecuteContract",
+    "/cosmwasm.wasm.v1.MsgExecuteContract"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+          "sender": "cosmos1aq8wxq6kjftknzkyza5u5l9rz76lxsd88dxsp0",
+          "contract": "cosmos1gk87qw6wgunlek766dqfg77v2k9p3q4z2ytslscgcu87p2jvjw3qazgf2u",
+          "msg": {
+            "approve": {
+              "spender": "cosmos1ydpydkatetckcw5awpta2twr5symcz9x2usgluquu5c3qfk7378sxsvsd6",
+              "token_id": "1055",
+              "expires": {
+                "never": {}
+              }
+            }
+          }
+        },
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+          "sender": "cosmos1aq8wxq6kjftknzkyza5u5l9rz76lxsd88dxsp0",
+          "contract": "cosmos1ydpydkatetckcw5awpta2twr5symcz9x2usgluquu5c3qfk7378sxsvsd6",
+          "msg": {
+            "list": {
+              "collection": "cosmos1gk87qw6wgunlek766dqfg77v2k9p3q4z2ytslscgcu87p2jvjw3qazgf2u",
+              "token": "1055",
+              "vault": "532ba517-5704-4978-aa46-b4ce4e18445a",
+              "price": "5000000000",
+              "denom": "uatom",
+              "expires": {
+                "never": {}
+              }
+            }
+          }
+        }
+      ],
+      "timeout_height": "34177137"
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AmrbWmuT6a8SLOKL+CghREOjJ8ZYIzZXLPEZFWuPPRiL"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "275"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uatom",
+            "amount": "17750"
+          }
+        ],
+        "gas_limit": "591636"
+      }
+    },
+    "signatures": [
+      "6ulJUYnjRRDIix+suLl/grJBI7fB7gBrOswQoP8zItsyKURZgpQpMaHLiuM1GwunNGVej6M5ru9A0WvwgmJjoQ=="
+    ]
+  }
+}

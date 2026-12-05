@@ -1,0 +1,50 @@
+{
+  "hash": "644A50CFBD841821A35605629FD81B341BD6C15DA6EBCF23FF442A4349E8E261",
+  "messageTypes": [
+    "/cosmwasm.wasm.v1.MsgInstantiateContract"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgInstantiateContract",
+          "sender": "cosmos1ct43edxtshw0lcqctyvpfd060005t22065vaqw",
+          "code_id": "864",
+          "label": "poker-escrow",
+          "msg": {
+            "operator": "cosmos1ct43edxtshw0lcqctyvpfd060005t22065vaqw",
+            "denom": "uatom"
+          }
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AmlOh8TgE8dKRid+qQALrpLAdAdxRBGZZOvxZjiZU4Zw"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "13"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uatom",
+            "amount": "6176"
+          }
+        ],
+        "gas_limit": "247038"
+      }
+    },
+    "signatures": [
+      "KKSgzUVFSxjtqrALIkMdhZt47tUhKPE9OrBeg6c3la5gwIjk3PvvOiAc28OSr9pDHP3nkytPYChgB+M1PNK3GA=="
+    ]
+  }
+}

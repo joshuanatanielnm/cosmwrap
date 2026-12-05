@@ -1,0 +1,53 @@
+{
+  "hash": "FB6E09DE067D1984F8CB5589DE58538D2CA938EF96BA153910E6175F991AEBEC",
+  "messageTypes": [
+    "/ibc.applications.transfer.v1.MsgTransfer"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/ibc.applications.transfer.v1.MsgTransfer",
+          "source_port": "transfer",
+          "source_channel": "channel-35",
+          "token": {
+            "denom": "ibc/773B4D0A3CD667B2275D5A4A7A2F0909C0BA0F4059C0B9181E680DDF4965DCC7",
+            "amount": "72747463"
+          },
+          "sender": "neutron1nra90utxlzgtdwft5w2d7pczlhl5gljd6z40ac",
+          "receiver": "celestia1nra90utxlzgtdwft5w2d7pczlhl5gljd0hdaaj",
+          "timeout_height": {},
+          "timeout_timestamp": "1796414200476000000"
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "Axn1TAHlPDXsFDwW/+GiZK1v34R//qH17DCHfLvZME9H"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "139340"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "untrn",
+            "amount": "1752"
+          }
+        ],
+        "gas_limit": "330557"
+      }
+    },
+    "signatures": [
+      "+8SgqDM82QUVzzsNk9FmmAN4MAKsJGxnpyWP5UZRupVJ5DvO65DsdFHCgj/3B10HTWpU1JWXZr2wq02uLYjwYA=="
+    ]
+  }
+}

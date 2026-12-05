@@ -1,0 +1,11 @@
+packages:
+  - apps/*
+  - packages/*
+  - tools
+
+allowBuilds:
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+  # postinstall only prints a version notice; not needed (pulled in by @grpc/grpc-js in tools)
+  protobufjs: false

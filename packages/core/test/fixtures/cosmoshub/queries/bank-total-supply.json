@@ -1,0 +1,8 @@
+{
+  "chain": "cosmoshub",
+  "path": "/cosmos.bank.v1beta1.Query/TotalSupply",
+  "requestHex": "0a021803",
+  "responseBase64": "CkcKO2Nvc21vc3ZhbG9wZXIxMDAweWEyNnEyY21oMzk5cTRjNWFhYWNkOWxtbWRxcDkwa3cyam4vMTI3MTA1EggyNTQ5OTk5OApHCjtjb3Ntb3N2YWxvcGVyMTAwMHlhMjZxMmNtaDM5OXE0YzVhYWFjZDlsbW1kcXA5MGt3MmpuLzEzNDQ4NBIIMTU1OTQ3MzMKRwo7Y29zbW9zdmFsb3BlcjEwMDB5YTI2cTJjbWgzOTlxNGM1YWFhY2Q5bG1tZHFwOTBrdzJqbi8xMzQ4OTYSCDE0NDk5OTk4Ej0KO2Nvc21vc3ZhbG9wZXIxMDAweWEyNnEyY21oMzk5cTRjNWFhYWNkOWxtbWRxcDkwa3cyam4vMTQxNTA4",
+  "height": "34177157",
+  "appVersion": "v29.2.0"
+}

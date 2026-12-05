@@ -1,0 +1,16 @@
+{
+  "chain": "osmosis",
+  "chainId": "osmosis-1",
+  "hash": "C7885AA8B1A106E27C4197C9F11AB03682AF2A95BE63A51194B150F1FD290153",
+  "height": "76973793",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "243029",
+  "gasUsed": "172502",
+  "messageTypes": [
+    "/osmosis.gamm.v1beta1.MsgJoinPool"
+  ],
+  "appVersion": "32.0.2",
+  "endpoint": "https://rpc.cosmos.directory/osmosis",
+  "recordedAt": "2026-12-04T19:59:28.731Z"
+}

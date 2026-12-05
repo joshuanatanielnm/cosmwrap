@@ -1,0 +1,53 @@
+{
+  "hash": "551A0833F50A109199F73495037F6410E80E7A8C91CAB2C618C26C5E39EA3DA6",
+  "messageTypes": [
+    "/cosmwasm.wasm.v1.MsgExecuteContract"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+          "sender": "osmo1kqlnlu2vmp2nfq9k2t6ys3n8pa2eu5aasscx4c",
+          "contract": "osmo1w4w564csdwlfdrzten924u2kthg53zmva6qjkmzz8759kvp7wv8qdpt6nl",
+          "msg": {
+            "cancel_limit": {
+              "order_id": 204,
+              "tick_id": 21899900
+            }
+          }
+        }
+      ],
+      "memo": "OsmosisFE",
+      "timeout_height": "76977540"
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AmrdaHQ0MJg0BFehpPy8qLqixaFiN1qy7IqVsg2S9ZHK"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_LEGACY_AMINO_JSON"
+            }
+          },
+          "sequence": "4738"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uosmo",
+            "amount": "10804"
+          }
+        ],
+        "gas_limit": "300089"
+      }
+    },
+    "signatures": [
+      "QVykNIUn1yLSaU9nrqG2w10XTTacQpKhyq5OYll9DjNR407Ly5g8XsSqDpJB/zpqTVkdhRfNONsjyPiRPEHeEw=="
+    ]
+  }
+}

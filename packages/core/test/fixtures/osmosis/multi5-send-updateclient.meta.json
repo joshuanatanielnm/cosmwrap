@@ -1,0 +1,20 @@
+{
+  "chain": "osmosis",
+  "chainId": "osmosis-1",
+  "hash": "5624BF276C0850C76B13C6C1CA413DA06F9284810D6368BE31E74AF3BB31BC15",
+  "height": "76977394",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "8740000",
+  "gasUsed": "3563238",
+  "messageTypes": [
+    "/cosmos.bank.v1beta1.MsgSend",
+    "/ibc.core.client.v1.MsgUpdateClient",
+    "/cosmos.authz.v1beta1.MsgExec",
+    "/ibc.core.channel.v1.MsgRecvPacket",
+    "/cosmos.authz.v1beta1.MsgExec"
+  ],
+  "appVersion": "32.0.2",
+  "endpoint": "https://rpc.cosmos.directory/osmosis",
+  "recordedAt": "2026-12-04T19:59:12.556Z"
+}

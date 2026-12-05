@@ -1,0 +1,23 @@
+{
+  "path": "/cosmos.bank.v1beta1.Query/TotalSupply",
+  "typeName": "cosmos.bank.v1beta1.QueryTotalSupplyResponse",
+  "json": {
+    "supply": [
+      {
+        "denom": "cl/pool/1066",
+        "amount": "26451374635115663"
+      },
+      {
+        "denom": "cl/pool/1077",
+        "amount": "254444613"
+      },
+      {
+        "denom": "cl/pool/1088",
+        "amount": "263949194"
+      }
+    ],
+    "pagination": {
+      "next_key": "Y2wvcG9vbC8xMDkw"
+    }
+  }
+}

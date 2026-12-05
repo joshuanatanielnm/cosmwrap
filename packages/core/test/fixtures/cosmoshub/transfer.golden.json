@@ -1,0 +1,56 @@
+{
+  "hash": "059CF18BF89E5F91F17EEFBB67BC19444AA73F4ED9902EA81E8E1A37F74F1B21",
+  "messageTypes": [
+    "/ibc.applications.transfer.v1.MsgTransfer"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/ibc.applications.transfer.v1.MsgTransfer",
+          "source_port": "transfer",
+          "source_channel": "channel-141",
+          "token": {
+            "denom": "uatom",
+            "amount": "97000000"
+          },
+          "sender": "cosmos1edr77hg7fy0c5knw3q7usfxs79wrh2jx3yw9gt",
+          "receiver": "osmo10a3k4hvk37cc4hnxctw4p95fhscd2z6h2rmx0aukc6rm8u9qqx9smfsh7u",
+          "timeout_height": {
+            "revision_number": "1",
+            "revision_height": "76977514"
+          },
+          "memo": "{\"wasm\":{\"contract\":\"osmo10a3k4hvk37cc4hnxctw4p95fhscd2z6h2rmx0aukc6rm8u9qqx9smfsh7u\",\"msg\":{\"swap_and_action\":{\"user_swap\":{\"smart_swap_exact_asset_in\":{\"swap_venue_name\":\"osmosis-poolmanager\",\"routes\":[{\"offer_asset\":{\"native\":{\"denom\":\"ibc/27394FB092D2ECCD56123C74F36E4C1F926001CEADA9CA97EA622B25F41E5EB2\",\"amount\":\"87300000\"}},\"operations\":[{\"pool\":\"10\",\"denom_in\":\"ibc/27394FB092D2ECCD56123C74F36E4C1F926001CEADA9CA97EA622B25F41E5EB2\",\"denom_out\":\"ibc/E6931F78057F7CC5DA0FD6CEF82FF39373A6E0452BF1FD76910B93292CF356C1\"}]},{\"offer_asset\":{\"native\":{\"denom\":\"ibc/27394FB092D2ECCD56123C74F36E4C1F926001CEADA9CA97EA622B25F41E5EB2\",\"amount\":\"9700000\"}},\"operations\":[{\"pool\":\"1135\",\"denom_in\":\"ibc/27394FB092D2ECCD56123C74F36E4C1F926001CEADA9CA97EA622B25F41E5EB2\",\"denom_out\":\"uosmo\"},{\"pool\":\"9\",\"denom_in\":\"uosmo\",\"denom_out\":\"ibc/E6931F78057F7CC5DA0FD6CEF82FF39373A6E0452BF1FD76910B93292CF356C1\"}]}]}},\"min_asset\":{\"native\":{\"denom\":\"ibc/E6931F78057F7CC5DA0FD6CEF82FF39373A6E0452BF1FD76910B93292CF356C1\",\"amount\":\"292054796686\"}},\"timeout_timestamp\":1796500634100505079,\"post_swap_action\":{\"ibc_transfer\":{\"ibc_info\":{\"source_channel\":\"channel-5\",\"receiver\":\"cro1edr77hg7fy0c5knw3q7usfxs79wrh2jxflxu56\",\"memo\":\"\",\"recover_address\":\"osmo1edr77hg7fy0c5knw3q7usfxs79wrh2jxela47e\"}}},\"affiliates\":[{\"basis_points_fee\":\"57\",\"address\":\"osmo1gy30axzt9djlqnykmmqdjn4z670ctxsyr97pvf\"},{\"basis_points_fee\":\"18\",\"address\":\"osmo12hlrw5jhguewsu9mmxhf0rce74fntwcdhvsarq\"}]}}}}"
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AqLIayyLX+G21nPIhDg0x27ng6w/Cwr7B7sUDKnS8iKd"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_LEGACY_AMINO_JSON"
+            }
+          },
+          "sequence": "577"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uatom",
+            "amount": "1030"
+          }
+        ],
+        "gas_limit": "187232"
+      }
+    },
+    "signatures": [
+      "UhsMa0/DiItRpvaexm71micRPPfk8My/OWN3rIaE1OFv5TDIzDcgXgRBlQXcfrYmP5fx7sXZce7VHQ/x/ghI2A=="
+    ]
+  }
+}

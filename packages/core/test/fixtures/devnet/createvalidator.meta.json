@@ -1,0 +1,16 @@
+{
+  "chain": "devnet",
+  "chainId": "interchain-devnet-1",
+  "hash": "14B54F3BB3036B34DB3BD7A21F4F96F921F4C7D22D8322C1B95C038AB59CC2CE",
+  "height": "11",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "300000",
+  "gasUsed": "187935",
+  "messageTypes": [
+    "/cosmos.staking.v1beta1.MsgCreateValidator"
+  ],
+  "appVersion": "0.0.0-",
+  "endpoint": "http://localhost:26657",
+  "recordedAt": "2026-12-04T20:00:39.587Z"
+}

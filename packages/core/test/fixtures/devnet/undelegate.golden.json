@@ -1,0 +1,49 @@
+{
+  "hash": "BE3E41976801AFDBD553C530D7E567D0E5EDA04D3F4B2E3429596A6F40A85A76",
+  "messageTypes": [
+    "/cosmos.staking.v1beta1.MsgUndelegate"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.staking.v1beta1.MsgUndelegate",
+          "delegator_address": "cosmos1nu9034m0q5nqwhsz8t83qvahzlwcm8dg6rc7ll",
+          "validator_address": "cosmosvaloper1733gtfwmql7j4wxzz7clf482kn9v3dhkfp20u9",
+          "amount": {
+            "denom": "stake",
+            "amount": "2000000"
+          }
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "Ajuyj9z7qfDU1w464fK3f+GPWeVgwgHrhXaSA+Htne5E"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "6"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "stake",
+            "amount": "5000"
+          }
+        ],
+        "gas_limit": "300000"
+      }
+    },
+    "signatures": [
+      "UFbCfk6VxEvDmARczBZp3K2k8o1FLhIXTuNVbPo+5p91e3rzOdOmqMxCBrgQrRK5RLA7g2KpCT8Yb+byqiWf7A=="
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "hash": "CC51205FABE4D1FEFFADEEAA4A5CBB82C3D65E7D786A4CD565D2CCFCE8815D6A",
+  "messageTypes": [
+    "/cosmwasm.wasm.v1.MsgExecuteContract",
+    "/cosmwasm.wasm.v1.MsgExecuteContract"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+          "sender": "neutron1nra90utxlzgtdwft5w2d7pczlhl5gljd6z40ac",
+          "contract": "neutron1zvesudsdfxusz06jztpph4d3h5x6veglqsspxns2v2jqml9nhywskcc923",
+          "msg": {
+            "swap_and_action": {
+              "user_swap": {
+                "swap_exact_asset_in": {
+                  "swap_venue_name": "neutron-astroport",
+                  "operations": [
+                    {
+                      "pool": "neutron1awgqp5ma90qy0ecezzf6ghple8mpgtlv8z3kez065z7x5fprd4qs7vz4dc",
+                      "denom_in": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                      "denom_out": "factory/neutron1ut4c6pv4u6vyu97yw48y8g7mle0cat54848v6m97k977022lzxtsaqsgmq/udtia"
+                    }
+                  ]
+                }
+              },
+              "min_asset": {
+                "native": {
+                  "denom": "factory/neutron1ut4c6pv4u6vyu97yw48y8g7mle0cat54848v6m97k977022lzxtsaqsgmq/udtia",
+                  "amount": "65828966"
+                }
+              },
+              "timeout_timestamp": 1796414671273000000,
+              "post_swap_action": {
+                "transfer": {
+                  "to_address": "neutron1nra90utxlzgtdwft5w2d7pczlhl5gljd6z40ac"
+                }
+              },
+              "affiliates": []
+            }
+          },
+          "funds": [
+            {
+              "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+              "amount": "19377276"
+            }
+          ]
+        },
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+          "sender": "neutron1nra90utxlzgtdwft5w2d7pczlhl5gljd6z40ac",
+          "contract": "neutron1zvesudsdfxusz06jztpph4d3h5x6veglqsspxns2v2jqml9nhywskcc923",
+          "msg": {
+            "swap_and_action": {
+              "user_swap": {
+                "swap_exact_asset_in": {
+                  "swap_venue_name": "neutron-astroport",
+                  "operations": [
+                    {
+                      "pool": "neutron1f6wucml5pmys4uh7mwurz2ge2v7gamkqdy03rfuatpdphmjjag3qeutzgx",
+                      "denom_in": "factory/neutron1ut4c6pv4u6vyu97yw48y8g7mle0cat54848v6m97k977022lzxtsaqsgmq/udtia",
+                      "denom_out": "ibc/773B4D0A3CD667B2275D5A4A7A2F0909C0BA0F4059C0B9181E680DDF4965DCC7"
+                    }
+                  ]
+                }
+              },
+              "min_asset": {
+                "native": {
+                  "denom": "ibc/773B4D0A3CD667B2275D5A4A7A2F0909C0BA0F4059C0B9181E680DDF4965DCC7",
+                  "amount": "72586016"
+                }
+              },
+              "timeout_timestamp": 1796414671274000000,
+              "post_swap_action": {
+                "transfer": {
+                  "to_address": "neutron1nra90utxlzgtdwft5w2d7pczlhl5gljd6z40ac"
+                }
+              },
+              "affiliates": []
+            }
+          },
+          "funds": [
+            {
+              "denom": "factory/neutron1ut4c6pv4u6vyu97yw48y8g7mle0cat54848v6m97k977022lzxtsaqsgmq/udtia",
+              "amount": "65894861"
+            }
+          ]
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "Axn1TAHlPDXsFDwW/+GiZK1v34R//qH17DCHfLvZME9H"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "139339"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "untrn",
+            "amount": "12059"
+          }
+        ],
+        "gas_limit": "2275146"
+      }
+    },
+    "signatures": [
+      "vwvy2hWp7T6FThW//v788HrSMpdedcRXpYE6Px3l221JJ+Pt7+CHdZHxTwbE6tbX7xat6FqUGQhnWG7hKbQZDg=="
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "hash": "D3722C3DB59451FCC0917A193183DE52AE3DBADFB4D24822E26D8ABE2543E6F2",
+  "messageTypes": [
+    "/cosmwasm.wasm.v1.MsgExecuteContract"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+          "sender": "neutron1fllwdtmryvjtu2qdgnmkstw39xnzwdj7mxfac5",
+          "contract": "neutron1xuh7nqt486gkvkxdwt773fzs5uptxy0ylzehm3spq7rx8r2kaspqzu0hv6",
+          "msg": {
+            "execute_swap_operations": {
+              "operations": [
+                {
+                  "pool_swap": {
+                    "pool_addr": "neutron1hljhz97ng9guyqzpelkvphaky0gnav7wt8jmkr7n497wek8373dqgv8tdp",
+                    "offer_asset_info": {
+                      "native_token": {
+                        "denom": "untrn"
+                      }
+                    },
+                    "ask_asset_info": {
+                      "native_token": {
+                        "denom": "factory/neutron1ut4c6pv4u6vyu97yw48y8g7mle0cat54848v6m97k977022lzxtsaqsgmq/udtia"
+                      }
+                    }
+                  }
+                },
+                {
+                  "pool_swap": {
+                    "pool_addr": "neutron1awgqp5ma90qy0ecezzf6ghple8mpgtlv8z3kez065z7x5fprd4qs7vz4dc",
+                    "offer_asset_info": {
+                      "native_token": {
+                        "denom": "factory/neutron1ut4c6pv4u6vyu97yw48y8g7mle0cat54848v6m97k977022lzxtsaqsgmq/udtia"
+                      }
+                    },
+                    "ask_asset_info": {
+                      "native_token": {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81"
+                      }
+                    }
+                  }
+                },
+                {
+                  "pool_swap": {
+                    "pool_addr": "neutron1fqthra23dvgcnd6v4t98wzllvpvt6chn5tk34v0pgy8f8hhlwufs9rnf02",
+                    "offer_asset_info": {
+                      "native_token": {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81"
+                      }
+                    },
+                    "ask_asset_info": {
+                      "native_token": {
+                        "denom": "factory/neutron1ffus553eet978k024lmssw0czsxwr97mggyv85lpcsdkft8v9ufsz3sa07/astro"
+                      }
+                    }
+                  }
+                },
+                {
+                  "pool_swap": {
+                    "pool_addr": "neutron1rnz97pgxe0u2a0fduxz4kxape7x32lveu85nl5euf6qhgawkpv7qsmwtd0",
+                    "offer_asset_info": {
+                      "native_token": {
+                        "denom": "factory/neutron1ffus553eet978k024lmssw0czsxwr97mggyv85lpcsdkft8v9ufsz3sa07/astro"
+                      }
+                    },
+                    "ask_asset_info": {
+                      "native_token": {
+                        "denom": "untrn"
+                      }
+                    }
+                  }
+                }
+              ],
+              "minimum_receive": "1408260483"
+            }
+          },
+          "funds": [
+            {
+              "denom": "untrn",
+              "amount": "1404225672"
+            }
+          ]
+        }
+      ],
+      "timeout_height": "62502385"
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "A7mDEONHVymWedbaYJwOCASmC/MHNihekHSmKKGml0rq"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "4560"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "untrn",
+            "amount": "1275596"
+          }
+        ],
+        "gas_limit": "3437500"
+      }
+    },
+    "signatures": [
+      "GKlPmOXewF9tskisYR5929ybxxIcyCDBc5aLHhyULUJzQts9KGmRxRCQX+HS1tw6GSbqxZL31rSx3ItWkHcNnw=="
+    ]
+  }
+}

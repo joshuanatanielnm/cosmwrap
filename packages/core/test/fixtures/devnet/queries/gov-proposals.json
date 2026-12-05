@@ -1,0 +1,8 @@
+{
+  "chain": "devnet",
+  "path": "/cosmos.gov.v1.Query/Proposals",
+  "requestHex": "22021802",
+  "responseBase64": "Cs8DCAESigEKHC9jb3Ntb3MuYmFuay52MWJldGExLk1zZ1NlbmQSagotY29zbW9zMTBkMDd5MjY1Z21tdXZ0NHowdzlhdzg4MGpuc3I3MDBqNnpuOWtuEi1jb3Ntb3MxbnU5MDM0bTBxNW5xd2hzejh0ODNxdmFoemx3Y204ZGc2cmM3bGwaCgoFc3Rha2USATEYBSIeCgwxMDAwMjg4MDAxOTkSCDE5MjAwMTMzGgEwIgEwKgwIv7fM2AYQ3uqe+wEyDAj7t8zYBhDe6p77AToRCgVzdGFrZRIIMTEwMDAwMDBCDAjBt8zYBhDyxaOGAkoMCNW3zNgGEPLFo4YCUgppcGZzOi8vQ0lEWhREZXZuZXQgdGVzdCBwcm9wb3NhbGI7U2VuZCAxc3Rha2UgZnJvbSB0aGUgZ292IG1vZHVsZSB0byBhbGljZSAoZGVjb2RlciBmaXh0dXJlKS5qLWNvc21vczFudTkwMzRtMHE1bnF3aHN6OHQ4M3F2YWh6bHdjbThkZzZyYzdsbHpDc3BlbmRhYmxlIGJhbGFuY2UgMHN0YWtlIGlzIHNtYWxsZXIgdGhhbiAxc3Rha2U6IGluc3VmZmljaWVudCBmdW5kcxIA",
+  "height": "70",
+  "appVersion": "0.0.0-"
+}

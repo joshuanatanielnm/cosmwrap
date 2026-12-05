@@ -1,0 +1,8 @@
+{
+  "chain": "devnet",
+  "path": "/cosmos.bank.v1beta1.Query/TotalSupply",
+  "requestHex": "0a021803",
+  "responseBase64": "ChYKBXN0YWtlEg00MDAwMDA2NzY3MjM0EgA=",
+  "height": "70",
+  "appVersion": "0.0.0-"
+}

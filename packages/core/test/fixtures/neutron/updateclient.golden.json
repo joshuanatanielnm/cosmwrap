@@ -1,0 +1,867 @@
+{
+  "hash": "656DFEED1D1B905942D0DEBF4276AAF42A13832650E034CB8DC6EC590BE3003D",
+  "messageTypes": [
+    "/ibc.core.client.v1.MsgUpdateClient"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/ibc.core.client.v1.MsgUpdateClient",
+          "client_id": "07-tendermint-1",
+          "client_message": {
+            "@type": "/ibc.lightclients.tendermint.v1.Header",
+            "signed_header": {
+              "header": {
+                "version": {
+                  "block": "11"
+                },
+                "chain_id": "axelar-dojo-1",
+                "height": "38740053",
+                "time": "2026-12-04T19:54:51.997461441Z",
+                "last_block_id": {
+                  "hash": "N3NsEcHJFumL6dzGEQLWF0n+05YOYgOb9qK7WbGUXyc=",
+                  "part_set_header": {
+                    "total": 1,
+                    "hash": "BopYfI4VhxqYUvPnoX3FrsJTbPuVC+hVbsSHNkKDeB8="
+                  }
+                },
+                "last_commit_hash": "34p2h2ExDHGRN5Vc94Kn2Y8lZIKBuI6j51Tg4ErCP5c=",
+                "data_hash": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+                "validators_hash": "+ckTlViOl65g87W6rCRDfcgsKmd5TMvcRouYgqPnT48=",
+                "next_validators_hash": "+ckTlViOl65g87W6rCRDfcgsKmd5TMvcRouYgqPnT48=",
+                "consensus_hash": "DjXJaT4LIF+8VzOd6dqpf0aIpLSNlTl0NXBLzVb8ipc=",
+                "app_hash": "3gMl2wIaDMRMedyj93vbZUwU7KpfhIy5nPWMPdv9mTQ=",
+                "last_results_hash": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+                "evidence_hash": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+                "proposer_address": "Thk2VSboXywHwZJF1Sdzsx3sKKk="
+              },
+              "commit": {
+                "height": "38740053",
+                "block_id": {
+                  "hash": "yZD+1hwxb2rE/pskhtPjlFHGzpWoIpuXtiW1CE2wLjU=",
+                  "part_set_header": {
+                    "total": 1,
+                    "hash": "r+m5em4MDTIWXppCX9SJJ/T9HBlU02YIDemlIzQ7e3g="
+                  }
+                },
+                "signatures": [
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "7oY3oO91szWfNbmuddyrY0kohQM=",
+                    "timestamp": "2026-12-04T19:54:53.994059767Z",
+                    "signature": "IqXoUEJ1SlZC5+goueYauAH316EcAHDnMxRPJ7qG6ZKODZLpyceUeB+wJIZ4M2cmafJUyaic3UadxwyektCnCw=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "8Zep5m7pl89UMTYO+ORaeHzxZqY=",
+                    "timestamp": "2026-12-04T19:54:53.976446346Z",
+                    "signature": "o3aDGrNtRnYvcLfgpEZXcARLpZjmANh5fiKUvgR01PstkE7pda0oH0TbiqI6MUdSK/tKviZOFp+9SSiub41TDg=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "TD6tCpmxt/evnEXUGwp/fXzi1ns=",
+                    "timestamp": "2026-12-04T19:54:53.984159108Z",
+                    "signature": "LQaWyjnRR7uqdDlHpr+rRZqNmxvuM03JmcCnZ8JpyrqdxJ8mxHot3BlrmkS4/Ha6Jdr4rLX9vnvYPvMUczh9BA=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "2UBwUzx2oWTjfA+mKoRaQnzTTkA=",
+                    "timestamp": "2026-12-04T19:54:53.980290996Z",
+                    "signature": "hkdF+8StthPcCmyJUBiBmI+y/fQCKRHO762rItlLThUsm7RzWc+I3XUQEcVjftDK58CMHO5ehC/TRfI6HZDpAQ=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "jFhydJshgrGDLT6uV+36wBEEskA=",
+                    "timestamp": "2026-12-04T19:54:53.983508238Z",
+                    "signature": "o/oLWFWcFb4QQUSIfyO22FlGUaJPTbKMPN+lx2JWuyqEZh4TyUMP3ZkyGoo52NjYfTcNzEwcYjnhWpf7gpH0Cw=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "+bTZMTxWnznfHzxmS1VkjxPwnSo=",
+                    "timestamp": "2026-12-04T19:54:53.976886130Z",
+                    "signature": "4+8U1yox/wzUnUOLs7ZdMPG04rE43RvPim9VyKlcNXDmmIqiT6MrYmhPjoRP3u8BFpeZCfkoEX695xwdlSu2DQ=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "mqG9f1SZfPMhExBDk9zqe8O86DY=",
+                    "timestamp": "2026-12-04T19:54:53.991160847Z",
+                    "signature": "d3HjccBBDNxXFf/70y1nPSI/2Kj5jqEEDwHVdS8V7YkNkhqkYZpvJbBNCD7qvvj0+RWXPqOojFOhdnG8oC/TDw=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "LjM665ne4HOrnc5USitjOE/j6zg=",
+                    "timestamp": "2026-12-04T19:54:53.966975204Z",
+                    "signature": "TqM3UT9mdBikkZjEAiPkGvpp8i24Bg5/d+EQvgykq7DV9PLCkS3BQmVtcMTCcv4X6V39JKhtNG4+gVYWf+jHCw=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "MZfIMovPIA0ArCiQm+uZuuV/cmM=",
+                    "timestamp": "2026-12-04T19:54:54.023974322Z",
+                    "signature": "5K6kRPAoFglzeDD5FH6XXFiRhxIoM9cPcI5+xidV1ODQANHxREuEQe3T4qOeRZ1paQ687K2x0zY29uzE/mhoAA=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "SBgcQeQxWPCt6AEchs9xW+h71/Q=",
+                    "timestamp": "2026-12-04T19:54:53.977607186Z",
+                    "signature": "mVF3B/0bHKaqCcSxaXYbA4M6KYlo8UOdJ2v4u6p0j2z77N50JcZJypLKWh1ewrnMFobh9nyQjC1mko7JaO8EAg=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "am1cL6nOfeMA2JxwMTJoHWkVUTE=",
+                    "timestamp": "2026-12-04T19:54:53.987330795Z",
+                    "signature": "uTfOZ5J8/M9sAbtjiNxPWYZI7JE/4EOwt0A3NeoEN0qAHayPrBewLvQra2yZDq8+KrnoovBSoC7l/tuBrwWyAw=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "QMrOTs67zCTrEZK5OyqRKgmA+uQ=",
+                    "timestamp": "2026-12-04T19:54:54.021828963Z",
+                    "signature": "r0AmYPb1b9+1pBBtdoZzIadppFP9+IH2rHPzkLNFnsCxNxkA9vBJZkfD0u2ZyHinJngrs3j4XWcq2bImginmBQ=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "pazhgTQj0at26b0XJklFtan06wY=",
+                    "timestamp": "2026-12-04T19:54:53.993948264Z",
+                    "signature": "gNlvMp734GbpUJiuC6+85xwOEWrvFBlm+XzYXPwWxLgkTNIkrhghhINevabYPWcZABj+gSOl6PO5vBpGsqZACg=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "Aw6s5ioP3Ic1b54r4sjrLYN28nI=",
+                    "timestamp": "2026-12-04T19:54:53.967112747Z",
+                    "signature": "cEtldb0dk86dvThBpTPw9OFTqunQq6klDXI/UwC7MuQmh8TuDstIpoa+tDN3QI21GwD0YaN1AEFCVqcH17wABw=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "sob2oL0801sZQIYKTZEsMvwtGGM=",
+                    "timestamp": "2026-12-04T19:54:53.979030331Z",
+                    "signature": "s5+AN0t1SPjMsRM95bgZxS9NkCKo2MDJKhY56NFuOK86o1vA/0r4dHuibDSGnpXwIvAU9/q5iYUAi7hvs2oIBg=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "xofVneualjNkqJcMn1mgLo7WN6Y=",
+                    "timestamp": "2026-12-04T19:54:54.001416010Z",
+                    "signature": "UrSYv6slmUKuSmFWAFVUtl3h84E+S148i3exlUGH9BtDGEHcRlpeEm5Q5hWJBcux4iKuZAvHRR9o0P0B9YGmAw=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "PrUHtFo+IxHzCtVw0SaIOAv82o8=",
+                    "timestamp": "2026-12-04T19:54:53.987571721Z",
+                    "signature": "V4Tgfrzfp1+wopfAdiP951WrGYWkgaQ2834Hz3SfbewqnTV793YwFHKqmHTZyLLAV5vdT+msdq6UFnIQc1X/Ag=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "d2Gu6hnFOBgKiuFJSQiMyDBY+Z4=",
+                    "timestamp": "2026-12-04T19:54:53.980456153Z",
+                    "signature": "8kzxct4MzWCZBNB+gJlrQt1YtRDCXhHmLrfCbjIroR454xbY/iD56Edw3VnJB8zTqXa9+wU9iBDyIt5+Z3S7Dg=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "IsvzoLh9nCm6QV2nYLoIUhTpgqU=",
+                    "timestamp": "2026-12-04T19:54:53.999489461Z",
+                    "signature": "6CdsWfTHr+g5pjS0kLbfbtY3lRQ2byoX723Sbt7FUbPqfplQdmDlgzN2xDwMQbZz8yyScqqO4xgQ2nzIRjCJDg=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "BF/Aj83MeOZLsE+kVzBXk/QH5+c=",
+                    "timestamp": "2026-12-04T19:54:53.989058788Z",
+                    "signature": "P/QojoKnDGBrPPBqBfEuEg7btGjbhzuehK+PFw6fqkJ39bH9QFliVF1yVJF7Ywn/gP7zOwspb2AZY4Uf7bhiAA=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "O6Ed9ULes3Jp9mBJF/6R01B46XQ=",
+                    "timestamp": "2026-12-04T19:54:53.996394629Z",
+                    "signature": "g6EDXHaLBoGg2EFc+VeWdolsGBecd3Na9TqZ6HmYsNvRit5gEus/LbbTkzpMIw7dBwBdIOGKsqwxedxIYguOAg=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "xigqFhJY2CMtzg6Bp9jwIeeovCY=",
+                    "timestamp": "2026-12-04T19:54:53.988828523Z",
+                    "signature": "rtTuR/UezLMLgUFmM67louNqOCZTre3gP6cdo0A6Bv6fdMpFEYMIOJy53YDAydf/hsFpBOWDBYAUuKUyZj/TBg=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "RBMe69JYaVNYDwLTK8qLqkbz2mE=",
+                    "timestamp": "2026-12-04T19:54:54.028139639Z",
+                    "signature": "Zzcir/quJHR+/9VcODiSVLVWcdUlgZQpuPvH6FRXfJPDZhaFCmmYQTjfqGl3LgZhhEKs3t5MGIIt5FYN7KiBBw=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "w/D0jaLsWz4mPxgUYRT9bbs3dVs=",
+                    "timestamp": "2026-12-04T19:54:54.022807240Z",
+                    "signature": "gLoGlbG4qEVZ5u6y+hi269KHLjhIV5quHIPfI2OHCIEZm0LLOPUFi0sQV4t8UXZrnBbLR5GeH5QOvS2OivF3Cg=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_COMMIT",
+                    "validator_address": "uQxfB1jt1mBu5XCeWd6JNMb7bCE=",
+                    "timestamp": "2026-12-04T19:54:53.978516831Z",
+                    "signature": "0XMbISMVoG3vUJ4Jf0Kx/JO0i/uCEC29dd5cWO/qTmXC/yslJxUq+3lPa2xPH4XAZrgFT+YeAq0wsJFIvk/8Dw=="
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  },
+                  {
+                    "block_id_flag": "BLOCK_ID_FLAG_ABSENT",
+                    "timestamp": "0001-01-01T00:00:00Z"
+                  }
+                ]
+              }
+            },
+            "validator_set": {
+              "validators": [
+                {
+                  "address": "7oY3oO91szWfNbmuddyrY0kohQM=",
+                  "pub_key": {
+                    "ed25519": "1wRik9u1zWY920Ks3DGpLriItYjoZcVKuhxJAfIWmh0="
+                  },
+                  "voting_power": "22673888"
+                },
+                {
+                  "address": "P59VEGTxSK9mFciSyOnnYmKp7WE=",
+                  "pub_key": {
+                    "ed25519": "6OdBxSLRjpBYp9B0edMQDNVWubVq3wcRc5F4jVloOwk="
+                  },
+                  "voting_power": "10846785"
+                },
+                {
+                  "address": "JXZlaY4zraQgh0kfiYNG/rrifh8=",
+                  "pub_key": {
+                    "ed25519": "lbX33sPiioXEmmiftbko9bs7AG2+xavPuzVUUqeHSG0="
+                  },
+                  "voting_power": "10066170"
+                },
+                {
+                  "address": "8Zep5m7pl89UMTYO+ORaeHzxZqY=",
+                  "pub_key": {
+                    "ed25519": "LvWwNBMBJAmwJshswUuJC/gjOHwBx6lKgewDgR1TuNI="
+                  },
+                  "voting_power": "9980011"
+                },
+                {
+                  "address": "TD6tCpmxt/evnEXUGwp/fXzi1ns=",
+                  "pub_key": {
+                    "ed25519": "Z7GLDd1jiOIdnLFPNepyademqkNbpCufcj1ub+SuKGU="
+                  },
+                  "voting_power": "9613160"
+                },
+                {
+                  "address": "JyYCcxZgZYRwV/R66ho+POO+vuU=",
+                  "pub_key": {
+                    "ed25519": "cD2vfyRRkkgEEpBgVCaeU7r2DrJvqIDWh+RWz1xzxxA="
+                  },
+                  "voting_power": "9324173"
+                },
+                {
+                  "address": "2UBwUzx2oWTjfA+mKoRaQnzTTkA=",
+                  "pub_key": {
+                    "ed25519": "t0P+j3WO7riGPNcdnanG/gYsY+UUZxBghjtv2NEFN78="
+                  },
+                  "voting_power": "9139020"
+                },
+                {
+                  "address": "g89hPCK/WMQ4vxnAuXvSZhiRKW0=",
+                  "pub_key": {
+                    "ed25519": "Y7nbYHf8nhg+0grFVDhQp/9DMD8jDLBR71klaoih4eQ="
+                  },
+                  "voting_power": "8796986"
+                },
+                {
+                  "address": "jFhydJshgrGDLT6uV+36wBEEskA=",
+                  "pub_key": {
+                    "ed25519": "P7MErEbohL6y+zMrkbXu5X9QzQD70NB4N1CpAZhT7wQ="
+                  },
+                  "voting_power": "8528550"
+                },
+                {
+                  "address": "Thk2VSboXywHwZJF1Sdzsx3sKKk=",
+                  "pub_key": {
+                    "ed25519": "fJeWHhPfrfL64HHbOKJNSAkYIva+bbOYOn1TaaXoGs8="
+                  },
+                  "voting_power": "8505750"
+                },
+                {
+                  "address": "+bTZMTxWnznfHzxmS1VkjxPwnSo=",
+                  "pub_key": {
+                    "ed25519": "4hzctXK15FEo4nU124gW9umre9CkOXnq1tOOnRuSBAc="
+                  },
+                  "voting_power": "8442003"
+                },
+                {
+                  "address": "mqG9f1SZfPMhExBDk9zqe8O86DY=",
+                  "pub_key": {
+                    "ed25519": "MNBP7dk8JMoNOvmgMbxCv0SQvk8i95pgqxmmDM9As8A="
+                  },
+                  "voting_power": "8102800"
+                },
+                {
+                  "address": "LjM665ne4HOrnc5USitjOE/j6zg=",
+                  "pub_key": {
+                    "ed25519": "v+5MlmgGI3I0jLcxZSVFRRk0EV6aL3l+gnz5ILxCx4s="
+                  },
+                  "voting_power": "8054276"
+                },
+                {
+                  "address": "MZfIMovPIA0ArCiQm+uZuuV/cmM=",
+                  "pub_key": {
+                    "ed25519": "47UVCv8deTs3FbespvrnzCX3JddXCb/xyZdnj+fBDK8="
+                  },
+                  "voting_power": "8004700"
+                },
+                {
+                  "address": "SBgcQeQxWPCt6AEchs9xW+h71/Q=",
+                  "pub_key": {
+                    "ed25519": "OEMUDlzrtYUagCeQO1Vx5yLWc89uq3k2pV3psiv2jc4="
+                  },
+                  "voting_power": "7738143"
+                },
+                {
+                  "address": "am1cL6nOfeMA2JxwMTJoHWkVUTE=",
+                  "pub_key": {
+                    "ed25519": "HGmQLiblL8ubVYcxElHMosf/Q6f9hvKqKp2g2ruDpTc="
+                  },
+                  "voting_power": "7607618"
+                },
+                {
+                  "address": "QMrOTs67zCTrEZK5OyqRKgmA+uQ=",
+                  "pub_key": {
+                    "ed25519": "XWz3hG0BfScotxwNv+OftBKZ1/KChA57L5YdqKNwNfo="
+                  },
+                  "voting_power": "7586480"
+                },
+                {
+                  "address": "pazhgTQj0at26b0XJklFtan06wY=",
+                  "pub_key": {
+                    "ed25519": "BvOv4g78bqLxRTdf7u7O561JB9VkgY/aT298crkcLWw="
+                  },
+                  "voting_power": "7527685"
+                },
+                {
+                  "address": "INoyV47J8bvfjw/5pTVD10lw75M=",
+                  "pub_key": {
+                    "ed25519": "UFHftXpeWL8F6+vyLBhvc+vNObEK8MxRF8wZdkHD9u8="
+                  },
+                  "voting_power": "7242656"
+                },
+                {
+                  "address": "Aw6s5ioP3Ic1b54r4sjrLYN28nI=",
+                  "pub_key": {
+                    "ed25519": "3Udpv5e1vz1qyh8AmDwM0HGb46TyNYUp6gQgHdmorzI="
+                  },
+                  "voting_power": "7084508"
+                },
+                {
+                  "address": "sob2oL0801sZQIYKTZEsMvwtGGM=",
+                  "pub_key": {
+                    "ed25519": "V/Thm+2F25mKnZdII5dOTl5AtRXubyI5byAw6HSWzwk="
+                  },
+                  "voting_power": "7075194"
+                },
+                {
+                  "address": "xofVneualjNkqJcMn1mgLo7WN6Y=",
+                  "pub_key": {
+                    "ed25519": "H/UQvPqj4mqL4to69cDfgvAA489O2GBJjcqsrcve/Ic="
+                  },
+                  "voting_power": "6752961"
+                },
+                {
+                  "address": "PrUHtFo+IxHzCtVw0SaIOAv82o8=",
+                  "pub_key": {
+                    "ed25519": "2WDVfljmjMqJkJGtmgtZNasLjtbWF0FUQIE7mSyqVX4="
+                  },
+                  "voting_power": "6495881"
+                },
+                {
+                  "address": "d2Gu6hnFOBgKiuFJSQiMyDBY+Z4=",
+                  "pub_key": {
+                    "ed25519": "CKwQnBpuLbiadmRkCeHxOVM0FYsEA6wOptepzcxTvCs="
+                  },
+                  "voting_power": "6000955"
+                },
+                {
+                  "address": "8QvE+Sqmat+vLRy9nZpG4q8SPrI=",
+                  "pub_key": {
+                    "ed25519": "ETXGU+WkKRQtprn6SJiJKyF6kvvko/L8N3U/AhIMbdw="
+                  },
+                  "voting_power": "5753219"
+                },
+                {
+                  "address": "bMYzuxtChQMXOwUr+hHQIWVopTE=",
+                  "pub_key": {
+                    "ed25519": "PJ9YCHfhvPCcv/UW6FmUn1WbXqfvuhxf2lPpwNQVRs8="
+                  },
+                  "voting_power": "5265806"
+                },
+                {
+                  "address": "IsvzoLh9nCm6QV2nYLoIUhTpgqU=",
+                  "pub_key": {
+                    "ed25519": "A4fNFHXS8ewrd3hxCIRZ7/phGvKP8XkiCHVPMMrzkQo="
+                  },
+                  "voting_power": "5249982"
+                },
+                {
+                  "address": "0DGM6ZllKLA7K3fZgRJlkh0lKo8=",
+                  "pub_key": {
+                    "ed25519": "EAKfCc0sOvHU+5C/CzatpDVVERg1zdNFvy+7RIKVlLw="
+                  },
+                  "voting_power": "5100215"
+                },
+                {
+                  "address": "BF/Aj83MeOZLsE+kVzBXk/QH5+c=",
+                  "pub_key": {
+                    "ed25519": "49Tb318lTZRX7+U3DMdS2TXVCHxgvZwoZ7AwJUXITMQ="
+                  },
+                  "voting_power": "5037135"
+                },
+                {
+                  "address": "O6Ed9ULes3Jp9mBJF/6R01B46XQ=",
+                  "pub_key": {
+                    "ed25519": "KMkgyl4rqhm8ybuL3l9+zaK63tj46Lf11KmIqurzjak="
+                  },
+                  "voting_power": "5036346"
+                },
+                {
+                  "address": "5A4HRi7sTw06zPhBr2BY4JqufLE=",
+                  "pub_key": {
+                    "ed25519": "7se2fO/fp7WySAY6eWMcqs8iNdBJTrpN7BWDqW/dbus="
+                  },
+                  "voting_power": "5007908"
+                },
+                {
+                  "address": "xigqFhJY2CMtzg6Bp9jwIeeovCY=",
+                  "pub_key": {
+                    "ed25519": "g8E1TS4LfYA1idjSMrMGILqDj3+iA/tuRk6o8rzJ6bo="
+                  },
+                  "voting_power": "5003829"
+                },
+                {
+                  "address": "RBMe69JYaVNYDwLTK8qLqkbz2mE=",
+                  "pub_key": {
+                    "ed25519": "sgDCz/2ucM/UGpVA0uEcgiAo/hc4d2cZhN3Dge1v/RY="
+                  },
+                  "voting_power": "5001173"
+                },
+                {
+                  "address": "w/D0jaLsWz4mPxgUYRT9bbs3dVs=",
+                  "pub_key": {
+                    "ed25519": "+ioLtuXWxVDU+4iE6t47aXONLkAB8jWPdBaNXtTgIMY="
+                  },
+                  "voting_power": "3398077"
+                },
+                {
+                  "address": "yhCGuAPIrE51TM8YQrjqqK3BcpI=",
+                  "pub_key": {
+                    "ed25519": "Qmu+GTkvdcuCToRVKuzuJfMQrh6NEf65qHCcDyvPF/g="
+                  },
+                  "voting_power": "3140121"
+                },
+                {
+                  "address": "eJ3YWVHn9l+10KBzxSLpqwY9MTQ=",
+                  "pub_key": {
+                    "ed25519": "ijzDoMl+TKz06uaK5H+V3IgpuvPjqeAyc/HMW4wgsy8="
+                  },
+                  "voting_power": "2528983"
+                },
+                {
+                  "address": "uQxfB1jt1mBu5XCeWd6JNMb7bCE=",
+                  "pub_key": {
+                    "ed25519": "ay0yhdGLW7gdOHk0k5Mv46ZBxUt9GRSpzW7WlkT5SUk="
+                  },
+                  "voting_power": "62883"
+                },
+                {
+                  "address": "1+lOqzR0PlK30pzqBhtRSdmVB+E=",
+                  "pub_key": {
+                    "ed25519": "y14AYUANQn0CG+WuSArK7M7e3BoBrxxxc8en9I2mXfA="
+                  },
+                  "voting_power": "42496"
+                },
+                {
+                  "address": "ax6tVq8KcIl9g0MMG/wkqt1XKOY=",
+                  "pub_key": {
+                    "ed25519": "S2TeQH5dSpJz8Z1LqAL14mVkHhU4zbjKelS47H+GiEs="
+                  },
+                  "voting_power": "34238"
+                }
+              ],
+              "proposer": {
+                "address": "Thk2VSboXywHwZJF1Sdzsx3sKKk=",
+                "pub_key": {
+                  "ed25519": "fJeWHhPfrfL64HHbOKJNSAkYIva+bbOYOn1TaaXoGs8="
+                },
+                "voting_power": "8505750"
+              },
+              "total_voting_power": "266852764"
+            },
+            "trusted_height": {
+              "revision_number": "1",
+              "revision_height": "38739265"
+            },
+            "trusted_validators": {
+              "validators": [
+                {
+                  "address": "7oY3oO91szWfNbmuddyrY0kohQM=",
+                  "pub_key": {
+                    "ed25519": "1wRik9u1zWY920Ks3DGpLriItYjoZcVKuhxJAfIWmh0="
+                  },
+                  "voting_power": "22673885"
+                },
+                {
+                  "address": "P59VEGTxSK9mFciSyOnnYmKp7WE=",
+                  "pub_key": {
+                    "ed25519": "6OdBxSLRjpBYp9B0edMQDNVWubVq3wcRc5F4jVloOwk="
+                  },
+                  "voting_power": "10846785"
+                },
+                {
+                  "address": "JXZlaY4zraQgh0kfiYNG/rrifh8=",
+                  "pub_key": {
+                    "ed25519": "lbX33sPiioXEmmiftbko9bs7AG2+xavPuzVUUqeHSG0="
+                  },
+                  "voting_power": "10066049"
+                },
+                {
+                  "address": "8Zep5m7pl89UMTYO+ORaeHzxZqY=",
+                  "pub_key": {
+                    "ed25519": "LvWwNBMBJAmwJshswUuJC/gjOHwBx6lKgewDgR1TuNI="
+                  },
+                  "voting_power": "9980011"
+                },
+                {
+                  "address": "TD6tCpmxt/evnEXUGwp/fXzi1ns=",
+                  "pub_key": {
+                    "ed25519": "Z7GLDd1jiOIdnLFPNepyademqkNbpCufcj1ub+SuKGU="
+                  },
+                  "voting_power": "9613160"
+                },
+                {
+                  "address": "JyYCcxZgZYRwV/R66ho+POO+vuU=",
+                  "pub_key": {
+                    "ed25519": "cD2vfyRRkkgEEpBgVCaeU7r2DrJvqIDWh+RWz1xzxxA="
+                  },
+                  "voting_power": "9324173"
+                },
+                {
+                  "address": "2UBwUzx2oWTjfA+mKoRaQnzTTkA=",
+                  "pub_key": {
+                    "ed25519": "t0P+j3WO7riGPNcdnanG/gYsY+UUZxBghjtv2NEFN78="
+                  },
+                  "voting_power": "9139020"
+                },
+                {
+                  "address": "g89hPCK/WMQ4vxnAuXvSZhiRKW0=",
+                  "pub_key": {
+                    "ed25519": "Y7nbYHf8nhg+0grFVDhQp/9DMD8jDLBR71klaoih4eQ="
+                  },
+                  "voting_power": "8796986"
+                },
+                {
+                  "address": "jFhydJshgrGDLT6uV+36wBEEskA=",
+                  "pub_key": {
+                    "ed25519": "P7MErEbohL6y+zMrkbXu5X9QzQD70NB4N1CpAZhT7wQ="
+                  },
+                  "voting_power": "8528550"
+                },
+                {
+                  "address": "Thk2VSboXywHwZJF1Sdzsx3sKKk=",
+                  "pub_key": {
+                    "ed25519": "fJeWHhPfrfL64HHbOKJNSAkYIva+bbOYOn1TaaXoGs8="
+                  },
+                  "voting_power": "8505750"
+                },
+                {
+                  "address": "+bTZMTxWnznfHzxmS1VkjxPwnSo=",
+                  "pub_key": {
+                    "ed25519": "4hzctXK15FEo4nU124gW9umre9CkOXnq1tOOnRuSBAc="
+                  },
+                  "voting_power": "8442003"
+                },
+                {
+                  "address": "mqG9f1SZfPMhExBDk9zqe8O86DY=",
+                  "pub_key": {
+                    "ed25519": "MNBP7dk8JMoNOvmgMbxCv0SQvk8i95pgqxmmDM9As8A="
+                  },
+                  "voting_power": "8102800"
+                },
+                {
+                  "address": "LjM665ne4HOrnc5USitjOE/j6zg=",
+                  "pub_key": {
+                    "ed25519": "v+5MlmgGI3I0jLcxZSVFRRk0EV6aL3l+gnz5ILxCx4s="
+                  },
+                  "voting_power": "8054276"
+                },
+                {
+                  "address": "MZfIMovPIA0ArCiQm+uZuuV/cmM=",
+                  "pub_key": {
+                    "ed25519": "47UVCv8deTs3FbespvrnzCX3JddXCb/xyZdnj+fBDK8="
+                  },
+                  "voting_power": "8004700"
+                },
+                {
+                  "address": "SBgcQeQxWPCt6AEchs9xW+h71/Q=",
+                  "pub_key": {
+                    "ed25519": "OEMUDlzrtYUagCeQO1Vx5yLWc89uq3k2pV3psiv2jc4="
+                  },
+                  "voting_power": "7738143"
+                },
+                {
+                  "address": "am1cL6nOfeMA2JxwMTJoHWkVUTE=",
+                  "pub_key": {
+                    "ed25519": "HGmQLiblL8ubVYcxElHMosf/Q6f9hvKqKp2g2ruDpTc="
+                  },
+                  "voting_power": "7607618"
+                },
+                {
+                  "address": "QMrOTs67zCTrEZK5OyqRKgmA+uQ=",
+                  "pub_key": {
+                    "ed25519": "XWz3hG0BfScotxwNv+OftBKZ1/KChA57L5YdqKNwNfo="
+                  },
+                  "voting_power": "7586480"
+                },
+                {
+                  "address": "pazhgTQj0at26b0XJklFtan06wY=",
+                  "pub_key": {
+                    "ed25519": "BvOv4g78bqLxRTdf7u7O561JB9VkgY/aT298crkcLWw="
+                  },
+                  "voting_power": "7527685"
+                },
+                {
+                  "address": "INoyV47J8bvfjw/5pTVD10lw75M=",
+                  "pub_key": {
+                    "ed25519": "UFHftXpeWL8F6+vyLBhvc+vNObEK8MxRF8wZdkHD9u8="
+                  },
+                  "voting_power": "7242656"
+                },
+                {
+                  "address": "Aw6s5ioP3Ic1b54r4sjrLYN28nI=",
+                  "pub_key": {
+                    "ed25519": "3Udpv5e1vz1qyh8AmDwM0HGb46TyNYUp6gQgHdmorzI="
+                  },
+                  "voting_power": "7084508"
+                },
+                {
+                  "address": "sob2oL0801sZQIYKTZEsMvwtGGM=",
+                  "pub_key": {
+                    "ed25519": "V/Thm+2F25mKnZdII5dOTl5AtRXubyI5byAw6HSWzwk="
+                  },
+                  "voting_power": "7075194"
+                },
+                {
+                  "address": "xofVneualjNkqJcMn1mgLo7WN6Y=",
+                  "pub_key": {
+                    "ed25519": "H/UQvPqj4mqL4to69cDfgvAA489O2GBJjcqsrcve/Ic="
+                  },
+                  "voting_power": "6752961"
+                },
+                {
+                  "address": "PrUHtFo+IxHzCtVw0SaIOAv82o8=",
+                  "pub_key": {
+                    "ed25519": "2WDVfljmjMqJkJGtmgtZNasLjtbWF0FUQIE7mSyqVX4="
+                  },
+                  "voting_power": "6495881"
+                },
+                {
+                  "address": "d2Gu6hnFOBgKiuFJSQiMyDBY+Z4=",
+                  "pub_key": {
+                    "ed25519": "CKwQnBpuLbiadmRkCeHxOVM0FYsEA6wOptepzcxTvCs="
+                  },
+                  "voting_power": "6000955"
+                },
+                {
+                  "address": "8QvE+Sqmat+vLRy9nZpG4q8SPrI=",
+                  "pub_key": {
+                    "ed25519": "ETXGU+WkKRQtprn6SJiJKyF6kvvko/L8N3U/AhIMbdw="
+                  },
+                  "voting_power": "5753219"
+                },
+                {
+                  "address": "bMYzuxtChQMXOwUr+hHQIWVopTE=",
+                  "pub_key": {
+                    "ed25519": "PJ9YCHfhvPCcv/UW6FmUn1WbXqfvuhxf2lPpwNQVRs8="
+                  },
+                  "voting_power": "5265806"
+                },
+                {
+                  "address": "IsvzoLh9nCm6QV2nYLoIUhTpgqU=",
+                  "pub_key": {
+                    "ed25519": "A4fNFHXS8ewrd3hxCIRZ7/phGvKP8XkiCHVPMMrzkQo="
+                  },
+                  "voting_power": "5249982"
+                },
+                {
+                  "address": "0DGM6ZllKLA7K3fZgRJlkh0lKo8=",
+                  "pub_key": {
+                    "ed25519": "EAKfCc0sOvHU+5C/CzatpDVVERg1zdNFvy+7RIKVlLw="
+                  },
+                  "voting_power": "5100215"
+                },
+                {
+                  "address": "BF/Aj83MeOZLsE+kVzBXk/QH5+c=",
+                  "pub_key": {
+                    "ed25519": "49Tb318lTZRX7+U3DMdS2TXVCHxgvZwoZ7AwJUXITMQ="
+                  },
+                  "voting_power": "5037135"
+                },
+                {
+                  "address": "O6Ed9ULes3Jp9mBJF/6R01B46XQ=",
+                  "pub_key": {
+                    "ed25519": "KMkgyl4rqhm8ybuL3l9+zaK63tj46Lf11KmIqurzjak="
+                  },
+                  "voting_power": "5036346"
+                },
+                {
+                  "address": "5A4HRi7sTw06zPhBr2BY4JqufLE=",
+                  "pub_key": {
+                    "ed25519": "7se2fO/fp7WySAY6eWMcqs8iNdBJTrpN7BWDqW/dbus="
+                  },
+                  "voting_power": "5007908"
+                },
+                {
+                  "address": "xigqFhJY2CMtzg6Bp9jwIeeovCY=",
+                  "pub_key": {
+                    "ed25519": "g8E1TS4LfYA1idjSMrMGILqDj3+iA/tuRk6o8rzJ6bo="
+                  },
+                  "voting_power": "5003829"
+                },
+                {
+                  "address": "RBMe69JYaVNYDwLTK8qLqkbz2mE=",
+                  "pub_key": {
+                    "ed25519": "sgDCz/2ucM/UGpVA0uEcgiAo/hc4d2cZhN3Dge1v/RY="
+                  },
+                  "voting_power": "5001173"
+                },
+                {
+                  "address": "w/D0jaLsWz4mPxgUYRT9bbs3dVs=",
+                  "pub_key": {
+                    "ed25519": "+ioLtuXWxVDU+4iE6t47aXONLkAB8jWPdBaNXtTgIMY="
+                  },
+                  "voting_power": "3398077"
+                },
+                {
+                  "address": "yhCGuAPIrE51TM8YQrjqqK3BcpI=",
+                  "pub_key": {
+                    "ed25519": "Qmu+GTkvdcuCToRVKuzuJfMQrh6NEf65qHCcDyvPF/g="
+                  },
+                  "voting_power": "3140121"
+                },
+                {
+                  "address": "eJ3YWVHn9l+10KBzxSLpqwY9MTQ=",
+                  "pub_key": {
+                    "ed25519": "ijzDoMl+TKz06uaK5H+V3IgpuvPjqeAyc/HMW4wgsy8="
+                  },
+                  "voting_power": "2528983"
+                },
+                {
+                  "address": "uQxfB1jt1mBu5XCeWd6JNMb7bCE=",
+                  "pub_key": {
+                    "ed25519": "ay0yhdGLW7gdOHk0k5Mv46ZBxUt9GRSpzW7WlkT5SUk="
+                  },
+                  "voting_power": "62883"
+                },
+                {
+                  "address": "1+lOqzR0PlK30pzqBhtRSdmVB+E=",
+                  "pub_key": {
+                    "ed25519": "y14AYUANQn0CG+WuSArK7M7e3BoBrxxxc8en9I2mXfA="
+                  },
+                  "voting_power": "42496"
+                },
+                {
+                  "address": "ax6tVq8KcIl9g0MMG/wkqt1XKOY=",
+                  "pub_key": {
+                    "ed25519": "S2TeQH5dSpJz8Z1LqAL14mVkHhU4zbjKelS47H+GiEs="
+                  },
+                  "voting_power": "34238"
+                }
+              ],
+              "proposer": {
+                "address": "xofVneualjNkqJcMn1mgLo7WN6Y=",
+                "pub_key": {
+                  "ed25519": "H/UQvPqj4mqL4to69cDfgvAA489O2GBJjcqsrcve/Ic="
+                },
+                "voting_power": "6752961"
+              },
+              "total_voting_power": "266852640"
+            }
+          },
+          "signer": "neutron1yghndrffay859ma2ue4pa2cltw640vtaqx2096"
+        }
+      ],
+      "memo": "relayed by CryptoCrew Validators | hermes 1.13.2+65c4cf820 (https://hermes.informal.systems)"
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "A9iodzn+K909zscW/J0WPLDBNKwDt4Hi1BbmjNT7sqJ2"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "1760203"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "untrn",
+            "amount": "3585"
+          }
+        ],
+        "gas_limit": "375757"
+      }
+    },
+    "signatures": [
+      "xpja11nTozmseJJzDOr7BqL4rNOtylCv8a92I/PDK+BZZKEdiTBSJ/RaI2d+EYo8j35PxayUSYSJuCopEOFibA=="
+    ]
+  }
+}

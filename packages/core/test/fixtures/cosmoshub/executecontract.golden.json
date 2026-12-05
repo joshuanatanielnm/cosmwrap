@@ -1,0 +1,57 @@
+{
+  "hash": "00BBF51F13D81FCF5047F052766D7323DB6D056C7E34C422ABA44A6831D02C41",
+  "messageTypes": [
+    "/cosmwasm.wasm.v1.MsgExecuteContract"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+          "sender": "cosmos1ej062u075hth5rlg9gzwfmj6v5umuxkxtrxztk",
+          "contract": "cosmos1ydpydkatetckcw5awpta2twr5symcz9x2usgluquu5c3qfk7378sxsvsd6",
+          "msg": {
+            "invalidate_observed": {
+              "id": 13,
+              "revision": 5,
+              "observed_height": 34177144,
+              "evidence_hash": "08bf166afd9772fce62239f80c6dd888091c5d3fe84203a5797e1600cd5c7550",
+              "reason": "ownership_changed",
+              "collection": "cosmos1gk87qw6wgunlek766dqfg77v2k9p3q4z2ytslscgcu87p2jvjw3qazgf2u",
+              "token": "1055"
+            }
+          }
+        }
+      ],
+      "timeout_height": "34177153"
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AkSN80fGaHmZ2vhyKfbuSP+YGD7J3m+fjfnhM8AEqvvs"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "3"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uatom",
+            "amount": "10500"
+          }
+        ],
+        "gas_limit": "350000"
+      }
+    },
+    "signatures": [
+      "9ctwem/96wPqoWGQdljIu5wn/5WOavDc/iqE7GwwbK0fZABz9wVw3kkFQm1eiKct2zschY48HrAcvW4L8qc0Nw=="
+    ]
+  }
+}

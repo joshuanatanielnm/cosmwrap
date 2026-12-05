@@ -1,0 +1,35 @@
+{
+ "recordedAt": "2026-12-05T05:55:54.236Z",
+ "exchanges": [
+  {
+   "url": "https://rpc.cosmos.directory/osmosis/abci_info",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"data\":\"OsmosisApp\",\"version\":\"32.0.2\",\"last_block_height\":\"77018610\",\"last_block_app_hash\":\"9JTURoHv6K9sZtWNa14eZN1MtWut+42vFLR1O8+H+Pk=\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/osmosis/abci_query?path=%22%2Fcosmos.bank.v1beta1.Query%2FAllBalances%22&data=0x0a2b6f736d6f3172723835346e6765343436387533736535367468686330726e796e6a676a3636303372643635120318f403&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"ClcKTGZhY3Rvcnkvb3NtbzFxNzdjdzBtbWxsdXh1MHdyMjlmY2RkMHRkbmg3OGd6aGt2aGU0bjZ1bGFsOXF2cnR1NDNxdGQwbmg4L0NPT0sSBzUwMDAwMDAKTwpEaWJjLzk3MTJEQkIxM0I5NjMxRURGQTlCRjYxQjU1RjFCMkQyOTBCMkFEQjY3RTNBNEVCM0E4NzVGM0I2MDgxQjNCODQSBzIwMDAwMDAKTwpEaWJjLzlCQ0IyNzIwMzQyNDUzNUI2MjMwRDU5NDU1M0YxNjU5Qzc3RUMxNzNFMzZEOUNGNDc1OUU3MTg2RUU3NDdFODQSBzMwMDAwMDAKTwpEaWJjL0MzNjBFRjM0QTg2RDMzNEY2MjVFNENCQjdEQTMyMjNBRUE5NzE3NEI2MUYzNUJCMzc1ODA4MUE4MTYwRjdEOUISBzUwMDAwMDAKFQoFdW9zbW8SDDQ5ODY2NDA1MjU1MxIA\",\"proofOps\":null,\"height\":\"77018611\",\"codespace\":\"\"}}}"
+  },
+  {
+   "url": "https://chains.cosmos.directory/osmosis",
+   "status": 200,
+   "body": "{\"chain\":{\"chain_name\":\"osmosis\",\"chain_id\":\"osmosis-1\",\"pretty_name\":\"Osmosis\",\"bech32_prefix\":\"osmo\",\"codebase\":{\"git_repo\":\"https://github.com/osmosis-labs/osmosis\",\"genesis\":{\"name\":\"v3\",\"genesis_url\":\"https://github.com/osmosis-labs/networks/raw/main/osmosis-1/genesis.json\"},\"recommended_version\":\"31.0.0\",\"compatible_versions\":[\"31.0.0\"],\"consensus\":{\"type\":\"cometbft\",\"version\":\"0.38.17\",\"repo\":\"https://github.com/osmosis-labs/cometbft\",\"tag\":\"v0.38.17-v28-osmo-1\"},\"cosmwasm\":{\"version\":\"0.53.3\",\"repo\":\"https://github.com/CosmWasm/wasmd\",\"tag\":\"v0.53.3\",\"enabled\":true},\"sdk\":{\"type\":\"cosmos\",\"version\":\"0.50.14\",\"repo\":\"https://github.com/osmosis-labs/cosmos-sdk\",\"tag\":\"v0.50.14-v30-osmo\"},\"ibc\":{\"type\":\"go\",\"version\":\"8.7.0\",\"repo\":\"https://github.com/cosmos/ibc-go\",\"tag\":\"v8.7.0\",\"ics_enabled\":[\"ics20-1\"]},\"language\":{\"type\":\"go\",\"version\":\"1.23.4\"},\"binaries\":{\"linux/amd64\":\"https://github.com/osmosis-labs/osmosis/releases/download/v31.0.0/osmosisd-31.0.0-linux-amd64?checksum=d435408b845e79a2594594a315d9d22797fdbb7871a5936df68f51f0df557957\",\"linux/arm64\":\"https://github.com/osmosis-labs/osmosis/releases/download/v31.0.0/osmosisd-31.0.0-linux-arm64?checksum=b5c44e74c4dc484f8492d10a24fcd3f75a43dccaa40ab083662741beeeaa20cc\"},\"tag\":\"v31.0.0\"},\"staking\":{\"staking_tokens\":[{\"denom\":\"uosmo\"}],\"lock_duration\":{\"time\":\"1209600s\"}},\"apis\":{\"rpc\":[{\"address\":\"https://rpc.osmosis.zone/\",\"provider\":\"Osmosis Foundation\"},{\"address\":\"https://rpc.lavenderfive.com:443/osmosis\",\"provider\":\"Lavender.Five Nodes 🐝\"},{\"address\":\"https://rpc-osmosis.ecostake.com\",\"provider\":\"ecostake\"},{\"address\":\"https://osmosis.rpc.stakin-nodes.com\",\"provider\":\"Stakin\"},{\"address\":\"https://osmosis-rpc.publicnode.com:443\",\"provider\":\"Allnodes ⚡️ Nodes & Staking\"}],\"rest\":[{\"address\":\"https://lcd.osmosis.zone/\",\"provider\":\"Osmosis Foundation\"},{\"address\":\"https://rest.osmosis.goldenratiostaking.net\",\"provider\":\"Golden Ratio Staking\"},{\"address\":\"https://rest.lavenderfive.com:443/osmosis\",\"provider\":\"Lavender.Five Nodes 🐝\"},{\"address\":\"https://rest-osmosis.ecostake.com\",\"provider\":\"ecostake\"},{\"address\":\"https://osmosis-api.polkachu.com\",\"provider\":\"Polkachu\"}],\"grpc\":[{\"address\":\"osmosis.lavenderfive.com:443\",\"provider\":\"Lavender.Five Nodes 🐝\"},{\"address\":\"osmosis.grpc.stakin-nodes.com:443\",\"provider\":\"Stakin\"},{\"address\":\"grpc-osmosis-01.stakeflow.io:6754\",\"provider\":\"Stakeflow\"},{\"address\":\"osmosis-grpc.publicnode.com:443\",\"provider\":\"Allnodes ⚡️ Nodes & Staking\"},{\"address\":\"osmosis-grpc.stake-town.com:443\",\"provider\":\"StakeTown\"}]},\"status\":\"live\",\"network_type\":\"mainnet\",\"assets\":[{\"denom\":\"uosmo\",\"symbol\":\"OSMO\",\"decimals\":6,\"name\":\"Osmosis\"},{\"denom\":\"uion\",\"symbol\":\"ION\",\"decimals\":6,\"name\":\"Ion DAO\"}]}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/osmosis/abci_query?path=%22%2Fibc.applications.transfer.v1.Query%2FDenomTrace%22&data=0x0a4039424342323732303334323435333542363233304435393435353346313635394337374543313733453336443943463437353945373138364545373437453834&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"ChwKFHRyYW5zZmVyL2NoYW5uZWwtMTgxEgR1ZGVj\",\"proofOps\":null,\"height\":\"77018612\",\"codespace\":\"\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/osmosis/abci_query?path=%22%2Fibc.applications.transfer.v1.Query%2FDenomTrace%22&data=0x0a4043333630454633344138364433333446363235453443424237444133323233414541393731373442363146333542423337353830383141383136304637443942&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"ChwKFHRyYW5zZmVyL2NoYW5uZWwtMjU4EgRsb2tp\",\"proofOps\":null,\"height\":\"77018612\",\"codespace\":\"\"}}}"
+  },
+  {
+   "url": "https://rpc.cosmos.directory/osmosis/abci_query?path=%22%2Fibc.applications.transfer.v1.Query%2FDenomTrace%22&data=0x0a4039373132444242313342393633314544464139424636314235354631423244323930423241444236374533413445423341383735463342363038314233423834&prove=false",
+   "status": 200,
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":-1,\"result\":{\"response\":{\"code\":0,\"log\":\"\",\"info\":\"\",\"index\":\"0\",\"key\":null,\"value\":\"ChsKEnRyYW5zZmVyL2NoYW5uZWwtMhIFdWR2cG4=\",\"proofOps\":null,\"height\":\"77018612\",\"codespace\":\"\"}}}"
+  }
+ ]
+}

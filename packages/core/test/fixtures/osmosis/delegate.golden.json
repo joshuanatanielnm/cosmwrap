@@ -1,0 +1,49 @@
+{
+  "hash": "29885FD5C89246AD9B4A658E9B80C152775A3B75B60A57A48B92C103CC4CAB3F",
+  "messageTypes": [
+    "/cosmos.staking.v1beta1.MsgDelegate"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.staking.v1beta1.MsgDelegate",
+          "delegator_address": "osmo1r8seg8nqngs8dtf6nzjdnjckg8ueycj239ugtq",
+          "validator_address": "osmovaloper10w06wvmdd4xn7hr76gzrv570f7q5uweem5jcd7",
+          "amount": {
+            "denom": "uosmo",
+            "amount": "4834612"
+          }
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AmD7jgcnb4LZpu7r17uEDxBZg4odkSipgHIj0q97yp0h"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_LEGACY_AMINO_JSON"
+            }
+          },
+          "sequence": "276"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uosmo",
+            "amount": "11719"
+          }
+        ],
+        "gas_limit": "390617"
+      }
+    },
+    "signatures": [
+      "fGcLwAAoX70DP1MZpkLyEekoLrkskASqSKZLD2bp7AJbdHT0SxibQwB2Z5uWnk3heeWEWCGGZ5Q5wT1X7gN4yA=="
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "chain": "devnet",
+  "chainId": "interchain-devnet-1",
+  "hash": "7CB56B7C7624C49AEDF6C684B5DE6A69D04BEBF1CC90362C097B5FF145DFE7C2",
+  "height": "21",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "400000",
+  "gasUsed": "184684",
+  "messageTypes": [
+    "/cosmos.distribution.v1beta1.MsgWithdrawDelegatorReward",
+    "/cosmos.distribution.v1beta1.MsgWithdrawDelegatorReward"
+  ],
+  "appVersion": "0.0.0-",
+  "endpoint": "http://localhost:26657",
+  "recordedAt": "2026-12-04T20:00:39.608Z"
+}

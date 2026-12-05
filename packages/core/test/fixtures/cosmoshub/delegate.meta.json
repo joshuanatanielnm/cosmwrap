@@ -1,0 +1,16 @@
+{
+  "chain": "cosmoshub",
+  "chainId": "cosmoshub-4",
+  "hash": "C9BBEE689F98284BC337EB9E373B8F6543740C32F96F356FA403640DB7E0685A",
+  "height": "34177139",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "869301",
+  "gasUsed": "563190",
+  "messageTypes": [
+    "/cosmos.staking.v1beta1.MsgDelegate"
+  ],
+  "appVersion": "v29.2.0",
+  "endpoint": "https://rpc.cosmos.directory/cosmoshub",
+  "recordedAt": "2026-12-04T20:00:13.114Z"
+}

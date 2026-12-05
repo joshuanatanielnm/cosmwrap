@@ -1,0 +1,32 @@
+{
+  "path": "/neutron.cron.Query/Schedules",
+  "typeName": "neutron.cron.QuerySchedulesResponse",
+  "json": {
+    "schedules": [
+      {
+        "name": "apy calculator",
+        "period": "600",
+        "msgs": [
+          {
+            "contract": "neutron1ag9wzr0rh4jepu37s8zrlfyqnkvsw3swghw3gpqttqd9d4p325qs9ye2hw",
+            "msg": "{\"update_exchange_rates\":{}}"
+          }
+        ],
+        "last_execute_height": "62502169"
+      },
+      {
+        "name": "retrorocket",
+        "period": "1",
+        "msgs": [
+          {
+            "contract": "neutron1ucm2hdn9uv45t5qz2uwjmya3zv3aqplgwv347zzcrn44ymhze39qzgs7hm",
+            "msg": "{\"hashes\":{}}"
+          }
+        ],
+        "last_execute_height": "62502339",
+        "execution_stage": "EXECUTION_STAGE_BEGIN_BLOCKER"
+      }
+    ],
+    "pagination": {}
+  }
+}

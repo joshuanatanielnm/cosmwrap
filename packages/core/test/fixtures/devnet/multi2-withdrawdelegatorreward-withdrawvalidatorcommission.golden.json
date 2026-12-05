@@ -1,0 +1,50 @@
+{
+  "hash": "AF77DEB17A31602CBE4BFDE46D4E281959BB695B757603EE86C6473BE6304FAD",
+  "messageTypes": [
+    "/cosmos.distribution.v1beta1.MsgWithdrawDelegatorReward",
+    "/cosmos.distribution.v1beta1.MsgWithdrawValidatorCommission"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.distribution.v1beta1.MsgWithdrawDelegatorReward",
+          "delegator_address": "cosmos1733gtfwmql7j4wxzz7clf482kn9v3dhkv476sk",
+          "validator_address": "cosmosvaloper1733gtfwmql7j4wxzz7clf482kn9v3dhkfp20u9"
+        },
+        {
+          "@type": "/cosmos.distribution.v1beta1.MsgWithdrawValidatorCommission",
+          "validator_address": "cosmosvaloper1733gtfwmql7j4wxzz7clf482kn9v3dhkfp20u9"
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AmqD1j9M+9cBqW6xVU61HjTDvPaCw5fHvToyJA3CL7KQ"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "1"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "stake",
+            "amount": "5000"
+          }
+        ],
+        "gas_limit": "300000"
+      }
+    },
+    "signatures": [
+      "kQq+gEY/42Y3j44akvqkNIPQjYecUYZkDTb1xMPPPaJhUZjSF5LX7r3Puc6JcH+CAJMXzaz3NNiRkqxN/CRkxQ=="
+    ]
+  }
+}

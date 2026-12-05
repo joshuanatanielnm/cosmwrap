@@ -1,0 +1,45 @@
+{
+  "path": "/neutron.dex.Query/Params",
+  "typeName": "neutron.dex.QueryParamsResponse",
+  "json": {
+    "params": {
+      "fee_tiers": [
+        "1",
+        "5",
+        "10",
+        "20",
+        "50",
+        "100",
+        "150",
+        "200"
+      ],
+      "max_jits_per_block": "25",
+      "good_til_purge_allowance": "540000",
+      "whitelisted_lps": [
+        "neutron16jdl03kz2ggrdm90lu3t4hdqj3tpc808r06nrcpnf0xun9wuqaws7qw42x",
+        "neutron1s30y5tcf6ng029t0t0lfsd6n3knv3l2ps0agnlaxup3wwwlnu2uqxnm6q9",
+        "neutron17h00r4czrapkrm6lvhy8rxsuchzlslee8wfhff735ylg7pnymtmszmrtlh",
+        "neutron15g0mlwynmf479ul0v0ht7xpj7jw0qy6u6gknmajeytrgqryp72rseywd3p",
+        "neutron1fxj7yyr24scecwxlz0j7prfutmxpnuzqdy5t673svtrgzs5e3uaqcp4nth",
+        "neutron1y8x2965xxh9rmhdhm0yyt60z3mqplxnffkacq5w7zdm0vfazr6asfazt9l",
+        "neutron1ccs22aprc4ajzc3kyryxvddav32nslv2g0vemp33pnk0f6mvvl9qjryywm",
+        "neutron18ua532r8lpy8scvysrgcjneyrwuj4x0ne4t2azphxksya596l4cq23lkp9",
+        "neutron1cg4rqufqex62xj5sk2sg0rh5sl7n7wgvjw6e8qxku7z0mmlgc5rqeppwlp",
+        "neutron1d7gqsg2767hyxp3jph98q2am2afzdjhpe8jhww3ls6ndfu9ncg7sgl7plq",
+        "neutron1p2pds0s32n0pwfdsqpdzvr0q2kyfluxdprzgmngzysunpcak4ssqpx0rp3",
+        "neutron19legwvmazmk5cxx66pp6h9fh82k3lycrqg96nsud4h3cmzs6dkrqdqvke6",
+        "neutron1lchaut2d0ey4e0napsnh5tzns6ez90n5d2xg3ku6nhvpp8ej96hq42k369",
+        "neutron1z4qky902yes9zl5eruwgdd2pgtlyeglunc0escf0a7n2xeyw97gqcr7u5u",
+        "neutron1s8k6gcrnsfrs9rj3j8757w4e0ttmzsdmjvwfwxruhu2t8xjgwxaqegzjgt",
+        "neutron1vve4kr2j8ftydrh3gjqpns4p86l8x5unpvvheqdwlhpvawarea2suu8972",
+        "neutron1704tmu9nvgk0l8xmpua0su6dq3r89mht0adlx8gxte695qapstks6lzmma",
+        "neutron15h557a0twgf8dj5nur2e33n45ezmgj5zjrdvwvl7rrx4nvnea8vsfh2r8k",
+        "neutron1tu3hvmn3ssmr8weqfxszkk7yuaxeuj7ngag27dkhclm5eqqzctrsx9smwq",
+        "neutron19v7gd733gjuh8h5v7vfxh4kqmhjzpcfe8u6uwrr55zsf9605ccmqch9kv2",
+        "neutron1tamvnzeq9e4w6leav38htqutz4ht8jhm8ujp6s3sfsg9yu69kqeq7ygf9a",
+        "neutron1r8qcd94anqhrfzmjyppk45pew5kzedrxz8mgk82kmwadqyndvwtstp9yrn"
+      ],
+      "withdraw_only": true
+    }
+  }
+}

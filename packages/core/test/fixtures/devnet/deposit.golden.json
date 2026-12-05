@@ -1,0 +1,51 @@
+{
+  "hash": "8B076B58F7AFB591E3989FA968218CCCA139893708ABD9D2A9D14CA1F6CF1693",
+  "messageTypes": [
+    "/cosmos.gov.v1.MsgDeposit"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.gov.v1.MsgDeposit",
+          "proposal_id": "1",
+          "depositor": "cosmos13rfre5amdz6fssj9fn2f25ew2uamk8eeyx8scn",
+          "amount": [
+            {
+              "denom": "stake",
+              "amount": "10000000"
+            }
+          ]
+        }
+      ]
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "A/yR+5NM01iPnb5ASjd4RHc+KsiJ6vAYAXKWjMHql0i6"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "4"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "stake",
+            "amount": "5000"
+          }
+        ],
+        "gas_limit": "300000"
+      }
+    },
+    "signatures": [
+      "cB93qc0OVIVJ8z69o1v+U4wRd6ZwtytPGlcL00uBzaQbdapGvpZ7GU/49y9D2PuaiHt0xMLRkOhuqcqW0pPQcA=="
+    ]
+  }
+}

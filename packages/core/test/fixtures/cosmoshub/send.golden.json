@@ -1,0 +1,52 @@
+{
+  "hash": "AA6D5F0B2A78EDB769191CCC6628F625DF1CBD573F26B855C57046C26539CF17",
+  "messageTypes": [
+    "/cosmos.bank.v1beta1.MsgSend"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmos.bank.v1beta1.MsgSend",
+          "from_address": "cosmos1ctpu5ssl0hys60ukglv9pwzmqtys3x9gqf3vny",
+          "to_address": "cosmos1usudrgt9g56acg8zhtpcgveu7pth27ttt9hgyn",
+          "amount": [
+            {
+              "denom": "uatom",
+              "amount": "3159997681"
+            }
+          ]
+        }
+      ],
+      "memo": "B17DDC3FA1060173E454"
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "AkPocBtSj7PmmLNShmZBmvh7K+cLo7hbGlNkcoruMOQD"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "27275"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uatom",
+            "amount": "6250"
+          }
+        ],
+        "gas_limit": "250000"
+      }
+    },
+    "signatures": [
+      "2dVBOCDUE6F/jtFFiIxpDndmb/maH+wvt8HhOPwKvRkJdV9hsNbOTWwCYB4RkF/qS6nl/V/dU4k9tyoZWXQRUg=="
+    ]
+  }
+}

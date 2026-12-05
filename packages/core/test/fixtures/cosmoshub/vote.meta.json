@@ -1,0 +1,16 @@
+{
+  "chain": "cosmoshub",
+  "chainId": "cosmoshub-4",
+  "hash": "E0113D362076E227EF4216E6E78675AF50FBE06DDEBCEF99C885AB9320AAC961",
+  "height": "34176487",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "115083",
+  "gasUsed": "96967",
+  "messageTypes": [
+    "/cosmos.gov.v1.MsgVote"
+  ],
+  "appVersion": "v29.2.0",
+  "endpoint": "https://cosmos-rpc.publicnode.com:443",
+  "recordedAt": "2026-12-04T19:59:46.101Z"
+}

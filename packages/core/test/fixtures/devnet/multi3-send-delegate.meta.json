@@ -1,0 +1,18 @@
+{
+  "chain": "devnet",
+  "chainId": "interchain-devnet-1",
+  "hash": "79A76F5CE884A6AAB25BFB8B66764DE7A104F7BF3B974D21204E588FEA60FCE1",
+  "height": "9",
+  "code": 0,
+  "codespace": "",
+  "gasWanted": "400000",
+  "gasUsed": "170815",
+  "messageTypes": [
+    "/cosmos.bank.v1beta1.MsgSend",
+    "/cosmos.bank.v1beta1.MsgSend",
+    "/cosmos.staking.v1beta1.MsgDelegate"
+  ],
+  "appVersion": "0.0.0-",
+  "endpoint": "http://localhost:26657",
+  "recordedAt": "2026-12-04T20:00:39.584Z"
+}

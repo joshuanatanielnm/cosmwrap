@@ -1,0 +1,116 @@
+{
+  "hash": "0F91DB765C4F480048C087B7FE42E936198B136E51AACBCEE795830FD4035BB7",
+  "messageTypes": [
+    "/cosmwasm.wasm.v1.MsgExecuteContract"
+  ],
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+          "sender": "neutron1hu6a6zhjdqmfs99musehc3fzxu8c37e03ej457",
+          "contract": "neutron1eeyntmsq448c68ez06jsy6h2mtjke5tpuplnwtjfwcdznqmw72kswnlmm0",
+          "msg": {
+            "execute_swap_operations": {
+              "operations": [
+                {
+                  "astro_swap": {
+                    "offer_asset_info": {
+                      "native_token": {
+                        "denom": "untrn"
+                      }
+                    },
+                    "ask_asset_info": {
+                      "native_token": {
+                        "denom": "ibc/C4CFF46FD6DE35CA4CF4CE031E643C8FDC9BA4B99AE598E9B0ED98FE3A2319F9"
+                      }
+                    }
+                  }
+                },
+                {
+                  "astro_swap": {
+                    "offer_asset_info": {
+                      "native_token": {
+                        "denom": "ibc/C4CFF46FD6DE35CA4CF4CE031E643C8FDC9BA4B99AE598E9B0ED98FE3A2319F9"
+                      }
+                    },
+                    "ask_asset_info": {
+                      "native_token": {
+                        "denom": "ibc/F082B65C88E4B6D5EF1DB243CDA1D331D002759E938A0F5CD3FFDC5D53B3E349"
+                      }
+                    }
+                  }
+                },
+                {
+                  "astro_swap": {
+                    "offer_asset_info": {
+                      "native_token": {
+                        "denom": "ibc/F082B65C88E4B6D5EF1DB243CDA1D331D002759E938A0F5CD3FFDC5D53B3E349"
+                      }
+                    },
+                    "ask_asset_info": {
+                      "native_token": {
+                        "denom": "factory/neutron1ug740qrkquxzrk2hh29qrlx3sktkfml3je7juusc2te7xmvsscns0n2wry/wstETH"
+                      }
+                    }
+                  }
+                },
+                {
+                  "astro_swap": {
+                    "offer_asset_info": {
+                      "native_token": {
+                        "denom": "factory/neutron1ug740qrkquxzrk2hh29qrlx3sktkfml3je7juusc2te7xmvsscns0n2wry/wstETH"
+                      }
+                    },
+                    "ask_asset_info": {
+                      "native_token": {
+                        "denom": "untrn"
+                      }
+                    }
+                  }
+                }
+              ],
+              "minimum_receive": "11371932",
+              "to": "neutron1hu6a6zhjdqmfs99musehc3fzxu8c37e03ej457"
+            }
+          },
+          "funds": [
+            {
+              "denom": "untrn",
+              "amount": "11371932"
+            }
+          ]
+        }
+      ],
+      "memo": "elCanario-scalper-NTRN"
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "An8HN54nzMWGeUh/GlmV+eJW3XZO1Oz4McPsFg4yHp4j"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_DIRECT"
+            }
+          },
+          "sequence": "103683"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "untrn",
+            "amount": "38032"
+          }
+        ],
+        "gas_limit": "3803168"
+      }
+    },
+    "signatures": [
+      "P+60KMoGrborVxAXn1ewoSAN31XO8SmfsMvT3NzWinR50nZ5qJwiV9dN7jj1J9jBgRHrXg4c6G/OuPdGwEx7Vg=="
+    ]
+  }
+}
