@@ -40,7 +40,7 @@ const output = z.object({
   fee: z.unknown(),
   events: z.array(eventSchema).optional(),
   unknown_field_count: z.number().describe("Fields the descriptors did not know; 0 means a complete decode."),
-  decoder_link: z.string().describe("Interchain Studio Decoder share link that re-decodes this tx in the browser."),
+  decoder_link: z.string().describe("Cosmwrap Decoder share link that re-decodes this tx in the browser."),
 });
 
 export const getTx: ToolDef<typeof input, typeof output> = {

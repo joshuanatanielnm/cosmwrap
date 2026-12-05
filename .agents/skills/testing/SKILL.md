@@ -1,6 +1,6 @@
 ---
 name: testing
-description: Testing strategy for Interchain Studio with Vitest - golden-file decode tests from real txs, recorded RPC fixtures, MCP tool tests, and web checks. Use when writing or fixing tests, adding fixtures, or before declaring any change done.
+description: Testing strategy for Cosmwrap with Vitest - golden-file decode tests from real txs, recorded RPC fixtures, MCP tool tests, and web checks. Use when writing or fixing tests, adding fixtures, or before declaring any change done.
 ---
 
 # Testing

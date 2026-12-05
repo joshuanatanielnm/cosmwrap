@@ -18,7 +18,7 @@ export const FALLBACK_SCHEMA_CHAIN = "cosmoshub";
 
 export interface ServicesOptions {
   fetch?: FetchLike;
-  /** Base URL for Decoder share links. Default: env INTERCHAIN_DECODER_URL, else the public Decoder. */
+  /** Base URL for Decoder share links. Default: env COSMWRAP_DECODER_URL, else the public Decoder. */
   decoderUrl?: string;
   snapshots?: SnapshotStore;
   toolTimeoutMs?: number;
@@ -69,13 +69,13 @@ export class Services {
 
   constructor(opts: ServicesOptions = {}) {
     this.fetch = opts.fetch ?? ((input, init) => globalThis.fetch(input, init));
-    this.decoderUrl = opts.decoderUrl ?? process.env["INTERCHAIN_DECODER_URL"] ?? DEFAULT_DECODER_URL;
+    this.decoderUrl = opts.decoderUrl ?? process.env["COSMWRAP_DECODER_URL"] ?? DEFAULT_DECODER_URL;
     this.toolTimeoutMs = opts.toolTimeoutMs ?? TOOL_TIMEOUT_MS;
     this.requestTimeoutMs = opts.requestTimeoutMs ?? REQUEST_TIMEOUT_MS;
     this.maxResponseBytes = opts.maxResponseBytes ?? MAX_RESPONSE_BYTES;
     this.reflection = opts.reflection ?? true;
     this.now = opts.now ?? Date.now;
-    this.log = opts.log ?? ((m) => process.stderr.write(`[interchain-mcp] ${m}\n`));
+    this.log = opts.log ?? ((m) => process.stderr.write(`[cosmwrap-mcp] ${m}\n`));
     const dir = opts.snapshots ? undefined : findSnapshotDir();
     this.snapshots = opts.snapshots ?? (dir ? createFsSnapshotStore(dir) : undefined);
     if (!this.snapshots) this.log("warning: no descriptor snapshots found; launch chains will need live reflection");

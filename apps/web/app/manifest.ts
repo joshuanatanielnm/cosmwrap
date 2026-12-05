@@ -4,7 +4,7 @@ import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE } from "@/lib/site";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: `${SITE_TITLE} · ${SITE_NAME}`,
-    short_name: "Decoder",
+    short_name: "Cosmwrap",
     description: SITE_DESCRIPTION,
     start_url: "/",
     scope: "/",

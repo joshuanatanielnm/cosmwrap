@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
   },
-  appleWebApp: { title: "Decoder", capable: true, statusBarStyle: "black-translucent" },
+  appleWebApp: { title: "Cosmwrap", capable: true, statusBarStyle: "black-translucent" },
 };
 
 export const viewport: Viewport = {

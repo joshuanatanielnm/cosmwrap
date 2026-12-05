@@ -232,7 +232,7 @@ describe("get_tx", () => {
     expect(r.data["events"]).toBeUndefined();
   });
 
-  it("uses INTERCHAIN_DECODER_URL-style overrides for links", async () => {
+  it("uses COSMWRAP_DECODER_URL-style overrides for links", async () => {
     const r = await call(servicesFor("get-tx-osmosis", { decoderUrl: "http://localhost:3000/" }), "get_tx", { chain: "osmosis", hash: OSMO_TX });
     expect(r.data["decoder_link"]).toBe(`http://localhost:3000/osmosis/tx/${OSMO_TX}`);
   });

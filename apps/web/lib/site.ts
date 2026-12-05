@@ -19,12 +19,13 @@ export const SITE_URL = resolveSiteUrl();
 export const SITE_INDEXABLE =
   process.env.NEXT_PUBLIC_NOINDEX !== "1" && (process.env.VERCEL_ENV === undefined || process.env.VERCEL_ENV === "production");
 
-export const SITE_NAME = "Interchain Studio";
+export const SITE_NAME = "Cosmwrap";
 export const SITE_TITLE = "Cosmos Transaction Decoder";
 export const SITE_TAGLINE = "Decode any Cosmos bytes into readable JSON.";
 export const SITE_DESCRIPTION =
   "Paste a Cosmos tx hash, raw tx bytes, a protobuf Any or a query response and read it as JSON in your browser. Cosmos Hub, Osmosis, Neutron. Free, no wallet.";
 export const SITE_KEYWORDS = [
+  "Cosmwrap",
   "Cosmos decoder",
   "Cosmos tx decoder",
   "Cosmos SDK",

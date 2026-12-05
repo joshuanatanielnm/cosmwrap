@@ -20,7 +20,7 @@ const transport = httpUrl
   ? new StreamableHTTPClientTransport(new URL(httpUrl))
   : new StdioClientTransport({ command: process.execPath, args: [serverPath], cwd: appDir, stderr: "ignore" });
 console.log(httpUrl ? `server: ${httpUrl}` : `server: node ${serverPath} (stdio)`);
-const client = new Client({ name: "interchain-smoke", version: "0.0.0" });
+const client = new Client({ name: "cosmwrap-smoke", version: "0.0.0" });
 await client.connect(transport);
 
 const { tools } = await client.listTools();

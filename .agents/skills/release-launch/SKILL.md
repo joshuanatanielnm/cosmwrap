@@ -1,6 +1,6 @@
 ---
 name: release-launch
-description: Shipping Interchain Studio - Changesets versioning, npm publish, Vercel deploy, MCP registry listing, launch-day checklist and keep/drop metrics. Use when preparing a release, deploying, publishing packages, or running a launch.
+description: Shipping Cosmwrap - Changesets versioning, npm publish, Vercel deploy, MCP registry listing, launch-day checklist and keep/drop metrics. Use when preparing a release, deploying, publishing packages, or running a launch.
 ---
 
 # Release and launch

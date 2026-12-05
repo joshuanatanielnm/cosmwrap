@@ -1,6 +1,6 @@
 # @interchain/mcp
 
-A read-only Cosmos MCP server. It lets Claude, Cursor or any MCP client look up and decode Cosmos transactions, query chain state, check balances and decode raw protobuf bytes. Everything runs on the Interchain Studio protobuf engine, the same one the [Decoder](https://decode.interchain.studio) uses, so answers come with a Decoder link a human can open.
+A read-only Cosmos MCP server. It lets Claude, Cursor or any MCP client look up and decode Cosmos transactions, query chain state, check balances and decode raw protobuf bytes. Everything runs on the Cosmwrap protobuf engine, the same one the [Decoder](https://decode.interchain.studio) uses, so answers come with a Decoder link a human can open.
 
 Launch chains: **Cosmos Hub, Osmosis, Neutron** and a local devnet, with bundled descriptors and curated endpoints. Any other mainnet in the [Cosmos chain registry](https://github.com/cosmos/chain-registry) works best-effort: its descriptors are loaded live over `cosmos.reflection.v1`.
 
@@ -15,9 +15,9 @@ This server holds no keys and has no tool that signs, sends or broadcasts anythi
 ### Claude Code
 
 ```bash
-claude mcp add interchain -- npx -y @interchain/mcp
+claude mcp add cosmwrap -- npx -y @interchain/mcp
 # before publishing:
-claude mcp add interchain -- node /path/to/interchain-studio/apps/mcp/dist/cli.js
+claude mcp add cosmwrap -- node /path/to/interchain-studio/apps/mcp/dist/cli.js
 ```
 
 ### Claude Desktop
@@ -27,7 +27,7 @@ Settings > Developer > Edit Config (`claude_desktop_config.json`):
 ```json
 {
   "mcpServers": {
-    "interchain": {
+    "cosmwrap": {
       "command": "npx",
       "args": ["-y", "@interchain/mcp"]
     }
@@ -42,7 +42,7 @@ Settings > Developer > Edit Config (`claude_desktop_config.json`):
 ```json
 {
   "mcpServers": {
-    "interchain": {
+    "cosmwrap": {
       "command": "npx",
       "args": ["-y", "@interchain/mcp"]
     }
@@ -61,11 +61,11 @@ npx -y @interchain/mcp --http --port 3333 --host 0.0.0.0
 The MCP endpoint is `http://<host>:3333/mcp` (`/healthz` answers a health check). Clients connect by URL:
 
 ```bash
-claude mcp add --transport http interchain https://<your-host>/mcp
+claude mcp add --transport http cosmwrap https://<your-host>/mcp
 ```
 
 ```json
-{ "mcpServers": { "interchain": { "url": "https://<your-host>/mcp" } } }
+{ "mcpServers": { "cosmwrap": { "url": "https://<your-host>/mcp" } } }
 ```
 
 In Claude Desktop, add a URL as a custom connector (Settings > Connectors). The HTTP transport applies an in-memory rate limit per chain (`--rate-limit`, default 120 calls per chain per minute).
@@ -98,9 +98,9 @@ Every tool takes `chain` as a chain-registry name or chain ID (`osmosis` or `osm
 
 | Variable / flag | Default | |
 |---|---|---|
-| `INTERCHAIN_DECODER_URL` | `https://decode.interchain.studio` | Base URL of Decoder links |
-| `INTERCHAIN_MAX_RESPONSE_BYTES` | `100000` | Response size cap |
-| `INTERCHAIN_SNAPSHOT_DIR` | bundled | Directory with descriptor snapshots (`manifest.json` + `.binpb`) |
+| `COSMWRAP_DECODER_URL` | `https://decode.interchain.studio` | Base URL of Decoder links |
+| `COSMWRAP_MAX_RESPONSE_BYTES` | `100000` | Response size cap |
+| `COSMWRAP_SNAPSHOT_DIR` | bundled | Directory with descriptor snapshots (`manifest.json` + `.binpb`) |
 | `--http`, `--port`, `--host` | stdio; `$PORT` or 3333; 127.0.0.1 | Transport |
 | `--rate-limit <n>` | 120 | HTTP only: calls per chain per minute (0 = off) |
 

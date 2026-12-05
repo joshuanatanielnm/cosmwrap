@@ -1,7 +1,7 @@
 {
   "name": "@interchain/core",
   "version": "0.0.0",
-  "description": "Interchain Studio core package (scope @interchain is a placeholder)",
+  "description": "Cosmwrap core package (scope @interchain is a placeholder)",
   "license": "UNLICENSED",
   "type": "module",
   "sideEffects": false,
