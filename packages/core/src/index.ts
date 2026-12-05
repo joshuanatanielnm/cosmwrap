@@ -8,3 +8,4 @@ export { detectType, matchMessage, DETECTION_THRESHOLD, type Candidate, type Det
 export { parseWire, wireTree, wireTreeToNodes, type WireField } from "./wire.js";
 export { decodeBytes, type AutoDecode } from "./engine.js";
 export { hintForString } from "./hints.js";
+export { DEFAULT_DECODER_URL, MAX_QUERY_PAYLOAD, payloadFromParams, payloadLink, txLink } from "./links.js";
