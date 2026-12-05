@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { CHAINS } from "@/lib/chains";
+import { AUTHOR } from "@/lib/site";
 
 export function Mark({ className = "size-5" }: { className?: string }) {
   // Two brackets around a byte: bytes in, structure out.
@@ -62,6 +63,17 @@ export function SiteFooter() {
           </Link>
           <p className="max-w-xs text-muted-foreground">
             Decoding runs in your browser. Pasted bytes are never stored or sent to analytics.
+          </p>
+          <p className="text-muted-foreground">
+            Built by{" "}
+            <a
+              href={AUTHOR.url}
+              target="_blank"
+              rel="author noopener"
+              className="font-medium text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-primary hover:decoration-primary"
+            >
+              {AUTHOR.name}
+            </a>
           </p>
         </div>
         <div className="space-y-3">

@@ -30,5 +30,6 @@ describe("seo", () => {
     const graph = homeJsonLd()["@graph"] as { "@type": string; mainEntity?: unknown[] }[];
     expect(graph.map((n) => n["@type"])).toEqual(["WebSite", "WebApplication", "FAQPage"]);
     expect(graph[2]?.mainEntity).toHaveLength(FAQ.length);
+    expect(JSON.stringify(graph[1])).toContain("https://joshuanatanielm.com/");
   });
 });

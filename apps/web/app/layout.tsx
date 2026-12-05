@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Providers } from "@/components/providers";
 import { SiteFooter, SiteHeader } from "@/components/site-chrome";
-import { SITE_DESCRIPTION, SITE_INDEXABLE, SITE_KEYWORDS, OPEN_GRAPH_BASE, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
+import { AUTHOR, SITE_DESCRIPTION, SITE_INDEXABLE, SITE_KEYWORDS, OPEN_GRAPH_BASE, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -27,6 +27,9 @@ export const metadata: Metadata = {
   applicationName: SITE_NAME,
   keywords: SITE_KEYWORDS,
   category: "developer tools",
+  authors: [{ name: AUTHOR.name, url: AUTHOR.url }],
+  creator: AUTHOR.name,
+  publisher: AUTHOR.name,
   formatDetection: { telephone: false, address: false, email: false },
   robots: SITE_INDEXABLE
     ? { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } }
